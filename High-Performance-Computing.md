@@ -23,6 +23,10 @@ My current machine build is based on the Intel i9-13900K 8/16 core and an NVIDIA
 CSPs like GCP provide for scalable on-demand GPUs like the A100. A properly configured local system can also be used for local development as an adjacent dev system to the cloud.  The current as of mid 2023 top system from NVIDIA is the 4090.  For optimal performance purchase the MSI Suprim Liquid-X which is factory overclocked and contains an integration AIO 240mm liquid cooler.
 ## 2023: NVIDIA RTX-4090 MSI Suprim Liquid-X 24Gb on AIO Liquid Cooled Intel i9-13900KS 8/16 p/e core 128Gb
 <img width="885" alt="Screenshot 2023-07-04 at 21 10 45" src="https://github.com/ObrienlabsDev/blog/assets/24765473/a70b2c37-0c29-4f14-90ce-a18aeb4510df">
+The i9-13900KS with stock overclock to 6.0 GHz is on back order in Canada for 6 weeks so far - using the non-binned i9-13900K with AI overclocking on the Z790 board resulted in 6.1 GHz is ok for now.
+
+<img width="495" alt="Screenshot 2023-07-04 at 21 20 59" src="https://github.com/ObrienlabsDev/blog/assets/24765473/7a3bf9e9-ac22-46b1-90ae-2474fd93d651">
+
 
 - Cost $7000 ($1000 CPU + $3000 GPU)
 - CPU Power: 340 watts peak
@@ -32,3 +36,11 @@ CSPs like GCP provide for scalable on-demand GPUs like the A100. A properly conf
 ## 2015: NVIDIA GTX-970 4Gb or GTX-2070 8Gb on AIO Liquid Cooled Intel i7-5820k 6 core Haswell-E 64Gb
 # Links
 - https://sites.google.com/a/nirmauni.ac.in/cudacodes/ongoing-projects/automatic-conversion-of-source-code-for-c-to-cuda-c/converted-programs/calculate-value-of-pi
+
+# Appendix B: Google Cloud Developer Day Presentation
+## Plans
+- GCP HPC vs On-Prem HPC - for live drone AI Entity Extraction
+
+## Code
+
+## Demo
