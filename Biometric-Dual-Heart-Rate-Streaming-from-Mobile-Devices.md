@@ -37,3 +37,4 @@ Apple Watch HealthKit work needed
 ![](https://2.bp.blogspot.com/-DbYE3s8jqjE/W-Q7lpxjPbI/AAAAAAAP5p8/P60fPR-p57AbUeOlkRPBz-InvSTz4_F0gCLcBGAs/s1600/IMG_20181020_2017362.jpg)
 
 see https://github.com/obrienlabs/biometric/wiki
+see http://wiki.obrienlabs.cloud/display/DEV/Biometric+Dual+Heart+Rate+Streaming+from+Mobile+Devices
