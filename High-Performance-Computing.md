@@ -20,7 +20,14 @@ My current machine build is based on the Intel i9-13900K 8/16 core and an NVIDIA
 # Design Issues
 
 # Appendix A: Build your local HPC
-## 2023: NVIDIA RTX-4090 MSI Liquid-X 24Gb on AIO Liquid Cooled Intel i9-13900KS 8/16 p/e core 128Gb
+CSPs like GCP provide for scalable on-demand GPUs like the A100. A properly configured local system can also be used for local development as an adjacent dev system to the cloud.  The current as of mid 2023 top system from NVIDIA is the 4090.  For optimal performance purchase the MSI Suprim Liquid-X which is factory overclocked and contains an integration AIO 240mm liquid cooler.
+## 2023: NVIDIA RTX-4090 MSI Suprim Liquid-X 24Gb on AIO Liquid Cooled Intel i9-13900KS 8/16 p/e core 128Gb
+<img width="885" alt="Screenshot 2023-07-04 at 21 10 45" src="https://github.com/ObrienlabsDev/blog/assets/24765473/a70b2c37-0c29-4f14-90ce-a18aeb4510df">
+
+- Cost $7000 ($1000 CPU + $3000 GPU)
+- CPU Power: 340 watts peak
+- GPU Power: 450 watts peak
+- Compute Level: 8.9 (2023 current highest level)
 ## 2020: Mobile NVIDIA Quadro RTX-5000 on Intel Xeon W 10855M 128Gb https://thinkstation-specs.com/thinkpad/p17/
 ## 2015: NVIDIA GTX-970 4Gb or GTX-2070 8Gb on AIO Liquid Cooled Intel i7-5820k 6 core Haswell-E 64Gb
 # Links
