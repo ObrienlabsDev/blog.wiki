@@ -27,6 +27,9 @@ The i9-13900KS with stock overclock to 6.0 GHz is on back order in Canada for 6 
 
 <img width="495" alt="Screenshot 2023-07-04 at 21 20 59" src="https://github.com/ObrienlabsDev/blog/assets/24765473/7a3bf9e9-ac22-46b1-90ae-2474fd93d651">
 
+Under Intel Extreme Tuning and Furmark Stress Testing
+<img width="880" alt="Screenshot 2023-07-04 at 21 29 05" src="https://github.com/ObrienlabsDev/blog/assets/24765473/40d35132-9189-423d-8e8e-690ac1b5a753">
+
 
 - Cost $7000 ($1000 CPU + $3000 GPU)
 - CPU Power: 340 watts peak
