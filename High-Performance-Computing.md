@@ -23,17 +23,30 @@ My current machine build is based on the Intel i9-13900K 8/16 core and an NVIDIA
 CSPs like GCP provide for scalable on-demand GPUs like the A100. A properly configured local system can also be used for local development as an adjacent dev system to the cloud.  The current as of mid 2023 top system from NVIDIA is the 4090.  For optimal performance purchase the MSI Suprim Liquid-X which is factory overclocked and contains an integration AIO 240mm liquid cooler.
 ## 2023: NVIDIA RTX-4090 MSI Suprim Liquid-X 24Gb on AIO Liquid Cooled Intel i9-13900KS 8/16 p/e core 128Gb
 <img width="885" alt="Screenshot 2023-07-04 at 21 10 45" src="https://github.com/ObrienlabsDev/blog/assets/24765473/a70b2c37-0c29-4f14-90ce-a18aeb4510df">
+
 The i9-13900KS with stock overclock to 6.0 GHz is on back order in Canada for 6 weeks so far - using the non-binned i9-13900K with AI overclocking on the Z790 board resulted in 6.1 GHz is ok for now.
 
 <img width="495" alt="Screenshot 2023-07-04 at 21 20 59" src="https://github.com/ObrienlabsDev/blog/assets/24765473/7a3bf9e9-ac22-46b1-90ae-2474fd93d651">
 
 Under Intel Extreme Tuning and Furmark Stress Testing
+
+FLIR Heatmap (CPU incoming radiator on top, GPU outgoing radiator on the side)
+
 <img width="880" alt="Screenshot 2023-07-04 at 21 29 05" src="https://github.com/ObrienlabsDev/blog/assets/24765473/40d35132-9189-423d-8e8e-690ac1b5a753">
+
+GPU running at 22% at 450 frames/sec, CPU at 100%
+
+<img width="813" alt="Screenshot 2023-07-04 at 21 36 34" src="https://github.com/ObrienlabsDev/blog/assets/24765473/7791324e-908f-4e55-b4d0-9af856ef69e6">
 
 
 - Cost $7000 ($1000 CPU + $3000 GPU)
-- CPU Power: 340 watts peak
-- GPU Power: 450 watts peak
+- CPU Power: Separate 340 watts peak
+- GPU Power: Separate 450 watts peak
+- CPU+GPU Power: Combined (CPU under 80% utilization) 720 watts (6A x 120V) peak
+
+<img width="240" alt="Screenshot 2023-07-04 at 21 32 04" src="https://github.com/ObrienlabsDev/blog/assets/24765473/c257ac8b-9b38-4b00-9e50-3337032c957b">
+
+
 - Compute Level: 8.9 (2023 current highest level)
 ## 2020: Mobile NVIDIA Quadro RTX-5000 on Intel Xeon W 10855M 128Gb https://thinkstation-specs.com/thinkpad/p17/
 ## 2015: NVIDIA GTX-970 4Gb or GTX-2070 8Gb on AIO Liquid Cooled Intel i7-5820k 6 core Haswell-E 64Gb
