@@ -19,7 +19,35 @@ My current machine build is based on the Intel i9-13900K 8/16 core and an NVIDIA
 - 
 # Design Issues
 
-# Appendix A: Build your local HPC
+# Appendix A: CUDA on Google Cloud GPU based VMs
+## Types of GPUs available on GCP
+- https://cloud.google.com/compute/docs/eol/k80-eol
+- https://cloud.google.com/compute/docs/gpus#nvidia_t4_gpus
+## Get additional GPU quota
+### Example ask for 2 GPU cards up from the default 1 - to test aggregation
+2 min.
+```
+Your quota request for eventstream-dev has been approved and your project quota has been adjusted according to the following requested limits:
+
++--------------------+--------------------+-------------+-----------------+----------------+
+| NAME               | DIMENSIONS         | REGION      | REQUESTED LIMIT | APPROVED LIMIT |
++--------------------+--------------------+-------------+-----------------+----------------+
+| GPUS_ALL_REGIONS   |                    | GLOBAL      | 2               | 2              |
+|                    |                    |             |                 |                |
+| NVIDIA_T4_VWS_GPUS | region=us-central1 | us-central1 | 2               | 2              |
++--------------------+--------------------+-------------+-----------------+----------------+
+```
+
+### Create your own Nvidia VM
+- https://cloud.google.com/compute/docs/virtual-workstation/windows-gpu
+- pricing https://cloud.google.com/compute/gpus-pricing#gpus
+
+### Use an official Nvidia Optimized VM from the marketplace
+- see https://console.cloud.google.com/marketplace/product/nvidia-ngc-public/nvidia-gpu-optimized-vmi
+- using 
+<img width="463" alt="Screenshot 2023-07-13 at 20 21 52" src="https://github.com/ObrienlabsDev/blog/assets/24765473/7e3f892e-f163-47f9-b2a5-dc77d03ce1e5">
+
+# Appendix D: Build your local HPC
 CSPs like GCP provide for scalable on-demand GPUs like the A100. A properly configured local system can also be used for local development as an adjacent dev system to the cloud.  The current as of mid 2023 top system from NVIDIA is the 4090.  For optimal performance purchase the MSI Suprim Liquid-X which is factory overclocked and contains an integration AIO 240mm liquid cooler.
 ## 2023: NVIDIA RTX-4090 MSI Suprim Liquid-X 24Gb on AIO Liquid Cooled Intel i9-13900KS 8/16 p/e core 128Gb
 <img width="885" alt="Screenshot 2023-07-04 at 21 10 45" src="https://github.com/ObrienlabsDev/blog/assets/24765473/a70b2c37-0c29-4f14-90ce-a18aeb4510df">
