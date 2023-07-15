@@ -4,6 +4,12 @@
 Disclaimer: I am new to CUDA, I last worked with GPUs under DirectX 5.0 in 1999.
 
 ### CUDA on GCP
+Performance is expected lower than an Nvidia RTX-4090 (16384 cores) OC liquid cooled.  7700 ms vs 2200 ms on a PI calculation.
+  
+<img width="2043" alt="Screenshot 2023-07-15 at 00 45 44" src="https://github.com/ObrienlabsDev/blog/assets/24765473/f04ce792-cf93-48db-b1a5-ce0ff66f48f3">
+
+Via RDP (pw change) default open port - us-central1 (see also sa) on g2-standard-8 and gpu Nvidia L4
+<img width="666" alt="Screenshot 2023-07-15 at 00 47 20" src="https://github.com/ObrienlabsDev/blog/assets/24765473/25c7116c-2e0a-4582-82e2-3db03bf74a3f">
 
 ### CUDA on AWS
 - https://pages.awscloud.com/ec2-virtual-workstations-media-entertainment.html
