@@ -4,7 +4,8 @@
 Disclaimer: I am new to CUDA, I last worked with GPUs under DirectX 5.0 in 1999.
 
 ### CUDA on GCP
-Performance is expected lower than an Nvidia RTX-4090 (16384 cores) OC liquid cooled.  7700 ms vs 2200 ms on a PI calculation.
+- Turn off organization policies compute.vmExternalIpAccess and compute.requireShieldedVm before - see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/426 and https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/252 for details
+- Performance is expected lower than an Nvidia RTX-4090 (16384 cores) OC liquid cooled.  7700 ms vs 2200 ms on a PI calculation.
 
 Use L4 at US$2/h instead of A100's for now https://console.cloud.google.com/marketplace/product/nvidia/nvidia-rtx-virtual-workstation-windows-server-2022
   
