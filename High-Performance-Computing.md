@@ -1,5 +1,10 @@
 # High Performance Computing | Machine Learning | AI 
-https://github.com/ObrienlabsDev/blog/issues/1
+Tracking - https://github.com/ObrienlabsDev/blog/issues/1
+
+# Abstract
+HPC and GPU computing where the use of streaming processors in Nvidia GPUs can be done on custom equipment like the GTX 4090.  If additional capacity or scaling is required then the use of cloud based GPUs is advisable.
+This article is a description of GPU onboarding to GCP from a development and throughput perspective.
+ 
 
 ## CUDA
 Disclaimer: I am new to CUDA, I last worked with GPUs under DirectX 5.0 in 1999.
