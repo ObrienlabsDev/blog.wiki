@@ -114,6 +114,33 @@ Southamerica-east-1c has capacity
 
 <img width="660" alt="Screenshot 2023-07-14 at 23 43 46" src="https://github.com/ObrienlabsDev/blog/assets/24765473/e2c9cc27-b074-4d3c-8b5b-e69b0e046952">
 
+https://console.cloud.google.com/marketplace/product/nvidia/nvidia-rtx-virtual-workstation-windows-server-2022?project=cuda-old
+
+<img width="1692" alt="Screenshot 2023-07-15 at 00 26 01" src="https://github.com/ObrienlabsDev/blog/assets/24765473/8f8634e4-9b5b-4970-ba15-eb20fa9dac90">
+
+
+<img width="1366" alt="Screenshot 2023-07-15 at 00 31 06" src="https://github.com/ObrienlabsDev/blog/assets/24765473/4df8984d-fa0b-44b4-b957-01881eb6ef24">
+
+copy cuda executable example to GCP VM
+<img width="1901" alt="Screenshot 2023-07-15 at 00 34 26" src="https://github.com/ObrienlabsDev/blog/assets/24765473/fad6be6d-a2a0-47dc-aca8-1a0ec2529bc8">
+
+<img width="1366" alt="Screenshot 2023-07-15 at 00 38 41" src="https://github.com/ObrienlabsDev/blog/assets/24765473/9d72d9e6-9b58-43c4-833e-bb1a749cd914">
+
+GCP
+```
+PS C:\_cuda> .\gpusum.exe 1000000000 10000
+gpu sum = 1.9999998123, steps 1000000000 terms 10000 threads 512 time 7769.056 ms
+PS C:\_cuda>
+```
+
+RTX 4090
+```
+micha@13900a MINGW64 /c/wse_github_vs/RichardAns/CUDA-Programs/Chapter01/gpusum/x64/Release (main)
+$ ./gpusum.exe 1000000000 10000
+gpu sum = 1.9999996113, steps 1000000000 terms 10000 threads 512 time 2233.573 ms
+
+```
+
 # Appendix D: Build your local HPC
 CSPs like GCP provide for scalable on-demand GPUs like the A100. A properly configured local system can also be used for local development as an adjacent dev system to the cloud.  The current as of mid 2023 top system from NVIDIA is the 4090.  For optimal performance purchase the MSI Suprim Liquid-X which is factory overclocked and contains an integration AIO 240mm liquid cooler.
 ## 2023: NVIDIA RTX-4090 MSI Suprim Liquid-X 24Gb on AIO Liquid Cooled Intel i9-13900KS 8/16 p/e core 128Gb
