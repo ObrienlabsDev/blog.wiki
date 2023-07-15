@@ -50,7 +50,7 @@ Your quota request for eventstream-dev has been approved and your project quota 
 
 #### New NVIDIA HPC SDK GPU-Optimized Image deployment
 using 
-https://console.cloud.google.com/marketplace/vm/config/nvidia-ngc-public/nvidia-gpu-cloud-hpc-sdk-image?project=cuda-obs
+https://console.cloud.google.com/marketplace/vm/config/nvidia-ngc-public/nvidia-gpu-cloud-hpc-sdk-image
 
 ### Create a project
 ### Enable API
@@ -75,6 +75,33 @@ Change GPUs (all regions) from 0 to 1
 <img width="1492" alt="Screenshot 2023-07-14 at 22 55 08" src="https://github.com/ObrienlabsDev/blog/assets/24765473/0e7ab52e-640b-41f7-88d3-4715725d09aa">
 
 <img width="1112" alt="Screenshot 2023-07-14 at 22 59 11" src="https://github.com/ObrienlabsDev/blog/assets/24765473/0599e249-b558-4a45-8f26-7a792aba82f7">
+
+5th - switched billing account with payment history
+
+Change NVIDIA A100 GPUs - us-central1 from 0 to 1
+
+<img width="1479" alt="Screenshot 2023-07-14 at 23 11 01" src="https://github.com/ObrienlabsDev/blog/assets/24765473/3b7ca99e-96c7-4863-a868-42e3d96be45d">
+
+"Unfortunately, we are unable to grant you additional quota at this time. If this is a new project please wait 48h until you resubmit the request or until your Billing account has additional history."
+
+Switching to another org with 1+ year of payment history - same thing - an issue with A100 availability
+<img width="1416" alt="Screenshot 2023-07-14 at 23 25 00" src="https://github.com/ObrienlabsDev/blog/assets/24765473/7b3d7e35-159e-4d02-86f8-b2c3635d806b">
+
+Switching GPU to V100 or T4
+
+<img width="1112" alt="Screenshot 2023-07-14 at 23 27 49" src="https://github.com/ObrienlabsDev/blog/assets/24765473/063ddf8e-8e7d-4c08-9fd6-f368a9caae29">
+
+port 22 only
+
+<img width="1439" alt="Screenshot 2023-07-14 at 23 29 53" src="https://github.com/ObrienlabsDev/blog/assets/24765473/a6c5fbbb-cfb5-4527-be6d-3ad625b16092">
+
+```
+nvidia-gpu-cloud-hpc-sdk-image has resource level errors
+nvidia-gpu-cloud-hpc-sdk-image-1-vm: {"ResourceType":"compute.v1.instance","ResourceErrorCode":"ZONE_RESOURCE_POOL_EXHAUSTED","ResourceErrorMessage":"The zone 'projects/cuda-obs/zones/us-central1-a' does not have enough resources available to fulfill the request. Try a different zone, or try again later."}
+
+same in singapore
+nvidia-gpu-cloud-hpc-sdk-image-1-vm: {"ResourceType":"compute.v1.instance","ResourceErrorCode":"ZONE_RESOURCE_POOL_EXHAUSTED","ResourceErrorMessage":"The zone 'projects/cuda-obs/zones/asia-southeast1-c' does not have enough resources available to fulfill the request. Try a different zone, or try again later."}
+```
 
 # Appendix D: Build your local HPC
 CSPs like GCP provide for scalable on-demand GPUs like the A100. A properly configured local system can also be used for local development as an adjacent dev system to the cloud.  The current as of mid 2023 top system from NVIDIA is the 4090.  For optimal performance purchase the MSI Suprim Liquid-X which is factory overclocked and contains an integration AIO 240mm liquid cooler.
