@@ -5,7 +5,12 @@ Disclaimer: I am new to CUDA, I last worked with GPUs under DirectX 5.0 in 1999.
 
 ### CUDA on GCP
 
+### CUDA on AWS
+https://pages.awscloud.com/ec2-virtual-workstations-media-entertainment.html
+
 ### CUDA on Prem
+
+
 Get yourself a good machine for local development before offloading to GCP for compute tasks.
 An example from 2015 is an Intel i7-5820k 6 core Haswell-E and an NVIDIA GTX970 or newer 2070.
 My current machine build is based on the Intel i9-13900K 8/16 core and an NVIDIA GTX4090 MSI Liquid-X - see the [Appendix A: Build your local HPC](#appendix-a-build-your-local-hpc)
@@ -101,7 +106,12 @@ nvidia-gpu-cloud-hpc-sdk-image-1-vm: {"ResourceType":"compute.v1.instance","Reso
 
 same in singapore
 nvidia-gpu-cloud-hpc-sdk-image-1-vm: {"ResourceType":"compute.v1.instance","ResourceErrorCode":"ZONE_RESOURCE_POOL_EXHAUSTED","ResourceErrorMessage":"The zone 'projects/cuda-obs/zones/asia-southeast1-c' does not have enough resources available to fulfill the request. Try a different zone, or try again later."}
+
 ```
+
+Southamerica-east-1c has capacity
+
+<img width="660" alt="Screenshot 2023-07-14 at 23 43 46" src="https://github.com/ObrienlabsDev/blog/assets/24765473/e2c9cc27-b074-4d3c-8b5b-e69b0e046952">
 
 # Appendix D: Build your local HPC
 CSPs like GCP provide for scalable on-demand GPUs like the A100. A properly configured local system can also be used for local development as an adjacent dev system to the cloud.  The current as of mid 2023 top system from NVIDIA is the 4090.  For optimal performance purchase the MSI Suprim Liquid-X which is factory overclocked and contains an integration AIO 240mm liquid cooler.
