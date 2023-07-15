@@ -6,7 +6,8 @@ Disclaimer: I am new to CUDA, I last worked with GPUs under DirectX 5.0 in 1999.
 ### CUDA on GCP
 
 ### CUDA on AWS
-https://pages.awscloud.com/ec2-virtual-workstations-media-entertainment.html
+- https://pages.awscloud.com/ec2-virtual-workstations-media-entertainment.html
+- https://aws.amazon.com/solutions/case-studies/untold-studios-case-study/
 
 ### CUDA on Prem
 
