@@ -1,4 +1,5 @@
 # High Performance Computing | Machine Learning | AI 
+https://github.com/ObrienlabsDev/blog/issues/1
 
 ## CUDA
 Disclaimer: I am new to CUDA, I last worked with GPUs under DirectX 5.0 in 1999.
