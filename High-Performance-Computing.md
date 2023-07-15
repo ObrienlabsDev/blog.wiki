@@ -126,6 +126,10 @@ https://console.cloud.google.com/marketplace/product/nvidia/nvidia-rtx-virtual-w
 
 <img width="1692" alt="Screenshot 2023-07-15 at 00 26 01" src="https://github.com/ObrienlabsDev/blog/assets/24765473/8f8634e4-9b5b-4970-ba15-eb20fa9dac90">
 
+Deployed OK
+
+<img width="1687" alt="Screenshot 2023-07-15 at 10 04 28" src="https://github.com/ObrienlabsDev/blog/assets/24765473/89e61e35-d13a-41ac-9430-c2f06815592b">
+
 
 <img width="1366" alt="Screenshot 2023-07-15 at 00 31 06" src="https://github.com/ObrienlabsDev/blog/assets/24765473/4df8984d-fa0b-44b4-b957-01881eb6ef24">
 
