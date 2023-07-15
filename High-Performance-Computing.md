@@ -147,6 +147,11 @@ gpu sum = 1.9999996113, steps 1000000000 terms 10000 threads 512 time 2233.573 m
 
 ```
 
+Image the VM
+```
+gcloud beta compute machine-images create nvidia-rtx-virtual-workstation-window-4-vm --project=cuda-old --description=nvidia-rtx-virtual-workstation-window-4-vm --source-instance=nvidia-rtx-virtual-workstation-window-4-vm --source-instance-zone=us-central1-a --storage-location=us
+```
+
 # Appendix D: Build your local HPC
 CSPs like GCP provide for scalable on-demand GPUs like the A100. A properly configured local system can also be used for local development as an adjacent dev system to the cloud.  The current as of mid 2023 top system from NVIDIA is the 4090.  For optimal performance purchase the MSI Suprim Liquid-X which is factory overclocked and contains an integration AIO 240mm liquid cooler.
 ## 2023: NVIDIA RTX-4090 MSI Suprim Liquid-X 24Gb on AIO Liquid Cooled Intel i9-13900KS 8/16 p/e core 128Gb
