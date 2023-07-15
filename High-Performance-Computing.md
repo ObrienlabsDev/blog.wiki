@@ -4,6 +4,7 @@
 Disclaimer: I am new to CUDA, I last worked with GPUs under DirectX 5.0 in 1999.
 
 ### CUDA on GCP
+
 ### CUDA on Prem
 Get yourself a good machine for local development before offloading to GCP for compute tasks.
 An example from 2015 is an Intel i7-5820k 6 core Haswell-E and an NVIDIA GTX970 or newer 2070.
@@ -46,6 +47,34 @@ Your quota request for eventstream-dev has been approved and your project quota 
 - see https://console.cloud.google.com/marketplace/product/nvidia-ngc-public/nvidia-gpu-optimized-vmi
 - using 
 <img width="463" alt="Screenshot 2023-07-13 at 20 21 52" src="https://github.com/ObrienlabsDev/blog/assets/24765473/7e3f892e-f163-47f9-b2a5-dc77d03ce1e5">
+
+#### New NVIDIA HPC SDK GPU-Optimized Image deployment
+using 
+https://console.cloud.google.com/marketplace/vm/config/nvidia-ngc-public/nvidia-gpu-cloud-hpc-sdk-image?project=cuda-obs
+
+### Create a project
+### Enable API
+[Compute Engine API ](https://cloud.google.com/compute/?hl=en_US)	
+[Cloud Deployment Manager V2 API ](https://cloud.google.com/deployment-manager?hl=en_US)	
+[Cloud Runtime Configuration API ](https://cloud.google.com/deployment-manager/runtime-configurator/?hl=en_US)
+
+Increase Quota
+	
+<img width="1129" alt="Screenshot 2023-07-14 at 22 47 26" src="https://github.com/ObrienlabsDev/blog/assets/24765473/c1186199-7555-4c9b-882b-9fba21b335d0">
+
+<img width="561" alt="Screenshot 2023-07-14 at 22 50 40" src="https://github.com/ObrienlabsDev/blog/assets/24765473/2b94d5d2-50d8-4cc6-8a3b-0d7bdb714004">
+
+Change NVIDIA A100 GPUs - us-central1 from 0 to 1
+
+<img width="1374" alt="Screenshot 2023-07-14 at 22 53 37" src="https://github.com/ObrienlabsDev/blog/assets/24765473/d73c2830-0951-4f27-9921-1e4c89f6e798">
+
+Change GPUs (all regions) from 0 to 1
+
+2 of 3 Quotas
+
+<img width="1492" alt="Screenshot 2023-07-14 at 22 55 08" src="https://github.com/ObrienlabsDev/blog/assets/24765473/0e7ab52e-640b-41f7-88d3-4715725d09aa">
+
+<img width="1112" alt="Screenshot 2023-07-14 at 22 59 11" src="https://github.com/ObrienlabsDev/blog/assets/24765473/0599e249-b558-4a45-8f26-7a792aba82f7">
 
 # Appendix D: Build your local HPC
 CSPs like GCP provide for scalable on-demand GPUs like the A100. A properly configured local system can also be used for local development as an adjacent dev system to the cloud.  The current as of mid 2023 top system from NVIDIA is the 4090.  For optimal performance purchase the MSI Suprim Liquid-X which is factory overclocked and contains an integration AIO 240mm liquid cooler.
