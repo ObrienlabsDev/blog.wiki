@@ -241,6 +241,7 @@ Number of GPUs on this PC is 2
 
 ```
 
+
 # Appendix Z: Google Cloud Developer Day Presentation
 ## Plans
 - GCP HPC vs On-Prem HPC - for live drone AI Entity Extraction
@@ -248,3 +249,9 @@ Number of GPUs on this PC is 2
 ## Code
 
 ## Demo
+
+
+# Resources
+##  Richard Ansorge of Cambridge
+- https://www.neuroscience.cam.ac.uk/directory/profile.php?rea1
+- https://www.amazon.com/Programming-Parallel-CUDA-Practical-Guide/dp/1108479537/ref=sr_1_1?qid=1690555406&refinements=p_27%3ARichard+Ansorge&s=books&sr=1-1
