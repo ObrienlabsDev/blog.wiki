@@ -229,17 +229,26 @@ GPU running at 22% at 450 frames/sec, CPU at 100%
 
 ##### Fix CUDA Configuration: CUDA.props not found
 
+Fix: in VS verify Project | Build Customizations | is set to a later CUDA version if switching machines (12.1 to 12.2)
+
 ```
 Error | MSB4019 | The imported project "C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\CUDA 12.1.props" was not found. Confirm that the expression in the Import declaration "C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\\BuildCustomizations\CUDA 12.1.props" is correct, and that the file exists on disk. | gpusum | C:\wse_github_vs\RichardAns\CUDA-Programs\Chapter01\gpusum\gpusum_vs2022.vcxproj | 35 |  
-
-
-</body>
-</html>
-
 ```
+
 <img width="1472" alt="Screenshot 2023-07-08 at 08 56 29" src="https://github.com/ObrienlabsDev/blog/assets/24765473/f36076f2-4ea6-41d8-a0f4-5c0145aa85a9">
 
 
+##### VS integration missing for Windows SDK
+
+```
+Warning | MSB8003 | The WindowsSDKDir property is not defined. Some build tools may not be found. | gpusum | C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets | 513 |  
+
+```
+<img width="999" alt="Screenshot 2023-07-28 at 11 35 29" src="https://github.com/ObrienlabsDev/blog/assets/24765473/6ba235b4-b177-485d-bc8c-ae5ce19644ca">
+
+Fix: VS | tools | get tools... | individual components | windows 11 SDK (latest)
+
+<img width="668" alt="Screenshot 2023-07-28 at 11 44 28" src="https://github.com/ObrienlabsDev/blog/assets/24765473/4303d3af-3cd5-4104-aee4-eb83175133fe">
 
 
 ##### Check number of GPUs
