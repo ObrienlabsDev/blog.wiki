@@ -225,6 +225,21 @@ GPU running at 22% at 450 frames/sec, CPU at 100%
 - GeForce_Experience_v3.27.0.112.exe
 - nsight_visual_studio_edition-windows-x86_64-2023.1.1.23100_32709422.msi
 
+#### Verify Configuration
+
+##### Check number of GPUs
+```
+
+	int ngpu = 0;
+	cudaGetDeviceCount(&ngpu);
+	printf("Number of GPUs on this PC is %d\n",ngpu);
+
+
+michael@13900b MINGW64 /c/wse_github_vs/RichardAns/CUDA-Programs/Chapter01/gpusum/x64/Release (main)
+$ ./gpusum 1000000000 1000
+Number of GPUs on this PC is 2
+
+```
 
 # Appendix Z: Google Cloud Developer Day Presentation
 ## Plans
