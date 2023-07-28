@@ -199,7 +199,23 @@ GPU running at 22% at 450 frames/sec, CPU at 100%
 # Links
 - https://sites.google.com/a/nirmauni.ac.in/cudacodes/ongoing-projects/automatic-conversion-of-source-code-for-c-to-cuda-c/converted-programs/calculate-value-of-pi
 
-# Appendix B: Google Cloud Developer Day Presentation
+
+# Appendix E: Setup a workstation with NVidia CUDA
+### CUDA on Windows
+#### Install Visual Studio Community 2022
+- download VisualStudioSetup.exe - https://visualstudio.microsoft.com/downloads/
+### Get an NVidia developer account
+- https://developer.nvidia.com/downloads and https://developer.nvidia.com/nvidia-developer-program
+- https://github.com/NVIDIA
+
+#### Install NVidia CUDA and NSight Software
+- install CUDA after installing Microsoft Visual Studio - to get integration working
+- cuda_12.2.0_536.25_windows.exe from https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64&target_version=Server2022&target_type=exe_local
+- GeForce_Experience_v3.27.0.112.exe
+- nsight_visual_studio_edition-windows-x86_64-2023.1.1.23100_32709422.msi
+
+
+# Appendix Z: Google Cloud Developer Day Presentation
 ## Plans
 - GCP HPC vs On-Prem HPC - for live drone AI Entity Extraction
 
