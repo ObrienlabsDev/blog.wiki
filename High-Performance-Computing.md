@@ -167,7 +167,18 @@ gcloud beta compute machine-images create nvidia-rtx-virtual-workstation-window-
 
 # Appendix D: Build your local HPC
 CSPs like GCP provide for scalable on-demand GPUs like the A100. A properly configured local system can also be used for local development as an adjacent dev system to the cloud.  The current as of mid 2023 top system from NVIDIA is the 4090.  For optimal performance purchase the MSI Suprim Liquid-X which is factory overclocked and contains an integration AIO 240mm liquid cooler.
-## 2023: NVIDIA RTX-4090 MSI Suprim Liquid-X 24Gb on AIO Liquid Cooled Intel i9-13900KS 8/16 p/e core 128Gb
+
+
+## 2023: NVIDIA RTX-4090 MSI Suprim Liquid-X 24Gb 16384 streaming cores on AIO Liquid Cooled Intel i9-13900KS 8/16 p/e core 128Gb
+### Dual NVIDIA RTX-4090 MSI Suprim Liquid-X with 32768 streaming cores
+
+<img width="1212" alt="Screenshot 2023-07-28 at 10 06 26" src="https://github.com/ObrienlabsDev/blog/assets/24765473/097bd7db-87bb-403d-b1c4-8ad830e98f1e">
+
+<img width="373" alt="Screenshot 2023-07-27 at 10 31 52" src="https://github.com/ObrienlabsDev/blog/assets/24765473/a56af594-80b0-482b-ab02-b7a89047c4cd">
+
+### Single NVIDIA RTX-4090
+
+
 <img width="885" alt="Screenshot 2023-07-04 at 21 10 45" src="https://github.com/ObrienlabsDev/blog/assets/24765473/a70b2c37-0c29-4f14-90ce-a18aeb4510df">
 
 The i9-13900KS with stock overclock to 6.0 GHz is on back order in Canada for 6 weeks so far - using the non-binned i9-13900K with AI overclocking on the Z790 board resulted in 6.1 GHz is ok for now.
