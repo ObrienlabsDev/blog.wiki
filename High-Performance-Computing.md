@@ -2,7 +2,7 @@
 Tracking - https://github.com/ObrienlabsDev/blog/issues/1
 
 # Abstract
-HPC and GPU computing where the use of streaming processors in Nvidia GPUs can be done on custom equipment like the GTX 4090.  If additional capacity or scaling is required then the use of cloud based GPUs is advisable.
+HPC and GPU computing where the use of streaming processors in Nvidia GPUs can be done on custom equipment like a dual MS GTX 4090 at 58 x 2 TFlops running over 1000W.  If additional capacity or scaling is required then the use of cloud based GPUs is advisable.
 This article is a description of GPU onboarding to GCP from a development and throughput perspective.
  
 
@@ -264,6 +264,87 @@ $ ./gpusum 1000000000 1000
 Number of GPUs on this PC is 2
 
 ```
+
+# Appendix F: Benchmark Dual 4090 GPUs
+Running the two MSI 4090 Suprim Liquid-X GPU at max ram (22/24G x 2 and cores 16384 x 2) consumes 8A or 960 watts above the idle power of 140 watts.
+Running a fully saturated 13900KS system at 80% CPU and 200% GPU consumes 12.2A or 1460 watts - hence the need for the 10 CPU+PCIE connectors on a 1600 watt PSU - way above it's performance peak of 800W.
+
+The actual performance of the system is 58 x 2 TFlops = 116 Tflops even with the lack of NVlink and the default 16x/4x PCIe lanes - for a non-RAM bound test.
+
+ 
+Use the following multi GPU capable library from [Ville Timonen](https://github.com/wilicc) instead of furmark.
+
+https://github.com/wilicc/gpu-burn
+
+
+```
+
+PS C:\wse_github> git clone https://github.com/wilicc/gpu-burn
+
+PS C:\wse_github\gpu-burn> docker build -t gpu_burn .
+
+PS C:\wse_github\gpu-burn> docker run --rm --gpus all gpu_burn
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 11.8.0
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+GPU 0: NVIDIA GeForce RTX 4090 (UUID: GPU-8c7dc11e-6825-08c1-f05d-5cff6d4ad6db)
+GPU 1: NVIDIA GeForce RTX 4090 (UUID: GPU-511a0768-717f-2b3b-0133-b49b7d315929)
+Using compare file: compare.ptx
+Burning for 60 seconds.
+11.7%  proc'd: 231 (58146 Gflop/s) - 308 (58428 Gflop/s)   errors: 0 - 0   temps: 58 C - 59 C
+        Summary at:   Sat Jul 29 03:02:10 UTC 2023
+
+23.3%  proc'd: 616 (58592 Gflop/s) - 693 (58540 Gflop/s)   errors: 0 - 0   temps: 58 C - 60 C
+        Summary at:   Sat Jul 29 03:02:17 UTC 2023
+
+36.7%  proc'd: 1001 (58460 Gflop/s) - 1078 (58479 Gflop/s)   errors: 0 - 0   temps: 59 C - 53 C
+        Summary at:   Sat Jul 29 03:02:25 UTC 2023
+
+48.3%  proc'd: 1386 (58381 Gflop/s) - 1463 (58600 Gflop/s)   errors: 0 - 0   temps: 59 C - 60 C
+        Summary at:   Sat Jul 29 03:02:32 UTC 2023
+
+60.0%  proc'd: 1771 (58153 Gflop/s) - 1848 (58534 Gflop/s)   errors: 0 - 0   temps: 61 C - 60 C
+        Summary at:   Sat Jul 29 03:02:39 UTC 2023
+
+71.7%  proc'd: 2156 (58299 Gflop/s) - 2233 (58364 Gflop/s)   errors: 0 - 0   temps: 60 C - 61 C
+        Summary at:   Sat Jul 29 03:02:46 UTC 2023
+
+83.3%  proc'd: 2541 (58267 Gflop/s) - 2541 (58366 Gflop/s)   errors: 0 - 0   temps: 61 C - 61 C
+        Summary at:   Sat Jul 29 03:02:53 UTC 2023
+
+93.3%  proc'd: 2849 (58368 Gflop/s) - 2926 (58350 Gflop/s)   errors: 0 - 0   temps: 62 C - 61 C
+        Summary at:   Sat Jul 29 03:02:59 UTC 2023
+
+100.0%  proc'd: 3080 (58489 Gflop/s) - 3157 (58364 Gflop/s)   errors: 0 - 0   temps: 62 C - 61 C
+Killing processes with SIGTERM (soft kill)
+Using compare file: compare.ptx
+Burning for 60 seconds.
+Initialized device 0 with 24563 MB of memory (22646 MB available, using 20381 MB of it), using FLOATS
+Results are 268435456 bytes each, thus performing 77 iterations
+Freed memory for dev 0
+Uninitted cublas
+Using compare file: compare.ptx
+Burning for 60 seconds.
+Initialized device 1 with 24563 MB of memory (22646 MB available, using 20381 MB of it), using FLOATS
+Results are 268435456 bytes each, thus performing 77 iterations
+Freed memory for dev 1
+Uninitted cublas
+done
+
+Tested 2 GPUs:
+        GPU 0: OK
+        GPU 1: OK
+```
+
 
 
 # Appendix Z: Google Cloud Developer Day Presentation
