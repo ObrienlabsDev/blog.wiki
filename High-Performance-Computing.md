@@ -343,6 +343,73 @@ done
 Tested 2 GPUs:
         GPU 0: OK
         GPU 1: OK
+
+
+overclock 0
+
+PS C:\wse_github\gpu-burn> docker run --rm --gpus all gpu_burn
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 11.8.0
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+GPU 0: NVIDIA GeForce RTX 4090 (UUID: GPU-8c7dc11e-6825-08c1-f05d-5cff6d4ad6db)
+GPU 1: NVIDIA GeForce RTX 4090 (UUID: GPU-511a0768-717f-2b3b-0133-b49b7d315929)
+Using compare file: compare.ptx
+Burning for 60 seconds.
+11.7%  proc'd: 308 (60443 Gflop/s) - 231 (57900 Gflop/s)   errors: 0 - 0   temps: 57 C - 61 C
+        Summary at:   Sun Jul 30 23:27:20 UTC 2023
+
+23.3%  proc'd: 693 (60566 Gflop/s) - 616 (57938 Gflop/s)   errors: 0 - 0   temps: 58 C - 61 C
+        Summary at:   Sun Jul 30 23:27:27 UTC 2023
+
+35.0%  proc'd: 1001 (60602 Gflop/s) - 1001 (57692 Gflop/s)   errors: 0 - 0   temps: 58 C - 61 C
+        Summary at:   Sun Jul 30 23:27:34 UTC 2023
+
+46.7%  proc'd: 1386 (60485 Gflop/s) - 1386 (57818 Gflop/s)   errors: 0 - 0   temps: 59 C - 61 C
+        Summary at:   Sun Jul 30 23:27:41 UTC 2023
+
+58.3%  proc'd: 1848 (60455 Gflop/s) - 1694 (57734 Gflop/s)   errors: 0 - 0   temps: 60 C - 61 C
+        Summary at:   Sun Jul 30 23:27:48 UTC 2023
+
+68.3%  proc'd: 2156 (60404 Gflop/s) - 2002 (57703 Gflop/s)   errors: 0 - 0   temps: 61 C - 61 C
+        Summary at:   Sun Jul 30 23:27:54 UTC 2023
+
+80.0%  proc'd: 2541 (60479 Gflop/s) - 2387 (57735 Gflop/s)   errors: 0 - 0   temps: 61 C - 61 C
+        Summary at:   Sun Jul 30 23:28:01 UTC 2023
+
+91.7%  proc'd: 2926 (60374 Gflop/s) - 2772 (57690 Gflop/s)   errors: 0 - 0   temps: 60 C - 61 C
+        Summary at:   Sun Jul 30 23:28:08 UTC 2023
+
+100.0%  proc'd: 3234 (60315 Gflop/s) - 3157 (57895 Gflop/s)   errors: 0 - 0   temps: 62 C - 55 C
+Killing processes with SIGTERM (soft kill)
+Using compare file: compare.ptx
+Burning for 60 seconds.
+Initialized device 0 with 24563 MB of memory (22646 MB available, using 20381 MB of it), using FLOATS
+Results are 268435456 bytes each, thus performing 77 iterations
+Freed memory for dev 0
+Uninitted cublas
+Using compare file: compare.ptx
+Burning for 60 seconds.
+Initialized device 1 with 24563 MB of memory (22646 MB available, using 20381 MB of it), using FLOATS
+Results are 268435456 bytes each, thus performing 77 iterations
+Freed memory for dev 1
+Uninitted cublas
+done
+
+Tested 2 GPUs:
+        GPU 0: OK
+        GPU 1: OK
 ```
 
 
