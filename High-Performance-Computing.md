@@ -2,7 +2,7 @@
 Tracking - https://github.com/ObrienlabsDev/blog/issues/1
 
 # Abstract
-HPC and GPU computing where the use of streaming processors in Nvidia GPUs can be done on custom equipment like a dual MS GTX 4090 at 58 x 2 TFlops running over 1000W.  If additional capacity or scaling is required then the use of cloud based GPUs is advisable.
+HPC and GPU computing where the use of streaming processors in Nvidia GPUs can be done on custom equipment like a dual MS GTX 4090 at 58 x 2 TFlops running over 1000W.  If additional capacity or scaling is required then the use of cloud based GPUs like the Ada Lovelace L4 on GCP is advisable.
 This article is a description of GPU onboarding to GCP from a development and throughput perspective.
  
 
