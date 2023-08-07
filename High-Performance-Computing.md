@@ -165,6 +165,11 @@ Image the VM
 gcloud beta compute machine-images create nvidia-rtx-virtual-workstation-window-4-vm --project=cuda-old --description=nvidia-rtx-virtual-workstation-window-4-vm --source-instance=nvidia-rtx-virtual-workstation-window-4-vm --source-instance-zone=us-central1-a --storage-location=us
 ```
 
+# Design Issues
+## DI 20220807-1: Moving millions of small images between file systems
+- default is less than < 1m per directory and using Nvme drives on one or both sides of the copy or use 10Gbit ethernet
+- https://colab.research.google.com/github/christianmerkwirth/colabs/blob/master/Understanding_Randomization_in_TF_Datasets.ipynb
+
 # Appendix D: Build your local HPC
 CSPs like GCP provide for scalable on-demand GPUs like the A100. A properly configured local system can also be used for local development as an adjacent dev system to the cloud.  The current as of mid 2023 top system from NVIDIA is the 4090.  For optimal performance purchase the MSI Suprim Liquid-X which is factory overclocked and contains an integration AIO 240mm liquid cooler.
 
@@ -411,6 +416,7 @@ Tested 2 GPUs:
         GPU 0: OK
         GPU 1: OK
 ```
+
 
 
 
