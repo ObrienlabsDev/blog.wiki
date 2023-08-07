@@ -427,3 +427,10 @@ Tested 2 GPUs:
 ##  Richard Ansorge of Cambridge
 - https://www.neuroscience.cam.ac.uk/directory/profile.php?rea1
 - https://www.amazon.com/Programming-Parallel-CUDA-Practical-Guide/dp/1108479537/ref=sr_1_1?qid=1690555406&refinements=p_27%3ARichard+Ansorge&s=books&sr=1-1
+## Deep Learning on NVidia and M2 GPUs
+- https://cloud.google.com/blog/products/compute/introducing-a3-supercomputers-with-nvidia-h100-gpus
+- https://news.ycombinator.com/item?id=34431056
+- https://wandb.ai/tcapelle/apple_m1_pro/reports/Deep-Learning-on-the-M1-Pro-with-Apple-Silicon---VmlldzoxMjQ0NjY3
+- https://github.com/cloud-quickstart/nanoGPT
+- 65 billion parameter LLM on 2 x 4090 https://github.com/kuleshov-group/llmtune
+- https://www.linkedin.com/pulse/google-io-updates-training-65b-model-single-gpu-hf-agent-cherukuri
