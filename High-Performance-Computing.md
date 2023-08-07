@@ -422,6 +422,8 @@ Tested 2 GPUs:
 
 ## Demo
 
+# Training
+- https://course.fast.ai/
 
 # Resources
 ##  Richard Ansorge of Cambridge
@@ -434,3 +436,6 @@ Tested 2 GPUs:
 - https://github.com/cloud-quickstart/nanoGPT
 - 65 billion parameter LLM on 2 x 4090 https://github.com/kuleshov-group/llmtune
 - https://www.linkedin.com/pulse/google-io-updates-training-65b-model-single-gpu-hf-agent-cherukuri
+
+## LLM Requirements
+- https://www.techtarget.com/searchstorage/news/366537138/Storages-role-in-generative-AI
