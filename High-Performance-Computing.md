@@ -5,10 +5,12 @@ Tracking - https://github.com/ObrienlabsDev/blog/issues/1
 HPC and GPU computing where the use of streaming processors in NVidia GPUs can be done on custom equipment like a dual MS GTX 4090 at 58 x 2 TFlops running over 1000W.  If additional capacity or scaling is required then the use of cloud based GPUs like the Ada Lovelace L4 on GCP is advisable.
 This article is a description of GPU onboarding to GCP from a development and throughput perspective.
 We will review use of CUDA executables both in [NVidia workstation VMs](https://console.cloud.google.com/marketplace/product/nvidia/nvidia-rtx-virtual-workstation-windows-server-2022) on [GCP](https://cloud.google.com/compute/docs/virtual-workstation/windows-gpu) and via Kubernetes containers in [Kubeflow](https://www.kubeflow.org)
- 
+
+# Nvidia and Google Cloud
+Nvidia represents the new supercomputer manufacturer.  When CUDA was introduced by Nvidia - essentially opening up an exponential multiplier of streaming GPU processors - we could not have imagined we would be at 16k (16384) cores per chip in 2023.  A dual 4090 represents 32k (32768) parallel processors (close to the 64k original connection machine).  Nvidia has flipped the normal GPU beside the CPU as a co-processor to effectively rendering the CPU partially irrelevant (even a 13900KS with 32 threads).  The HPC is now a effectively single GPU (whether by NVLink for data center GPUs or PCIe 5.0 for consumer CPUs) - where the CPU is the coprocessor that feeds the GPU.
 
 ## CUDA
-Disclaimer: I am new to CUDA, I last worked with GPUs under DirectX 5.0 in 1999.
+Disclaimer: I am new to CUDA, I last worked with GPUs under DirectX 5.0 in 1999 - I go directly to Compute Capability 8.9 under [Ada Lovelace](https://en.wikipedia.org/wiki/Ada_Lovelace_(microarchitecture))
 
 ### CUDA on GCP
 - Turn off organization policies compute.vmExternalIpAccess and compute.requireShieldedVm before - see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/426 and https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/252 for details
