@@ -69,6 +69,8 @@ Your quota request for eventstream-dev has been approved and your project quota 
 |                    |                    |             |                 |                |
 | NVIDIA_T4_VWS_GPUS | region=us-central1 | us-central1 | 2               | 2              |
 +--------------------+--------------------+-------------+-----------------+----------------+
+
+and NVIDIA_L4_GPUS
 ```
 
 ### Create your own Nvidia VM
