@@ -52,8 +52,12 @@ My current machine build is based on the Intel i9-13900K 8/16 core and an NVIDIA
 - https://cloud.google.com/compute/docs/eol/k80-eol
 - https://cloud.google.com/compute/docs/gpus#nvidia_t4_gpus
 ## Get additional GPU quota
+if you get "Failed to start nvidia-rtx-virtual-workstation-window-4-vm: Operation type [start] failed with message "Quota 'NVIDIA_L4_GPUS' exceeded. Limit: 1.0 in region us-central1.""
+
+
 ### Example ask for 2 GPU cards up from the default 1 - to test aggregation
 2 min.
+
 ```
 Your quota request for eventstream-dev has been approved and your project quota has been adjusted according to the following requested limits:
 
