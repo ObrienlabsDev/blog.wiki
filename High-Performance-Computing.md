@@ -178,6 +178,12 @@ Image the VM
 gcloud beta compute machine-images create nvidia-rtx-virtual-workstation-window-4-vm --project=cuda-old --description=nvidia-rtx-virtual-workstation-window-4-vm --source-instance=nvidia-rtx-virtual-workstation-window-4-vm --source-instance-zone=us-central1-a --storage-location=us
 ```
 
+Note: you will not always be able to get quota above 1 GPU per region without involving your field sales rep.  In this case spread your GPU's over separate regions (assuming you are not moving traffic between the VMs hosting the GPU's)
+
+<img width="886" alt="Screenshot 2023-08-11 at 16 46 02" src="https://github.com/ObrienlabsDev/blog/assets/24765473/a9fdc067-cc46-412f-a033-39f7d5766071">
+
+
+
 # Design Issues
 ## DI 20220807-1: Moving millions of small images between file systems
 - default is less than < 1m per directory and using Nvme drives on one or both sides of the copy or use 10Gbit ethernet
