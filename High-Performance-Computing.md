@@ -58,6 +58,7 @@ if you get "Failed to start nvidia-rtx-virtual-workstation-window-4-vm: Operatio
 ### Example ask for 2 GPU cards up from the default 1 - to test aggregation
 2 min.
 
+You only need to ask for NVIDIA_T4_VWS_GPUS and the bot will auto add GPUS_ALL_REGIONS
 ```
 Your quota request for eventstream-dev has been approved and your project quota has been adjusted according to the following requested limits:
 
