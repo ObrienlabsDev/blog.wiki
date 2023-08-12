@@ -222,7 +222,18 @@ in this case you will need to manually increase the global quota as well from th
 | NAME             | DIMENSIONS | REGION | REQUESTED LIMIT | APPROVED LIMIT |
 +------------------+------------+--------+-----------------+----------------+
 | GPUS_ALL_REGIONS |            | GLOBAL |               6 |              4 |
+
+you may run into VM capacity issues in recently working regions
+
+A g2-standard-8 VM instance is currently unavailable in the us-east1-b zone
+
 ```
+
+we can end up with the following after several 60 quota request turnarounds.
+
+<img width="895" alt="Screenshot 2023-08-11 at 20 55 10" src="https://github.com/ObrienlabsDev/blog/assets/24765473/6f41943f-12e8-4d7c-9828-059601a01a2c">
+
+<img width="1762" alt="Screenshot 2023-08-11 at 20 55 58" src="https://github.com/ObrienlabsDev/blog/assets/24765473/b29f27c5-3441-4c1f-a646-43b1c288ccac">
 
 
 # Design Issues
