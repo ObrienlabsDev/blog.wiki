@@ -239,12 +239,16 @@ An alternative is to sign up for support (Basic is fine) - and raise a P3 suppor
 
 <img width="1113" alt="Screenshot 2023-08-12 at 14 42 29" src="https://github.com/ObrienlabsDev/blog/assets/24765473/c7977199-53fd-4423-999b-efcff74eae9a">
 
-Another option is to switch billing accounts to one of your organizations that has more spend history - approvals will be easier.
+Another option is to switch billing accounts to one of your organizations that has more spend history - approvals will be easier - then switch the Billing ID back.
 
 ```
 | NAME           | DIMENSIONS      | REGION   | REQUESTED LIMIT | APPROVED LIMIT |
 +----------------+-----------------+----------+-----------------+----------------+
 | NVIDIA_L4_GPUS | region=us-east4 | us-east4 |               4 |              4 |
+
+| NAME             | DIMENSIONS | REGION | REQUESTED LIMIT | APPROVED LIMIT |
++------------------+------------+--------+-----------------+----------------+
+| GPUS_ALL_REGIONS |            | GLOBAL |               4 |              4 
 ```
 
 # Design Issues
