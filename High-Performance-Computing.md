@@ -259,6 +259,9 @@ Another option is to switch billing accounts to one of your organizations that h
 # FinOps
 ## Daily Usage Scenarios
 
+1300-1500 single GPU
+1739-1839 dual GPU
+
 ## Monthly Usage Scenarios
 ### Sustained Use
 
