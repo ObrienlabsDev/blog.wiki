@@ -236,6 +236,12 @@ we can end up with the following after several 60 quota request turnarounds.
 <img width="1762" alt="Screenshot 2023-08-11 at 20 55 58" src="https://github.com/ObrienlabsDev/blog/assets/24765473/b29f27c5-3441-4c1f-a646-43b1c288ccac">
 
 
+An alternative is to sign up for support (Basic is fine) - and raise a P3 support ticket
+
+<img width="1113" alt="Screenshot 2023-08-12 at 14 42 29" src="https://github.com/ObrienlabsDev/blog/assets/24765473/c7977199-53fd-4423-999b-efcff74eae9a">
+
+
+
 # Design Issues
 ## DI 20220807-1: Moving millions of small images between file systems
 - default is less than < 1m per directory and using Nvme drives on one or both sides of the copy or use 10Gbit ethernet
