@@ -211,6 +211,11 @@ Unfortunately, we were unable to grant your below quota request(s):
 | NAME           | DIMENSIONS      | REGION   |
 +----------------+-----------------+----------+
 | NVIDIA_L4_GPUS | region=us-east1 | us-east1 |
+
+ask for 4 (note there is a lag on the quota screen - it will say 1 instead of the approved 2 for up to 10 min.
+| NAME           | DIMENSIONS      | REGION   | REQUESTED LIMIT | APPROVED LIMIT |
++----------------+-----------------+----------+-----------------+----------------+
+| NVIDIA_L4_GPUS | region=us-east4 | us-east4 |               4 |              4 |
 ```
 
 
