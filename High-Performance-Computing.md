@@ -260,7 +260,11 @@ Another option is to switch billing accounts to one of your organizations that h
 ## Daily Usage Scenarios
 
 1300-1500 single GPU
-1739-1839 dual GPU
+1739-1842 dual GPU
+
+i7-5830 + GTX-970 (2015)
+i7-5830 + GTX-2070 (2019)
+i9-13900K + GTX-4090 (2023)
 
 ## Monthly Usage Scenarios
 ### Sustained Use
