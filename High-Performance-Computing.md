@@ -182,6 +182,36 @@ Note: you will not always be able to get quota above 1 GPU per region without in
 
 <img width="886" alt="Screenshot 2023-08-11 at 16 46 02" src="https://github.com/ObrienlabsDev/blog/assets/24765473/a9fdc067-cc46-412f-a033-39f7d5766071">
 
+Try alternative requests for quota - batch an entire set of regions and you may get approved as opposed to specific requests.  As you can see only us-east1 has capacity limits - the rest of us-south, us-west and us-east are ok
+
+```
+Your quota request for cuda-old has been partially approved and your project quota has been adjusted according to the following requested limits:
+
++----------------+------------------+-----------+-----------------+----------------+
+| NAME           | DIMENSIONS       | REGION    | REQUESTED LIMIT | APPROVED LIMIT |
++----------------+------------------+-----------+-----------------+----------------+
+| NVIDIA_L4_GPUS | region=us-east4  | us-east4  | 2               | 2              |
+|                |                  |           |                 |                |
+| NVIDIA_L4_GPUS | region=us-east5  | us-east5  | 2               | 2              |
+|                |                  |           |                 |                |
+| NVIDIA_L4_GPUS | region=us-south1 | us-south1 | 2               | 2              |
+|                |                  |           |                 |                |
+| NVIDIA_L4_GPUS | region=us-west1  | us-west1  | 2               | 2              |
+|                |                  |           |                 |                |
+| NVIDIA_L4_GPUS | region=us-west2  | us-west2  | 2               | 2              |
+|                |                  |           |                 |                |
+| NVIDIA_L4_GPUS | region=us-west3  | us-west3  | 2               | 2              |
+|                |                  |           |                 |                |
+| NVIDIA_L4_GPUS | region=us-west4  | us-west4  | 2               | 2              |
++----------------+------------------+-----------+-----------------+----------------+
+
+Unfortunately, we were unable to grant your below quota request(s):
+
++----------------+-----------------+----------+
+| NAME           | DIMENSIONS      | REGION   |
++----------------+-----------------+----------+
+| NVIDIA_L4_GPUS | region=us-east1 | us-east1 |
+```
 
 
 # Design Issues
