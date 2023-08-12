@@ -216,6 +216,12 @@ ask for 4 (note there is a lag on the quota screen - it will say 1 instead of th
 | NAME           | DIMENSIONS      | REGION   | REQUESTED LIMIT | APPROVED LIMIT |
 +----------------+-----------------+----------+-----------------+----------------+
 | NVIDIA_L4_GPUS | region=us-east4 | us-east4 |               4 |              4 |
+
+in this case you will need to manually increase the global quota as well from the previous 2
+
+| NAME             | DIMENSIONS | REGION | REQUESTED LIMIT | APPROVED LIMIT |
++------------------+------------+--------+-----------------+----------------+
+| GPUS_ALL_REGIONS |            | GLOBAL |               6 |              4 |
 ```
 
 
