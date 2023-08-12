@@ -277,6 +277,9 @@ Running a dual 4090 Ada Lovelace architecture GPU setup will require the highest
 - Cost $10100 ($1000 CPU + $6000 2 xGPU + $800 motherboard + $800 192G ram + $500 AIO + $600 2 x nVMe SSD + $200 7000 case for 2 4090 coolers + $200 OS) - amortize this over 4 years to get $210/month
 - [Electricity](https://hydroottawa.com/en/accounts-services/accounts/rates-conditions/residential-rates) cost: $0.15 to $0.03 KWh.  Double this for debt retirement... and an average of $0.15 KWh or $110/month for a max load dual 4090
 - Total cost of dual 4090 on-prem workstation is $320/month
+Compare this to a dual GCP L4 which has the performance of a GTX-4060 TI but the memory (24g) of a GTX-4090 running
+
+2h = 
 
 #### Runtime Metrics
 - CPU Power: Separate 340 watts peak
