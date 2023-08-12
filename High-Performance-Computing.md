@@ -252,19 +252,42 @@ Another option is to switch billing accounts to one of your organizations that h
 - default is less than < 1m per directory and using Nvme drives on one or both sides of the copy or use 10Gbit ethernet
 - https://colab.research.google.com/github/christianmerkwirth/colabs/blob/master/Understanding_Randomization_in_TF_Datasets.ipynb
 
+# FinOps
+## Daily Usage Scenarios
+
+## Monthly Usage Scenarios
+### Sustained Use
+
+### Dual L4 GPU
+- https://console.cloud.google.com/marketplace/product/nvidia/nvidia-rtx-virtual-workstation-windows-server-2022
+
+
+## Reservations
+
+
+
 # Appendix D: Build your local HPC
 CSPs like GCP provide for scalable on-demand GPUs like the A100. A properly configured local system can also be used for local development as an adjacent dev system to the cloud.  The current as of mid 2023 top system from NVIDIA is the 4090.  For optimal performance purchase the MSI Suprim Liquid-X which is factory overclocked and contains an integration AIO 240mm liquid cooler.
 
 
 ## 2023: NVIDIA RTX-4090 MSI Suprim Liquid-X 24Gb 16384 streaming cores on AIO Liquid Cooled Intel i9-13900KS 8/16 p/e core 128Gb
 ### Dual NVIDIA RTX-4090 MSI Suprim Liquid-X with 32768 streaming cores
+Running a dual 4090 Ada Lovelace architecture GPU setup will require the highest end components
+- Power supply must be 1600W for two reasons.  Each 4090 card requires 4 separate PCI power connectors - combine this with 2 CPU power connectors to the motherboard and you require 10 8-pin power outputs.  Most 1500W supplies only have 9.  The second reason is that a power supply is most efficient running at 50% load.  As you will be running up to 11A or close to 1400W you need to have some room.  Running a 3rd 4090 is infeasible as it would overload the 1800W fuse on a single 15A line.
+- Cost $10100 ($1000 CPU + $6000 2 xGPU + $800 motherboard + $800 192G ram + $500 AIO + $600 2 x nVMe SSD + $200 7000 case for 2 4090 coolers + $200 OS) - amortize this over 4 years to get $210/month
+- [Electricity](https://hydroottawa.com/en/accounts-services/accounts/rates-conditions/residential-rates) cost: $0.15 to $0.03 KWh.  Double this for debt retirement... and an average of $0.15 KWh or $110/month for a max load dual 4090
+- Total cost of dual 4090 on-prem workstation is $320/month
+
+#### Runtime Metrics
+- CPU Power: Separate 340 watts peak
+- GPU Power: Separate 450 watts peak
+- CPU+GPU Power: Combined (CPU under 80% utilization) 720 watts (6A x 120V) peak
 
 <img width="1212" alt="Screenshot 2023-07-28 at 10 06 26" src="https://github.com/ObrienlabsDev/blog/assets/24765473/097bd7db-87bb-403d-b1c4-8ad830e98f1e">
 
 <img width="373" alt="Screenshot 2023-07-27 at 10 31 52" src="https://github.com/ObrienlabsDev/blog/assets/24765473/a56af594-80b0-482b-ab02-b7a89047c4cd">
 
 ### Single NVIDIA RTX-4090
-
 
 <img width="885" alt="Screenshot 2023-07-04 at 21 10 45" src="https://github.com/ObrienlabsDev/blog/assets/24765473/a70b2c37-0c29-4f14-90ce-a18aeb4510df">
 
