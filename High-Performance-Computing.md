@@ -259,8 +259,9 @@ Another option is to switch billing accounts to one of your organizations that h
 # FinOps
 ## Daily Usage Scenarios
 
-1300-1500 single GPU
+0827- single GPU - 
 1739-1842 dual GPU
+total $4.75/h
 
 i7-5830 + GTX-970 (2015)
 i7-5830 + GTX-2070 (2019)
