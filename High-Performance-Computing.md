@@ -2,7 +2,7 @@
 Tracking - https://github.com/ObrienlabsDev/blog/issues/1
 
 # Presentation
-I am planning a talk around CUDA on Google Cloud (GCP) at Invest Ottawa for late Sept 2023.  If you would like to attend let me know at fmichaelobrien at google.com.  I will be be posting the official 1-2h meet details near the end of Aug 2023 - just before [Google Next 23](https://cloud.withgoogle.com/next)
+I am planning a talk around [CUDA](https://en.wikipedia.org/wiki/CUDA#GPUs_supported) on Google Cloud (GCP) at Invest Ottawa for late Sept 2023.  If you would like to attend let me know at fmichaelobrien at google.com.  I will be be posting the official 1-2h meet details near the end of Aug 2023 - just before [Google Next 23](https://cloud.withgoogle.com/next)
 
 # Abstract
 HPC and GPU computing where the use of streaming processors in NVidia GPUs can be done on custom equipment like a dual MS GTX 4090 at 58 x 2 TFlops running over 1000W.  If additional capacity or scaling is required then the use of cloud based GPUs like the Ada Lovelace L4 on GCP is advisable.
