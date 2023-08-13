@@ -259,7 +259,7 @@ Another option is to switch billing accounts to one of your organizations that h
 # FinOps
 ## Daily Usage Scenarios
 
-0827- single GPU - 
+0827-1157 3.5 h - getting cost tomorrow single GPU - 
 1739-1842 dual GPU
 total $4.75/h
 
