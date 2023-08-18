@@ -335,6 +335,18 @@ GPU running at 22% at 450 frames/sec, CPU at 100%
 # Links
 - https://sites.google.com/a/nirmauni.ac.in/cudacodes/ongoing-projects/automatic-conversion-of-source-code-for-c-to-cuda-c/converted-programs/calculate-value-of-pi
 
+- https://developer.nvidia.com/slurm
+- https://docs.alliancecan.ca/wiki/Using_GPUs_with_Slurm
+- https://github.com/NVIDIA/pyxis
+- https://www.run.ai/guides/slurm/understanding-slurm-gpu-management
+- https://en.wikipedia.org/wiki/Slurm_Workload_Manager
+
+- https://timdettmers.com/2023/01/30/which-gpu-for-deep-learning/
+- https://www.run.ai/guides/multi-gpu/kubernetes-gpu
+- https://www.run.ai/guides/multi-gpu/gpu-clusters
+- https://store.nvidia.com/en-us/networking/store/?page=1&limit=9&locale=en-us
+
+
 
 # Appendix E: Setup a workstation with NVidia CUDA
 ### CUDA on Windows
@@ -396,11 +408,9 @@ Running a fully saturated 13900KS system at 80% CPU and 200% GPU consumes 12.2A 
 
 The actual performance of the system is 58 x 2 TFlops = 116 Tflops even with the lack of NVlink and the default 16x/4x PCIe lanes - for a non-RAM bound test.
 
- 
 Use the following multi GPU capable library from [Ville Timonen](https://github.com/wilicc) instead of furmark.
 
 https://github.com/wilicc/gpu-burn
-
 
 ```
 
