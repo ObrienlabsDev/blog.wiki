@@ -1,4 +1,4 @@
-# High Performance Computing | Machine Learning | AI 
+# CUDA based HPC| Machine Learning | AI - ground to GCP cloud migration
 Tracking - https://github.com/ObrienlabsDev/blog/issues/1
 
 # Presentation
