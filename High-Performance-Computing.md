@@ -378,7 +378,7 @@ Compare this to a dual GCP L4 which has the performance of a GTX-4060 TI but the
 
 <img width="373" alt="Screenshot 2023-07-27 at 10 31 52" src="https://github.com/ObrienlabsDev/blog/assets/24765473/a56af594-80b0-482b-ab02-b7a89047c4cd">
 
-Power
+Power equation using the magnetic field around the split AC line using a clamp meter: W = VA or watts = (120v)(12A) = 1400+ Watts.  This is getting close to the 1800 W limit on the 15A fuse line with everything else like monitors on a separate 15A line.
 
 <img width="743" alt="Screenshot 2023-08-20 at 11 45 15" src="https://github.com/ObrienlabsDev/blog/assets/24765473/762f83b2-a299-4e1a-abd5-33c3e0156f65">
 
