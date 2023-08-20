@@ -619,6 +619,65 @@ Tested 2 GPUs:
         GPU 1: OK
 ```
 
+# Appendix G: Benchmark Quatro A4000 workstation GPU
+
+```
+micha@13900a MINGW64 /c/wse_github/gpu-burn (master)
+$ docker run --rm --gpus all gpu_burn
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 11.8.0
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+GPU 0: NVIDIA RTX A4000 (UUID: GPU-c585959e-3209-a20e-2522-e9420f268bc8)
+Using compare file: compare.ptx
+Burning for 60 seconds.
+16.7%  proc'd: 50 (8805 Gflop/s)   errors: 0   temps: 63 C
+        Summary at:   Sat Aug 19 19:49:53 UTC 2023
+
+33.3%  proc'd: 150 (10864 Gflop/s)   errors: 0   temps: 70 C
+        Summary at:   Sat Aug 19 19:50:03 UTC 2023
+
+45.0%  proc'd: 250 (10477 Gflop/s)   errors: 0   temps: 75 C
+        Summary at:   Sat Aug 19 19:50:10 UTC 2023
+
+58.3%  proc'd: 300 (10344 Gflop/s)   errors: 0   temps: 77 C
+        Summary at:   Sat Aug 19 19:50:18 UTC 2023
+
+71.7%  proc'd: 400 (10158 Gflop/s)   errors: 0   temps: 79 C
+        Summary at:   Sat Aug 19 19:50:26 UTC 2023
+
+83.3%  proc'd: 450 (10092 Gflop/s)   errors: 0   temps: 80 C
+        Summary at:   Sat Aug 19 19:50:33 UTC 2023
+
+98.3%  proc'd: 550 (10000 Gflop/s)   errors: 0   temps: 81 C
+        Summary at:   Sat Aug 19 19:50:42 UTC 2023
+
+100.0%  proc'd: 600 (9948 Gflop/s)   errors: 0   temps: 81 C
+Killing processes with SIGTERM (soft kill)
+Using compare file: compare.ptx
+Burning for 60 seconds.
+Initialized device 0 with 16375 MB of memory (14897 MB available, using 13407 MB of it), using FLOATS
+Results are 268435456 bytes each, thus performing 50 iterations
+Freed memory for dev 0
+Uninitted cublas
+done
+
+Tested 1 GPUs:
+        GPU 0: OK
+```
+# Appendix H: Benchmark Quad GCP L4 - no NVlink GPUs
+
 
 
 
