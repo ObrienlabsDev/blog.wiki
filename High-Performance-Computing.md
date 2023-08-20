@@ -274,6 +274,9 @@ i9-13900K + GTX-4090 (2023)
 ### Dual L4 GPU
 - https://console.cloud.google.com/marketplace/product/nvidia/nvidia-rtx-virtual-workstation-windows-server-2022
 
+<img width="956" alt="Screenshot 2023-08-20 at 08 45 00" src="https://github.com/ObrienlabsDev/blog/assets/24765473/7f76b5bb-f619-4156-9343-21ed69fd6270">
+
+
 Check GPU status
 ```
 PS C:\Users\michael> nvidia-smi
@@ -299,6 +302,7 @@ no NVlink on L4's but we can still run cuda jobs across all GPUs using the PCIe 
 PS C:\Users\michael> nvidia-smi nvlink --status -i 0
 PS C:\Users\michael>  nvidia-smi nvlink -g 0 -i 0
 ```
+
 
 
 ## Reservations
