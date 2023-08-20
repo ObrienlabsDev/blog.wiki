@@ -347,6 +347,11 @@ The NVidia Quatro family of GPUs benefit from the following additional capabilit
 - Physical profiles to add single/dual slot closer placement
 
 ### NVIDIA Quatro RTX A4000
+<img width="1360" alt="Screenshot 2023-08-20 at 09 45 25" src="https://github.com/ObrienlabsDev/blog/assets/24765473/20d37246-7890-46fd-8cfc-a395ee5efba9">
+
+<img width="1372" alt="Screenshot 2023-08-20 at 10 09 15" src="https://github.com/ObrienlabsDev/blog/assets/24765473/56415ab9-d845-4f7a-a20e-79fbd59ee10b">
+
+
 
 ### NVIDIA Quatro RTX A4500 with NVlink
 ## 2023: NVIDIA RTX-4090 MSI Suprim Liquid-X 24Gb 16384 streaming cores on AIO Liquid Cooled Intel i9-13900KS 8/16 p/e core 128Gb
