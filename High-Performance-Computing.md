@@ -282,7 +282,16 @@ i9-13900K + GTX-4090 (2023)
 # Appendix D: Build your local HPC
 CSPs like GCP provide for scalable on-demand GPUs like the A100. A properly configured local system can also be used for local development as an adjacent dev system to the cloud.  The current as of mid 2023 top system from NVIDIA is the 4090.  For optimal performance purchase the MSI Suprim Liquid-X which is factory overclocked and contains an integration AIO 240mm liquid cooler.
 
+## NVIDIA Quatro GPUs for professional workstations
+The NVidia Quatro family of GPUs benefit from the following additional capabilities above consumer grade GEForce GPUs - however this comes at a higher cost.
+- Stability under sustained load due to additional binning
+- Improved performance under double precision floating point operations (for cases where deep learning benefits from not reducing precision)
+- ECC memory to reduce errors and crashes
+- Physical profiles to add single/dual slot closer placement
 
+### NVIDIA Quatro RTX A4000
+
+### NVIDIA Quatro RTX A4500 with NVlink
 ## 2023: NVIDIA RTX-4090 MSI Suprim Liquid-X 24Gb 16384 streaming cores on AIO Liquid Cooled Intel i9-13900KS 8/16 p/e core 128Gb
 ### Dual NVIDIA RTX-4090 MSI Suprim Liquid-X with 32768 streaming cores
 Running a dual 4090 Ada Lovelace architecture GPU setup will require the highest end components
