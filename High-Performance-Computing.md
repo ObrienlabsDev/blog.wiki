@@ -274,6 +274,32 @@ i9-13900K + GTX-4090 (2023)
 ### Dual L4 GPU
 - https://console.cloud.google.com/marketplace/product/nvidia/nvidia-rtx-virtual-workstation-windows-server-2022
 
+Check GPU status
+```
+PS C:\Users\michael> nvidia-smi
+Sun Aug 20 12:40:31 2023
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 536.25                 Driver Version: 536.25       CUDA Version: 12.2     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                     TCC/WDDM  | Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  NVIDIA L4                    WDDM  | 00000000:00:03.0 Off |                    0 |
+| N/A   43C    P8              13W /  72W |    126MiB / 23034MiB |      1%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+|   1  NVIDIA L4                    WDDM  | 00000000:00:04.0 Off |                    0 |
+| N/A   50C    P8              13W /  72W |      0MiB / 23034MiB |      0%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+
+no NVlink on L4's but we can still run cuda jobs across all GPUs using the PCIe bus
+
+PS C:\Users\michael> nvidia-smi nvlink --status -i 0
+PS C:\Users\michael>  nvidia-smi nvlink -g 0 -i 0
+```
+
 
 ## Reservations
 
