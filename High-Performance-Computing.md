@@ -378,6 +378,14 @@ Compare this to a dual GCP L4 which has the performance of a GTX-4060 TI but the
 
 <img width="373" alt="Screenshot 2023-07-27 at 10 31 52" src="https://github.com/ObrienlabsDev/blog/assets/24765473/a56af594-80b0-482b-ab02-b7a89047c4cd">
 
+Power
+
+<img width="743" alt="Screenshot 2023-08-20 at 11 45 15" src="https://github.com/ObrienlabsDev/blog/assets/24765473/762f83b2-a299-4e1a-abd5-33c3e0156f65">
+
+Thermals
+
+<img width="1020" alt="Screenshot 2023-08-20 at 11 46 07" src="https://github.com/ObrienlabsDev/blog/assets/24765473/9695b9b8-5afd-4f5e-817e-dbacd8f9b61a">
+
 ### Single NVIDIA RTX-4090
 
 <img width="885" alt="Screenshot 2023-07-04 at 21 10 45" src="https://github.com/ObrienlabsDev/blog/assets/24765473/a70b2c37-0c29-4f14-90ce-a18aeb4510df">
