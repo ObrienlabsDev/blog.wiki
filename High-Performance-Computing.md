@@ -20,7 +20,7 @@ Disclaimer: I am new to CUDA, I last worked with GPUs under DirectX 5.0 in 1999 
 - Turn off organization policies compute.vmExternalIpAccess and compute.requireShieldedVm before - see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/426 and https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/252 for details
 - Performance is expected lower than an Nvidia RTX-4090 (16384 cores) OC liquid cooled.  7700 ms vs 2200 ms on a PI calculation.
 
-Use L4 at US$2/h instead of A100's for now https://console.cloud.google.com/marketplace/product/nvidia/nvidia-rtx-virtual-workstation-windows-server-2022
+Use L4 (without NVlink) at US$2/h instead of A100's for now https://console.cloud.google.com/marketplace/product/nvidia/nvidia-rtx-virtual-workstation-windows-server-2022
   
 <img width="2043" alt="Screenshot 2023-07-15 at 00 51 59" src="https://github.com/ObrienlabsDev/blog/assets/24765473/44f376bf-7f68-453f-804d-ea0fbec8f63e">
 
