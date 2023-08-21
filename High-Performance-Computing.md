@@ -378,7 +378,8 @@ The NVidia Quatro (now RTX) family of GPUs benefit from the following additional
 
 
 ### NVIDIA Quatro RTX A4000
-The RTX-A4500 includes 112GBps NVlink 
+The RTX-A4000 does not include 112GBps NVlink like the A4500 and above.  Note: the Ada A4500 and above no longer have NVlink and rely on the [PCIe](https://en.wikipedia.org/wiki/PCI_Express#PCI_Express_4.0) Bus which runs at 2GBps per channel up to 32GBps in both directions for PCIe 4.0 x16 - where PCIe 5.0 doubles this to 63 GBps - which is half the speed of NVlink but only if we run the RTX cards on Xeon boards.  On z790 boards we split the cards into x8 - yielding 16GBps and in reality 8GBps.
+- https://www.nvidia.com/en-us/design-visualization/rtx-a4500/ 
 - https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/rtx/nvidia-rtx-a4500-datasheet.pdf
 - https://resources.nvidia.com/en-us-design-viz-stories-ep/rtx-4000-ada-datashe?lx=CCKW39&contentType=data-sheet
 
@@ -393,6 +394,9 @@ GTX-4000 Ampere generation - GA-104 under GPU benchmark load = 11 GFlops (20% of
 
 
 ### NVIDIA Quatro RTX A4500 with NVlink
+The RTX-A4500 includes 112GBps NVlink
+- https://www.nvidia.com/en-us/design-visualization/rtx-a4500/ 
+- https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/rtx/nvidia-rtx-a4500-datasheet.pdf
 ## 2023: NVIDIA RTX-4090 MSI Suprim Liquid-X 24Gb 16384 streaming cores on AIO Liquid Cooled Intel i9-13900KS 8/16 p/e core 128Gb
 ### Dual NVIDIA RTX-4090 MSI Suprim Liquid-X with 32768 streaming cores
 Running a dual 4090 Ada Lovelace architecture GPU setup will require the highest end components
