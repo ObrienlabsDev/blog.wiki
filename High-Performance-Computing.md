@@ -1,4 +1,4 @@
-# CUDA based HPC - ground to GCP cloud migration
+# CUDA based HPC - LLM Training - Ground to GCP Cloud migration
 Tracking - https://github.com/ObrienlabsDev/blog/issues/1
 
 # Presentation
@@ -39,8 +39,35 @@ An example from 2015 is an Intel i7-5820k 6 core Haswell-E and an NVIDIA GTX970 
 My current machine build is based on the Intel i9-13900K 8/16 core and an NVIDIA GTX4090 MSI Liquid-X - see the [Appendix A: Build your local HPC](#appendix-a-build-your-local-hpc)
 
 # Use Cases
+
+## LLM - Large Language Model Training
+- The start of transformers - - Google Brain - Transformer paper "Attention is all you need" https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf
+
+- https://mlcommons.org/en/
+- lora https://lmsys.org/blog/2023-03-30-vicuna/
+- https://huggingface.co/lmsys/vicuna-13b-delta-v1.1
+- https://github.com/lm-sys/FastChat
+- https://www.width.ai/post/train-and-deploy-vicuna-and-fastchat
+- https://www.projectpro.io/projects/data-science-projects/pytorch
+- https://github.com/facebookresearch/llama/issues/79
+- https://timdettmers.com/2023/01/30/which-gpu-for-deep-learning/
+- https://www.run.ai/guides/multi-gpu/kubernetes-gpu
+- https://www.run.ai/guides/multi-gpu/gpu-clusters
+- Infiniband https://store.nvidia.com/en-us/networking/store/?page=1&limit=9&locale=en-us
+- 65 billion parameter LLM on 2 x 4090 https://github.com/kuleshov-group/llmtune
+- https://www.linkedin.com/pulse/google-io-updates-training-65b-model-single-gpu-hf-agent-cherukuri
+- https://github.com/NVIDIA/nccl-tests/issues/117
+- http://people.csail.mit.edu/xchen/gpu-programming/
+- https://developers.google.com/machine-learning/crash-course/prereqs-and-prework
+- https://cloud.google.com/blog/products/compute/introducing-g2-vms-with-nvidia-l4-gpus https://www.nvidia.com/en-us/data-center/l4/
+- https://cloud.google.com/blog/products/ai-machine-learning/generative-ai-for-businesses-and-governments
+- Kubernetes and GPUs - https://cloud.google.com/kubernetes-engine/docs/how-to/gpus#overview
+
 ## Drone Streaming Entity Extraction Machine Learning
 - https://github.com/ObrienlabsDev/blog/wiki/Drone-Streaming-Extraction
+- Tracking Objects in Video - https://arxiv.org/pdf/2304.11968v2.pdf from https://www.linkedin.com/pulse/google-io-updates-training-65b-model-single-gpu-hf-agent-cherukuri
+- https://cloud.google.com/video-intelligence
+- https://cloud.google.com/blog/products/data-analytics/pubsub-cloud-storage-subscriptions-for-streaming-data-ingestion
 
 ## Collatz
 - https://en.wikipedia.org/wiki/Collatz_conjecture
@@ -339,18 +366,26 @@ PS C:\Users\michael>  nvidia-smi nvlink -g 0 -i 0
 # Appendix D: Build your local HPC
 CSPs like GCP provide for scalable on-demand GPUs like the A100. A properly configured local system can also be used for local development as an adjacent dev system to the cloud.  The current as of mid 2023 top system from NVIDIA is the 4090.  For optimal performance purchase the MSI Suprim Liquid-X which is factory overclocked and contains an integration AIO 240mm liquid cooler.
 
-## NVIDIA Quatro GPUs for professional workstations
-The NVidia Quatro family of GPUs benefit from the following additional capabilities above consumer grade GEForce GPUs - however this comes at a higher cost.
-- Stability under sustained load due to additional binning
+## NVIDIA Quatro RTX GPUs for professional workstations
+The NVidia Quatro (now RTX) family of GPUs benefit from the following additional capabilities above consumer grade GEForce GPUs - however this comes at a higher cost.
+
+- Stability and Durability under sustained load due to additional binning of select chips that have undergone additional testing by ISVs for TDP profiles. 
 - Improved performance under double precision floating point operations (for cases where deep learning benefits from not reducing precision)
 - ECC memory to reduce errors and crashes
+- Commercial Scientific/Design software mandates ECC memory
 - Physical profiles to add single/dual slot closer placement
+- Multi-GPU support up to generation Ampere via 112 GBps NVLink - for shared memory without using the PCIe x16 bus
+
 
 ### NVIDIA Quatro RTX A4000
+The RTX-A4500 includes 112GBps NVlink 
+- https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/rtx/nvidia-rtx-a4500-datasheet.pdf
+- https://resources.nvidia.com/en-us-design-viz-stories-ep/rtx-4000-ada-datashe?lx=CCKW39&contentType=data-sheet
 
+GTX-4000 Workstation Single Slot Placement
 <img width="1064" alt="Screenshot 2023-08-20 at 11 41 18" src="https://github.com/ObrienlabsDev/blog/assets/24765473/a93417fa-2d85-4fa6-9a01-a5370da1681e">
 
-
+GTX-4000 Ampere generation - GA-104 under GPU benchmark load = 11 GFlops (20% of a GTX-4090) - https://github.com/ObrienlabsDev/blog/wiki/High-Performance-Computing#appendix-g-benchmark-quatro-rtx-a4000-workstation-gpu---2021---ampere---ga104
 <img width="1360" alt="Screenshot 2023-08-20 at 09 45 25" src="https://github.com/ObrienlabsDev/blog/assets/24765473/20d37246-7890-46fd-8cfc-a395ee5efba9">
 
 <img width="1372" alt="Screenshot 2023-08-20 at 10 09 15" src="https://github.com/ObrienlabsDev/blog/assets/24765473/56415ab9-d845-4f7a-a20e-79fbd59ee10b">
@@ -756,6 +791,25 @@ Tested 1 GPUs:
 
 ```
 
+# Appendix Y: NVidia GPU Comparisons
+## GPU Matrix
+- https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units
+- https://askgeek.io/en/gpus/vs/NVIDIA_L4-vs-NVIDIA_NVIDIA-GeForce-RTX-4090
+## Data Center GPUs
+- https://cloud.google.com/nvidia
+- https://aws.amazon.com/nvidia/
+- Full 400 GBps NVLink
+- https://www.coreweave.com/products/hgx-h100
+- https://developer.nvidia.com/blog/breaking-mlperf-training-records-with-nvidia-h100-gpus/
+- https://nvidianews.nvidia.com/news/nvidia-announces-dgx-gh200-ai-supercomputer
+
+## Quatro : RTX Workstation GPUs
+- https://nvidianews.nvidia.com/news/nvidia-global-workstation-manufacturers-to-launch-powerful-systems-for-generative-ai-and-llm-development-content-creation-data-science
+- as of Ada generation - no more 112GBps NVLink - https://forums.developer.nvidia.com/t/rtx-a6000-ada-no-more-nv-link-even-on-pro-gpus/230874 and https://aecmag.com/workstations/nvidia-rtx-4000-4500-5000-ada-generation-gpus-launch/
+- https://www.nvidia.com/en-us/design-visualization/rtx-a4000/
+
+## GEForce : GTX Consumer GPUs
+- as of 40xx no more NVLink 
 
 # Appendix Z: Google Cloud Developer Day Presentation
 ## Plans
@@ -779,6 +833,7 @@ Tested 1 GPUs:
 - https://github.com/cloud-quickstart/nanoGPT
 - 65 billion parameter LLM on 2 x 4090 https://github.com/kuleshov-group/llmtune
 - https://www.linkedin.com/pulse/google-io-updates-training-65b-model-single-gpu-hf-agent-cherukuri
+- https://people.maths.ox.ac.uk/gilesm/cuda/lecs/lecs.pdf
 
 ## LLM Requirements
 - https://www.techtarget.com/searchstorage/news/366537138/Storages-role-in-generative-AI
