@@ -414,7 +414,7 @@ GPU running at 22% at 450 frames/sec, CPU at 100%
 
 
 - Compute Level: 8.9 (2023 current highest level)
-## 2020: Mobile NVIDIA Quadro RTX-5000 on Intel Xeon W 10855M 128Gb https://thinkstation-specs.com/thinkpad/p17/
+## 2020: Mobile NVIDIA Quadro RTX-5000 on [Intel Xeon W 10855M](https://en.wikipedia.org/wiki/List_of_Intel_Xeon_processors_(Comet_Lake-based)#Xeon_W-10855M) 128Gb https://thinkstation-specs.com/thinkpad/p17/
 ## 2015: NVIDIA GTX-970 4Gb or GTX-2070 8Gb on AIO Liquid Cooled Intel i7-5820k 6 core Haswell-E 64Gb
 # Links
 - https://sites.google.com/a/nirmauni.ac.in/cudacodes/ongoing-projects/automatic-conversion-of-source-code-for-c-to-cuda-c/converted-programs/calculate-value-of-pi
