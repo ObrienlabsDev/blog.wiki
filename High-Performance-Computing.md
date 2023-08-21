@@ -685,9 +685,27 @@ Tested 1 GPUs:
 
 
 # Appendix I: Benchmark Quatro RTX-5000 in Lenovo P17 Gen1 workstation GPU - 2018 - Turing - TU104
-- Mobile version of https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/quadro-product-literature/quadro-rtx-5000-data-sheet-us-nvidia-704120-r4-web.pdf
+- Mobile Xeon W-10855M 2.8-4.7GHz version of https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/quadro-product-literature/quadro-rtx-5000-data-sheet-us-nvidia-704120-r4-web.pdf
+
+Benchmark
+
+![image](https://github.com/ObrienlabsDev/blog/assets/24765473/3cac62a4-a44a-4ae7-be67-2415068aa369)
 
 ```
+
+PS C:\Users\micha> nvidia-smi
+Sun Aug 20 20:46:03 2023
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 536.67                 Driver Version: 536.67       CUDA Version: 12.2     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                     TCC/WDDM  | Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  Quadro RTX 5000              WDDM  | 00000000:01:00.0  On |                  N/A |
+| N/A   65C    P2             107W / 110W |  14998MiB / 16384MiB |    100%      Default |
+|                                         |                      |                  N/A |
+
 micha@LAPTOP-M4VQDR8K MINGW64 /c/_dev/gpu-burn (master)
 $ docker run --rm --gpus all gpu_burn
 
