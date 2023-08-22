@@ -795,6 +795,29 @@ Tested 1 GPUs:
 
 ```
 
+# Appendix X: Older GPUs
+## Fermi  
+## Kepler 
+## Maxwell
+### GTX-970
+```
+C:\_dev>nvidia-smi
+Mon Aug 21 20:33:09 2023
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 536.67                 Driver Version: 536.67       CUDA Version: 12.2     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                     TCC/WDDM  | Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  NVIDIA GeForce GTX 970       WDDM  | 00000000:01:00.0  On |                  N/A |
+|  0%   41C    P8              18W / 163W |    546MiB /  4096MiB |     13%      Default |
+
+```
+## Pascal
+## Volta
+## Ampere
+
 # Appendix Y: NVidia GPU Comparisons
 ## GPU Matrix
 - https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units
