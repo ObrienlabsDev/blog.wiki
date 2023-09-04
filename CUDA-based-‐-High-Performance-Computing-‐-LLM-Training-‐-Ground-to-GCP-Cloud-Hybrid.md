@@ -5,7 +5,7 @@ Tracking - https://github.com/ObrienlabsDev/blog/issues/1
 I am planning a talk around [CUDA](https://en.wikipedia.org/wiki/CUDA#GPUs_supported) on Google Cloud (GCP) at Invest Ottawa for early Oct 2023.  If you would like to attend let me know at fmichaelobrien at google.com.  I will be be posting the official 1-2h meet details mid Sept 2023 - just after [Google Next 23](https://cloud.withgoogle.com/next)
 
 # Abstract
-HPC and GPU computing where the use of streaming processors in NVidia GPUs can be done on custom equipment like a dual MS GTX 4090 at 58 x 2 TFlops running over 1000W with access to 2 sets of 24G vram and 32k (32768 cores).  If additional capacity or scaling is required then the use of cloud based GPUs like the Ada Lovelace L4 or L40 until the H100 is available late 2023 on GCP is advisable.
+HPC and GPU computing where the use of streaming processors in NVidia GPUs can be done on custom equipment like a dual MS GTX 4090 at 58 x 2 TFlops running over 1000W with access to 2 sets of 24G vram and 32k (32768 cores).  If additional capacity or scaling is required then the use of cloud based GPUs like the Ada Lovelace L4 or L40 until the Grade Hopper based H100 is available late 2023 (public preview as of 1 Sept 2023) on GCP is advisable.
 This article is a description of GPU onboarding to GCP from a development and throughput perspective with a focus from the ground up through C++ based CUDA up through layers of ML/deep-learning libraries towards use cases such as LLM training or real time video entitity extraction for example.
 
 We will review use of CUDA executables both in [NVidia workstation VMs](https://console.cloud.google.com/marketplace/product/nvidia/nvidia-rtx-virtual-workstation-windows-server-2022) on [GCP](https://cloud.google.com/compute/docs/virtual-workstation/windows-gpu) and via Kubernetes containers in [Kubeflow](https://www.kubeflow.org)
@@ -829,6 +829,11 @@ Mon Aug 21 20:33:09 2023
 - https://www.coreweave.com/products/hgx-h100
 - https://developer.nvidia.com/blog/breaking-mlperf-training-records-with-nvidia-h100-gpus/
 - https://nvidianews.nvidia.com/news/nvidia-announces-dgx-gh200-ai-supercomputer
+- H3 VMs with H100 GPUs are available on public preview in select regions (us-central1-a, europe-west4-b/c) 
+```
+gcloud compute instances create gpu-h100-usc1a --project=cuda-obs --zone=us-central1-a --machine-type=h3-standard-88 --network-interface=network-tier=PREMIUM,stack-type=IPV4_ONLY,subnet=default --maintenance-policy=TERMINATE --provisioning-model=STANDARD --service-account=816469424864-compute@developer.gserviceaccount.com --scopes=https://www.googleapis.com/auth/cloud-platform --tags=http-server,https-server --create-disk=auto-delete=yes,boot=yes,device-name=gpu-h100-usc1a,image=projects/debian-cloud/global/images/debian-11-bullseye-v20230814,mode=rw,size=10,type=projects/cuda-obs/zones/us-central1-a/diskTypes/pd-balanced --no-shielded-secure-boot --shielded-vtpm --shielded-integrity-monitoring --labels=goog-ec-src=vm_add-gcloud --reservation-affinity=any
+```
+
 
 ## Quatro : RTX Workstation GPUs
 - https://nvidianews.nvidia.com/news/nvidia-global-workstation-manufacturers-to-launch-powerful-systems-for-generative-ai-and-llm-development-content-creation-data-science
