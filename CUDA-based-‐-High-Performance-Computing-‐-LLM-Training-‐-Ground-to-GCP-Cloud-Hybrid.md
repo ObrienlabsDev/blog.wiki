@@ -1,5 +1,5 @@
 # CUDA based HPC - LLM Training - Ground to GCP Cloud migration
-Tracking - https://github.com/ObrienlabsDev/blog/issues/1
+Tracking - https://github.com/ObrienlabsDev/blog/issues/1 and https://github.com/ObrienlabsDev/blog/issues/6
 
 # Presentation
 I am planning a talk around [CUDA](https://en.wikipedia.org/wiki/CUDA#GPUs_supported) on Google Cloud (GCP) at Invest Ottawa for early Oct 2023.  If you would like to attend let me know at fmichaelobrien at google.com.  I will be be posting the official 1-2h meet details mid Sept 2023 - just after [Google Next 23](https://cloud.withgoogle.com/next)
