@@ -38,6 +38,7 @@ An example from 2015 is an Intel i7-5820k 6 core Haswell-E and an NVIDIA GTX970 
 My current machine build is based on the Intel i9-13900K 8/16 core and an NVIDIA GTX4090 MSI Liquid-X - see the [Appendix A: Build your local HPC](#appendix-a-build-your-local-hpc)
 
 # Use Cases
+- see https://github.com/ObrienlabsDev/blog/wiki/CUDA-based-%E2%80%90-High-Performance-Computing-%E2%80%90-LLM-Training-%E2%80%90-Ground-to-GCP-Cloud-Hybrid#gcp-hpc-vs-on-prem-hpc---llm-from-scratch-as-part-of-preparing-for-generative-ai
 
 ## LLM - Large Language Model Training
 - The start of transformers - - Google Brain - Transformer paper "Attention is all you need" https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf
