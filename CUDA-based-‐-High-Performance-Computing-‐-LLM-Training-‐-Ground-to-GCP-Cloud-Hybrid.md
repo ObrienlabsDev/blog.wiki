@@ -33,7 +33,6 @@ Via RDP (pw change) default open port - us-central1 (see also sa) on g2-standard
 
 ### CUDA on Prem
 
-
 Get yourself a good machine for local development before offloading to GCP for compute tasks.
 An example from 2015 is an Intel i7-5820k 6 core Haswell-E and an NVIDIA GTX970 or newer 2070.
 My current machine build is based on the Intel i9-13900K 8/16 core and an NVIDIA GTX4090 MSI Liquid-X - see the [Appendix A: Build your local HPC](#appendix-a-build-your-local-hpc)
@@ -62,6 +61,7 @@ My current machine build is based on the Intel i9-13900K 8/16 core and an NVIDIA
 - https://cloud.google.com/blog/products/compute/introducing-g2-vms-with-nvidia-l4-gpus https://www.nvidia.com/en-us/data-center/l4/
 - https://cloud.google.com/blog/products/ai-machine-learning/generative-ai-for-businesses-and-governments
 - Kubernetes and GPUs - https://cloud.google.com/kubernetes-engine/docs/how-to/gpus#overview
+- LLM from scratch using JAX - https://jaykmody.com/blog/gpt-from-scratch/
 
 ## Drone Streaming Entity Extraction Machine Learning
 - https://github.com/ObrienlabsDev/blog/wiki/Drone-Streaming-Extraction
@@ -843,9 +843,18 @@ gcloud compute instances create gpu-h100-usc1a --project=cuda-obs --zone=us-cent
 ## GEForce : GTX Consumer GPUs
 - as of 40xx no more NVLink 
 
-# Appendix Z: Google Cloud Developer Day Presentation
+# Appendix Z1: Google Cloud Developer Day Presentation
 ## Plans
-- GCP HPC vs On-Prem HPC - for live drone AI Entity Extraction
+- GCP HPC vs On-Prem HPC - LLM from scratch as part of preparing for Generative AI
+- alternate: GCP HPC vs On-Prem HPC - for live drone AI Entity Extraction
+
+## GCP HPC vs On-Prem HPC - LLM from scratch as part of preparing for Generative AI
+## Walkthrough
+
+Start with the following site - read it in its entirety
+https://jaykmody.com/blog/gpt-from-scratch/
+
+
 
 ## Code
 
