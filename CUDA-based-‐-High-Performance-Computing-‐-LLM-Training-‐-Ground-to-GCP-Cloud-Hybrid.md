@@ -854,6 +854,8 @@ gcloud compute instances create gpu-h100-usc1a --project=cuda-obs --zone=us-cent
 
 Start with the following site - read it in its entirety
 https://jaykmody.com/blog/gpt-from-scratch/
+or
+https://github.com/lm-sys/FastChat
 
 
 
