@@ -1,0 +1,89 @@
+
+## Example public HTTPS REST call to big query
+
+Public/private bq rest calls
+public first
+
+
+get auth token
+https://cloud.google.com/bigquery/docs/authorization
+https://cloud.google.com/docs/authentication/provide-credentials-adc#how-to
+https://github.com/GoogleCloudPlatform/shell-samples/blob/HEAD/bigquery/authorization/snippets.sh
+```
+gcloud auth application-default login
+```
+after we work with
+```
+ gcloud auth application-default print-access-token
+ACCESS_TOKEN="$(gcloud auth application-default print-access-token)"
+```
+create a default big query table - in this case one of my GPS data exports
+
+[201611185_gps_distinct_rollerblad.csv](https://github.com/ObrienlabsDev/blog/files/12587522/201611185_gps_distinct_rollerblad.csv)
+
+<img width="1825" alt="Screenshot 2023-09-12 at 10 24 57" src="https://github.com/ObrienlabsDev/blog/assets/24765473/dee57cfb-a449-41ac-9acf-6e4d6ab665ec">
+
+
+```
+biometric:benchmark michaelobrien$ export GOOGLE_CLOUD_PROJECT=bigquery-ol
+biometric:benchmark michaelobrien$ curl -H "Authorization: Bearer $ACCESS_TOKEN" \
+>   "https://www.googleapis.com/bigquery/v2/projects/$GOOGLE_CLOUD_PROJECT/datasets"
+{
+  "kind": "bigquery#datasetList",
+  "etag": "irRvAdMvQcDWywbnuMPyBg==",
+  "datasets": [
+    {
+      "kind": "bigquery#dataset",
+      "id": "bigquery-ol:rollerblade",
+      "datasetReference": {
+        "datasetId": "rollerblade",
+        "projectId": "bigquery-ol"
+      },
+      "location": "northamerica-northeast1"
+    }
+  ]
+}
+
+curl -H "Authorization: Bearer $ACCESS_TOKEN"  https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-ol/datasets/rollerblade
+{
+  "kind": "bigquery#dataset",
+  "etag": "YGr4j2cVE8o77F0DFWySFg==",
+  "id": "bigquery-ol:rollerblade",
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-ol/datasets/rollerblade",
+  "datasetReference": {
+    "datasetId": "rollerblade",
+    "projectId": "bigquery-ol"
+  },
+  ...
+}
+
+biometric:benchmark michaelobrien$ curl -H "Authorization: Bearer $ACCESS_TOKEN"  https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-ol/datasets/rollerblade/tables/rollerblade/data?maxResults=2
+{
+  "kind": "bigquery#tableDataList",
+  "etag": "wVKEep3xEdb51S3g1w7o3w==",
+  "totalRows": "4331",
+  "pageToken": "BHGUBPMJRIAQAAASAUIIBAEAAUNAICACCABCB77777777777757SUACKQAAQUSYKCYFAWYTJM5YXKZLSPEWW63ARQX7PZB65AAAAAEQLOJXWY3DFOJRGYYLEMUNCINLEHE2GIYTEHEWWMMJUMUWTIM3GMQWTQZJQMYWTEMJVGFRWEOJTME3DMMQSBNZG63DMMVZGE3DBMRSRUJBYG5RTQNZUGM3S2YZZGBSC2NBWGVTC2OJYGA4C2ZJXGY4WGMBTGRSGEMLE",
+  "rows": [
+    {
+      "f": [
+        {
+          "v": "45.424712"
+        },
+        {
+          "v": "-75.698209"
+        }
+      ]
+    },
+    {
+      "f": [
+        {
+          "v": "45.424712"
+        },
+        {
+          "v": "-75.6949"
+        }
+      ]
+    }
+  ]
+}
+```
