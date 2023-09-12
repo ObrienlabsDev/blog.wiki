@@ -27,8 +27,7 @@ create a default big query table - in this case one of my GPS data exports
 
 ```
 biometric:benchmark michaelobrien$ export GOOGLE_CLOUD_PROJECT=bigquery-ol
-biometric:benchmark michaelobrien$ curl -H "Authorization: Bearer $ACCESS_TOKEN" \
->   "https://www.googleapis.com/bigquery/v2/projects/$GOOGLE_CLOUD_PROJECT/datasets"
+biometric:benchmark michaelobrien$ curl -H "Authorization: Bearer $ACCESS_TOKEN" "https://www.googleapis.com/bigquery/v2/projects/$GOOGLE_CLOUD_PROJECT/datasets"
 {
   "kind": "bigquery#datasetList",
   "etag": "irRvAdMvQcDWywbnuMPyBg==",
@@ -94,4 +93,37 @@ biometric:benchmark michaelobrien$ curl -H "Authorization: Bearer $ACCESS_TOKEN"
 ### Issue: cannot add quota project - verify you pasted the auth URL to the right GCP account
 ```
 Cannot add the project "vpn-aws-obs" to ADC as the quota project because the account in ADC does not have the "serviceusage.services.use" permission on this project. You might receive a "quota_exceeded" or "API not enabled" error. Run $ gcloud auth application-default set-quota-project to add a quota project.
+```
+
+```
+ubuntu@ip-10-51-1-185:~$ curl -H "Authorization: Bearer $ACCESS_TOKENcurl -H "Authorization: Bearer $ACCESS_TOKEN"  https://bigquery.googleapis.com/bigquery/v2/projects/vpn-aws-obs/datasets/rollerblade/tables/rollerblade/data?maxResults=2
+{
+  "kind": "bigquery#tableDataList",
+  "etag": "xTHaKWTlPPkd2/tRo1kgDQ==",
+  "totalRows": "4331",
+  "pageToken": "BHQG7VMKRIAQAAASAUIIBAEAAUNAICACCABCB77777777777757SUACKQAAQUSYKCYFAW5TQNYWWC53TFVXWE4YR5ADGWH7PAAAAAEQLOJXWY3DFOJRGYYLEMUNCINZRGMYTONRXGYWTEZRSGIWTIMRUGYWTQZLEMYWTINDGGM4WKNDEGQ4WGYISBNZG63DMMVZGE3DBMRSRUJBQMRRWGY3DHEZS2YRVGI3S2NBSG44C2OLBHE2C2YZVMQZWKNDEMRQTSZJW",
+  "rows": [
+    {
+      "f": [
+        {
+          "v": "45.424712"
+        },
+        {
+          "v": "-75.698209"
+        }
+      ]
+    },
+    {
+      "f": [
+        {
+          "v": "45.424712"
+        },
+        {
+          "v": "-75.6949"
+        }
+      ]
+    }
+  ]
+}
+
 ```
