@@ -88,3 +88,10 @@ biometric:benchmark michaelobrien$ curl -H "Authorization: Bearer $ACCESS_TOKEN"
   ]
 }
 ```
+
+## On AWS EC2 VM
+
+### Issue: cannot add quota project - verify you pasted the auth URL to the right GCP account
+```
+Cannot add the project "vpn-aws-obs" to ADC as the quota project because the account in ADC does not have the "serviceusage.services.use" permission on this project. You might receive a "quota_exceeded" or "API not enabled" error. Run $ gcloud auth application-default set-quota-project to add a quota project.
+```
