@@ -3,6 +3,7 @@
 
 Public/private bq rest calls
 public first
+Private Service Connect second
 
 
 get auth token
