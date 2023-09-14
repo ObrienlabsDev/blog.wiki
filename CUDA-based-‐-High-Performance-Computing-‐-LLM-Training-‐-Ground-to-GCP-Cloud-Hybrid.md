@@ -865,6 +865,8 @@ https://github.com/lm-sys/FastChat
 
 # Training
 - https://course.fast.ai/
+- Start with Introduction to Generative AI Learning Path at GCP - https://www.cloudskillsboost.google/journeys/118
+- Next - Generative AI for Developers Learning Path at GCP - https://www.cloudskillsboost.google/journeys/183
 
 # Resources
 ##  Richard Ansorge of Cambridge
