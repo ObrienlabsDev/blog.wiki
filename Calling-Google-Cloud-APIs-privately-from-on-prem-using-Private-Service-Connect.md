@@ -127,3 +127,7 @@ ubuntu@ip-10-51-1-185:~$ curl -H "Authorization: Bearer $ACCESS_TOKENcurl -H "Au
 }
 
 ```
+
+# References
+- https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/299
+- https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/494
