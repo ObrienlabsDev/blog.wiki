@@ -1,3 +1,6 @@
+## Architecture
+20230913
+<img width="1552" alt="Screenshot 2023-09-15 at 14 23 55" src="https://github.com/ObrienlabsDev/blog/assets/24765473/a81ac175-0e9e-4d75-9fe5-696258be490f">
 
 ## Example public HTTPS REST call to big query
 
