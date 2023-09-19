@@ -883,3 +883,19 @@ https://github.com/lm-sys/FastChat
 
 ## LLM Requirements
 - https://www.techtarget.com/searchstorage/news/366537138/Storages-role-in-generative-AI
+
+
+## Appendix: GPU Chips
+### Data Center: 
+Grace Hopper (Ada Lovelace gen) H100
+
+Ampere/Lovelace : L40, L40s
+
+### Professional: RTX
+
+Pascal
+Volta
+Tesla
+Ampere
+Ada Lovelace
+### Consumer: Geforce 
