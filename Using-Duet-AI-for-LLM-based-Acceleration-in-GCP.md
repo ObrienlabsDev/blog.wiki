@@ -4,6 +4,10 @@
 
 ![image](https://github.com/ObrienlabsDev/blog/assets/24765473/91e10e11-13e3-41e1-9883-4281b8dff28b)
 
+Assign license
+![image](https://github.com/ObrienlabsDev/blog/assets/24765473/db5b3127-aabc-40cd-b28e-fca0cf88113f)
+
+
 # Sign up for Duet AI access
 - https://cloud.google.com/earlyaccess/duet-ai/join?hl=en
 
