@@ -1,4 +1,5 @@
 # Sign up for Duet AI for Workspace Enterprise
+- Duet AI is available for Business Standard and above
 - Workspace Enterprise plus is $39/month
 - Duet AI for Google Workspace Enterprise is also $39/month
 
@@ -8,7 +9,8 @@ Assign licenses
 ![image](https://github.com/ObrienlabsDev/blog/assets/24765473/db5b3127-aabc-40cd-b28e-fca0cf88113f)
 
 Review Documentation
-https://apps.google.com/supportwidget/articlehome?hl=en&article_url=https%3A%2F%2Fsupport.google.com%2Fa%2Fanswer%2F13623623%3Fhl%3Den&assistant_id=generic-unu&product_context=13623623&product_name=UnuFlow&trigger_context=a
+- https://apps.google.com/supportwidget/articlehome?hl=en&article_url=https%3A%2F%2Fsupport.google.com%2Fa%2Fanswer%2F13623623%3Fhl%3Den&assistant_id=generic-unu&product_context=13623623&product_name=UnuFlow&trigger_context=a
+- https://support.google.com/docs/answer/13951829?visit_id=638309968615425192-3408007188&p=duet-help-me-visualize&rd=1
 
 # Sign up for Duet AI access
 - https://cloud.google.com/earlyaccess/duet-ai/join?hl=en
