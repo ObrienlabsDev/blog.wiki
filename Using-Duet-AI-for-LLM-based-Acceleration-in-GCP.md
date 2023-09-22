@@ -1,3 +1,9 @@
+# Sign up for Duet AI for Workspace Enterprise
+- Workspace Enterprise plus is $39/month
+- Duet AI for Google Workspace Enterprise is also $39/month
+
+![image](https://github.com/ObrienlabsDev/blog/assets/24765473/91e10e11-13e3-41e1-9883-4281b8dff28b)
+
 # Sign up for Duet AI access
 - https://cloud.google.com/earlyaccess/duet-ai/join?hl=en
 
