@@ -4,9 +4,11 @@
 
 ![image](https://github.com/ObrienlabsDev/blog/assets/24765473/91e10e11-13e3-41e1-9883-4281b8dff28b)
 
-Assign license
+Assign licenses
 ![image](https://github.com/ObrienlabsDev/blog/assets/24765473/db5b3127-aabc-40cd-b28e-fca0cf88113f)
 
+Review Documentation
+https://apps.google.com/supportwidget/articlehome?hl=en&article_url=https%3A%2F%2Fsupport.google.com%2Fa%2Fanswer%2F13623623%3Fhl%3Den&assistant_id=generic-unu&product_context=13623623&product_name=UnuFlow&trigger_context=a
 
 # Sign up for Duet AI access
 - https://cloud.google.com/earlyaccess/duet-ai/join?hl=en
