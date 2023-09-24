@@ -860,6 +860,35 @@ https://github.com/lm-sys/FastChat
 
 
 ## Code
+### Run CUDA in docker
+
+See https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/index.html
+```
+runtime
+docker run -dit --name cuda-runtime nvidia/cuda:11.8.0-runtime-ubi8
+or dev
+docker run -dit --name cuda-devel nvidia/cuda:11.8.0-devel-ubi8
+```
+
+Ubuntu image 
+```
+FROM ubuntu:22.04
+
+RUN apt-get update && apt-get -y install sudo
+
+RUN useradd -m docker && echo "docker:docker" | chpasswd && adduser docker sudo
+
+RUN apt-get install curl -y
+RUN apt-get install gpg -y
+
+# https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html
+RUN curl -fsSL https://nvidia.github.io/libnvidia-container/gpgkey | sudo gpg --dearmor -o /usr/share/keyrings/nvidia-container-toolkit-keyring.gpg && curl -s -L https://nvidia.github.io/libnvidia-container/stable/deb/nvidia-container-toolkit.list | sed 's#deb https://#deb [signed-by=/usr/share/keyrings/nvidia-container-toolkit-keyring.gpg] https://#g' | sudo tee /etc/apt/sources.list.d/nvidia-container-toolkit.list && sudo apt-get update
+RUN sudo apt-get install -y nvidia-container-toolkit
+USER docker
+CMD /bin/bash
+
+```
+
 
 ## Demo
 
