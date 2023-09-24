@@ -887,6 +887,9 @@ RUN sudo apt-get install -y nvidia-container-toolkit
 USER docker
 CMD /bin/bash
 
+
+sudo nvidia-ctk runtime configure --runtime=docker
+
 ```
 
 
