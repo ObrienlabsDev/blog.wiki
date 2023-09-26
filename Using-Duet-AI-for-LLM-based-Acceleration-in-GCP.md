@@ -2,6 +2,7 @@
 - Duet AI is available for Business Standard and above
 - Workspace Enterprise plus is $39/month
 - Duet AI for Google Workspace Enterprise is also $39/month
+- Duet AI is powered by PALM 2 - see https://blog.google/technology/ai/google-palm-2-ai-large-language-model/
 
 ![image](https://github.com/ObrienlabsDev/blog/assets/24765473/91e10e11-13e3-41e1-9883-4281b8dff28b)
 
