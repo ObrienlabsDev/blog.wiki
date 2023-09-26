@@ -44,7 +44,11 @@ Help Token: AVzH8v0tE5xnAjZra7DvxFbsXsBQScXE7r070bsRIQzGvcVcgDV0ULvMQ81VqyWZeOXB
   reason: AUTH_PERMISSION_DENIED
 ```
 As of 20230921: API can be enabled
+
+cloudaicompanion.googleapis.com' was provisioned as of Thu Sep 21 03:21:59 PM UTC 2023
 ```
+
+
 michael@cloudshell:~ (duet-ai-old)$ gcloud services enable cloudaicompanion.googleapis.com --project duet-ai-old
 Operation "operations/acat.p2-992638337172-21bd0ce8-a7dd-42c9-8547-e63a4e45a590" finished successfully.
 ```
