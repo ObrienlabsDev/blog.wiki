@@ -913,6 +913,8 @@ sudo nvidia-ctk runtime configure --runtime=docker
 - https://www.linkedin.com/pulse/google-io-updates-training-65b-model-single-gpu-hf-agent-cherukuri
 - https://people.maths.ox.ac.uk/gilesm/cuda/lecs/lecs.pdf
 
+## News
+- https://venturebeat.com/ai/mistral-ai-europe-startup-releases-mistral-7b-model/
 ## LLM Requirements
 - https://www.techtarget.com/searchstorage/news/366537138/Storages-role-in-generative-AI
 
