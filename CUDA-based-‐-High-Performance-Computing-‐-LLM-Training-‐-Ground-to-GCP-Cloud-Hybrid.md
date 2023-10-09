@@ -860,7 +860,49 @@ https://github.com/lm-sys/FastChat
 
 
 ## Code
+### Run Tensorflow in docker
+### Run CUDA in Kubernetes
 ### Run CUDA in docker
+
+- https://docs.nvidia.com/datacenter/cloud-native/#overview
+- https://hub.docker.com/r/nvidia/cuda/tags
+### Dockerfile
+```
+FROM nvidia/cuda:12.2.0-devel-ubi8
+CMD nvidia-smi
+```
+
+```
+docker build -t nvidia-smi .
+docker run --rm --gpus all nvidia-smi 
+
+Mon Oct  9 20:23:27 2023
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 535.86.01              Driver Version: 536.67       CUDA Version: 12.2     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  Quadro P1000                   On  | 00000000:01:00.0  On |                  N/A |
+| N/A   45C    P8              N/A /  20W |    543MiB /  4096MiB |      4%      Default |
+```
+
+The key to GPU passthrough to docker is the --gpus variable - if you don't set it you will get the following
+
+```
+$ docker run --rm nvidia-smi
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+/bin/sh: nvidia-smi: command not found
+```
+
+#### CUDA runtime in docker
+
+#### CUDA development in docker
 
 See https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/index.html
 ```
