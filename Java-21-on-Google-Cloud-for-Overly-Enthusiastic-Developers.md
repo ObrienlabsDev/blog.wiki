@@ -1,4 +1,4 @@
-21 is out....
+21 is out....https://www.oracle.com/java/technologies/downloads/#jdk21-windows
 see https://github.com/ObrienlabsDev/blog/issues/16
 
 ## Java 21 performance for BigInteger is 1.5x Java 17
