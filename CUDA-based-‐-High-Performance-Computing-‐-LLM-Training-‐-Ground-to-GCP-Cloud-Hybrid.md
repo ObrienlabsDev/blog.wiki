@@ -61,6 +61,7 @@ My current machine build is based on the Intel i9-13900K 8/16 core and an NVIDIA
 - https://developers.google.com/machine-learning/crash-course/prereqs-and-prework
 - https://cloud.google.com/blog/products/compute/introducing-g2-vms-with-nvidia-l4-gpus https://www.nvidia.com/en-us/data-center/l4/
 - https://cloud.google.com/blog/products/ai-machine-learning/generative-ai-for-businesses-and-governments
+- https://www.aboutamazon.com/news/aws/aws-amazon-bedrock-general-availability-generative-ai-innovations
 - Kubernetes and GPUs - https://cloud.google.com/kubernetes-engine/docs/how-to/gpus#overview
 - LLM from scratch using JAX - https://jaykmody.com/blog/gpt-from-scratch/
 
