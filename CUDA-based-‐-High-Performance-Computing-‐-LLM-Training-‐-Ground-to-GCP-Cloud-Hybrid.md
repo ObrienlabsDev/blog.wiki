@@ -378,7 +378,6 @@ The NVidia Quatro (now RTX) family of GPUs benefit from the following additional
 - Physical profiles to add single/dual slot closer placement
 - Multi-GPU support up to generation Ampere via 112 GBps NVLink - for shared memory without using the PCIe x16 bus
 
-
 ### NVIDIA Quatro RTX A4000
 The RTX-A4000 does not include 112GBps NVlink like the A4500 and above.  Note: the Ada A4500 and above no longer have NVlink and rely on the [PCIe](https://en.wikipedia.org/wiki/PCI_Express#PCI_Express_4.0) Bus which runs at 2GBps per channel up to 32GBps in both directions for PCIe 4.0 x16 - where PCIe 5.0 doubles this to 63 GBps - which is half the speed of NVlink but only if we run the RTX cards on Xeon boards.  On z790 boards we split the cards into x8 - yielding 16GBps and in reality 8GBps.
 - https://www.nvidia.com/en-us/design-visualization/rtx-a4500/ 
@@ -399,16 +398,24 @@ GTX-4000 Ampere generation - GA-104 under GPU benchmark load = 11 GFlops (20% of
 The RTX-A4500 includes 112GBps NVlink
 - https://www.nvidia.com/en-us/design-visualization/rtx-a4500/ 
 - https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/rtx/nvidia-rtx-a4500-datasheet.pdf
+
+#### RTX-A4500 Ampere generation professional workstation cards
+<img width="1447" alt="Screenshot 2023-10-29 at 13 39 43" src="https://github.com/ObrienlabsDev/blog/assets/24765473/aa416e99-1451-44b1-9b95-1657ac6c64b6">
+
 ## 2023: NVIDIA RTX-4090 MSI Suprim Liquid-X 24Gb 16384 streaming cores on AIO Liquid Cooled Intel i9-13900KS 8/16 p/e core 128Gb
 ### Dual NVIDIA RTX-4090 MSI Suprim Liquid-X with 32768 streaming cores
 Running a dual 4090 Ada Lovelace architecture GPU setup will require the highest end components
+
+### GTX-4090 Ada generation consumer cards
+<img width="1438" alt="Screenshot 2023-10-29 at 13 44 47" src="https://github.com/ObrienlabsDev/blog/assets/24765473/c964b8a7-0b31-4450-96cf-a803fba0b387">
+<img width="1191" alt="Screenshot 2023-10-29 at 13 46 12" src="https://github.com/ObrienlabsDev/blog/assets/24765473/1a020a26-e19a-4f98-bf72-adcc8ec4d075">
+
 - Power supply must be 1600W for two reasons.  Each 4090 card requires 4 separate PCI power connectors - combine this with 2 CPU power connectors to the motherboard and you require 10 8-pin power outputs.  Most 1500W supplies only have 9.  The second reason is that a power supply is most efficient running at 50% load.  As you will be running up to 11A or close to 1400W you need to have some room.  Running a 3rd 4090 is infeasible as it would overload the 1800W fuse on a single 15A line.
 - Cost $10100 ($1000 CPU + $6000 2 xGPU + $800 motherboard + $800 192G ram + $500 AIO + $600 2 x nVMe SSD + $200 7000 case for 2 4090 coolers + $200 OS) - amortize this over 4 years to get $210/month
 - [Electricity](https://hydroottawa.com/en/accounts-services/accounts/rates-conditions/residential-rates) cost: $0.15 to $0.03 KWh.  Double this for debt retirement... and an average of $0.15 KWh or $110/month for a max load dual 4090
 - Total cost of dual 4090 on-prem workstation is $320/month
 Compare this to a dual GCP L4 which has the performance of a GTX-4060 TI but the memory (24g) of a GTX-4090 running
 
-2h = 
 
 #### Runtime Metrics
 - CPU Power: Separate 340 watts peak
