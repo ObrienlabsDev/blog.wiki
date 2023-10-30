@@ -732,7 +732,7 @@ Tested 1 GPUs:
 # Appendix H: Benchmark Quad GCP L4 - no NVlink GPUs
 
 
-# Appendix I: Benchmark Quatro RTX-5000 in Lenovo P17 Gen1 workstation GPU - 2018 - Turing - TU104
+# Appendix I: Benchmark Quadro RTX-5000 in Lenovo P17 Gen1 workstation GPU - 2018 - Turing - TU104
 - Mobile Xeon W-10855M 2.8-4.7GHz version of https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/quadro-product-literature/quadro-rtx-5000-data-sheet-us-nvidia-704120-r4-web.pdf
 
 Benchmark
@@ -804,6 +804,69 @@ Tested 1 GPUs:
 
 ```
 
+# Appendix J: RTX-3500 Ada generation mobile GPU in Lenovo P1 Gen 6 - i13800H - 202310 
+
+```
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+GPU 0: NVIDIA RTX 3500 Ada Generation Laptop GPU (UUID: GPU-25326b0f-ad93-c319-7027-b0029d4aee8e)
+Using compare file: compare.ptx
+Burning for 60 seconds.
+13.3%  proc'd: 74 (11539 Gflop/s)   errors: 0   temps: 77 C
+        Summary at:   Mon Oct 30 23:44:52 UTC 2023
+
+25.0%  proc'd: 111 (11484 Gflop/s)   errors: 0   temps: 80 C
+        Summary at:   Mon Oct 30 23:44:59 UTC 2023
+
+36.7%  proc'd: 222 (11651 Gflop/s)   errors: 0   temps: 81 C
+        Summary at:   Mon Oct 30 23:45:06 UTC 2023
+
+48.3%  proc'd: 296 (11519 Gflop/s)   errors: 0   temps: 81 C
+        Summary at:   Mon Oct 30 23:45:13 UTC 2023
+
+61.7%  proc'd: 370 (11379 Gflop/s)   errors: 0   temps: 83 C
+        Summary at:   Mon Oct 30 23:45:21 UTC 2023
+
+75.0%  proc'd: 444 (12958 Gflop/s)   errors: 0   temps: 85 C
+        Summary at:   Mon Oct 30 23:45:29 UTC 2023
+
+86.7%  proc'd: 555 (12996 Gflop/s)   errors: 0   temps: 85 C
+        Summary at:   Mon Oct 30 23:45:36 UTC 2023
+
+100.0%  proc'd: 629 (13163 Gflop/s)   errors: 0   temps: 85 C
+        Summary at:   Mon Oct 30 23:45:44 UTC 2023
+
+100.0%  proc'd: 666 (13124 Gflop/s)   errors: 0   temps: 85 C
+Killing processes with SIGTERM (soft kill)
+Using compare file: compare.ptx
+Burning for 60 seconds.
+Initialized device 0 with 12281 MB of memory (11119 MB available, using 10007 MB of it), using FLOATS
+Results are 268435456 bytes each, thus performing 37 iterations
+Freed memory for dev 0
+Uninitted cublas
+done
+
+Tested 1 GPUs:
+        GPU 0: OK
+
+micha@p1gen6 MINGW64 /c/wse_github/gpu-burn (master)
+$ nvidia-smi
+Mon Oct 30 19:48:43 2023
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 545.84                 Driver Version: 545.84       CUDA Version: 12.3     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                     TCC/WDDM  | Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  NVIDIA RTX 3500 Ada Gene...  WDDM  | 00000000:01:00.0 Off |                  Off |
+| N/A   51C    P8               7W / 102W |    122MiB / 12282MiB |      0%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+
+
+
+```
 # Appendix X: Older GPUs
 ## Fermi  
 ## Kepler 
@@ -844,7 +907,7 @@ gcloud compute instances create gpu-h100-usc1a --project=cuda-obs --zone=us-cent
 ```
 
 
-## Quatro : RTX Workstation GPUs
+## Quadro : RTX Workstation GPUs
 - https://nvidianews.nvidia.com/news/nvidia-global-workstation-manufacturers-to-launch-powerful-systems-for-generative-ai-and-llm-development-content-creation-data-science
 - as of Ada generation - no more 112GBps NVLink - https://forums.developer.nvidia.com/t/rtx-a6000-ada-no-more-nv-link-even-on-pro-gpus/230874 and https://aecmag.com/workstations/nvidia-rtx-4000-4500-5000-ada-generation-gpus-launch/
 - https://www.nvidia.com/en-us/design-visualization/rtx-a4000/
