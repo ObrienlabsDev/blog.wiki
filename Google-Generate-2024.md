@@ -20,6 +20,7 @@ https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-LSI_
 - Tel Aviv - https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-TLV_2024-01-09,TLV-LHR_2024-01-11&ad=1&yad=0&ch=0&inf=0&cabin=M&flex=LOWEST&usedChangeSearch=true&ond=1
 - Munich https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-MUC_2024-01-08,MUC-LHR_2024-01-10&ad=1&yad=0&ch=0&inf=0&cabin=M&flex=LOWEST&usedChangeSearch=true&ond=1
 - C**openhagen ribersborgs stronden** Malmo https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-CPH_2024-01-09,CPH-LHR_2024-01-11&ad=1&yad=0&ch=0&inf=0&cabin=M&flex=LOWEST&usedChangeSearch=true&ond=1
+- https://www.google.com/maps/place/Juno+Beach/@49.3385369,-1.769893,8z/data=!4m6!3m5!1s0x480a58c8ce54c08d:0xd3f21873403f5a7b!8m2!3d49.3357502!4d-0.4525844!16zL20vMGdjNjY?entry=ttu
 - Glasgow
 - Manchester
 - (dark sky UK)
