@@ -9,6 +9,7 @@
 https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-EDI_2024-01-08,EDI-LHR_2024-01-10&ad=1&yad=0&ch=0&inf=0&cabin=M&flex=LOWEST&usedChangeSearch=true&ond=1
 https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-LSI_2024-01-08,LSI-LHR_2024-01-10&ad=1&yad=0&ch=0&inf=0&cabin=M&flex=LOWEST&usedChangeSearch=true&ond=1
 - Dublin https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-DUB_2024-01-01,DUB-LHR_2024-01-03&ad=1&yad=0&ch=0&inf=0&cabin=M&flex=LOWEST&usedChangeSearch=true&ond=1
+- Amsterdam https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-AMS_2024-01-08,AMS-LHR_2024-01-10&ad=1&yad=0&ch=0&inf=0&cabin=M&flex=LOWEST&usedChangeSearch=true&ond=1
 - Stockholm https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-STO_2024-01-07,STO-LHR_2024-01-09&ad=1&yad=0&ch=0&inf=0&cabin=M&flex=LOWEST&usedChangeSearch=true&ond=1
 - Berlin https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-BER_2024-01-06,BER-LHR_2024-01-08&ad=1&yad=0&ch=0&inf=0&cabin=M&flex=LOWEST&usedChangeSearch=true&ond=1
 - Helsinki https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-HEL_2024-01-05,HEL-LHR_2024-01-07&ad=1&yad=0&ch=0&inf=0&cabin=M&flex=LOWEST&usedChangeSearch=true&ond=1
