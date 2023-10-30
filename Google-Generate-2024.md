@@ -17,6 +17,9 @@ https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-LSI_
 - Riga Latvia - https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-OSL_2024-01-04,OSL-LHR_2024-01-06&ad=1&yad=0&ch=0&inf=0&cabin=M&flex=LOWEST&usedChangeSearch=true&ond=1
 - Rome https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-FCO_2024-01-02,FCO-LHR_2024-01-04&ad=1&yad=0&ch=0&inf=0&cabin=M&flex=LOWEST&usedChangeSearch=true&ond=1
 - Athens https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-DUB_2024-01-01,DUB-LHR_2024-01-03&ad=1&yad=0&ch=0&inf=0&cabin=M&flex=LOWEST&usedChangeSearch=true&ond=1
+- Tel Aviv - https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-TLV_2024-01-09,TLV-LHR_2024-01-11&ad=1&yad=0&ch=0&inf=0&cabin=M&flex=LOWEST&usedChangeSearch=true&ond=1
+- Munich https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-MUC_2024-01-08,MUC-LHR_2024-01-10&ad=1&yad=0&ch=0&inf=0&cabin=M&flex=LOWEST&usedChangeSearch=true&ond=1
+- Copenhagen https://www.britishairways.com/travel/book/public/en_ca/flightList?onds=LHR-CPH_2024-01-09,CPH-LHR_2024-01-11&ad=1&yad=0&ch=0&inf=0&cabin=M&flex=LOWEST&usedChangeSearch=true&ond=1
 - Glasgow
 - Manchester
 - (dark sky UK)
