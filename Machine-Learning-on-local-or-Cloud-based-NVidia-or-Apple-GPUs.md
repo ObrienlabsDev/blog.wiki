@@ -12,6 +12,8 @@ This blog details various configurations around running machine learning softwar
 # DevOps
 
 ## Example ML Systems
+### 2023 Lenovo P1 Gen 6 : i7-13800H 64G and NVidia RTX-A3500 Ada AD-104 5120 cores 12G 192bit VRam
+- Order the 64G laptop not the 96G version for now https://forums.lenovo.com/t5/ThinkPad-P-and-W-Series-Mobile-Workstations/P1-Gen6-Bricked-after-BSOD-second-laptop-with-the-same-problem/m-p/5254145?page=2#6148028
 ### 2019 Lenovo P17 Gen 1 : Xeon W-10855M 128G and NVidia Quadro RTX-5000 TU104 Turing 3072 cores 16G 256bit VRam
 ### 2023 Custom : i9-13900K 192G and Dual NVidia GTX-4090 MSI Suprim Liquid X 
 ### 2023 Custom : i9-13900K 128G and Dual NVidia RTX-A4500 with NVidia RTX-4000
