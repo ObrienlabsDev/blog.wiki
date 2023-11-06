@@ -4,6 +4,7 @@ This blog details various configurations around running machine learning softwar
 
 # Quickstart
 - https://github.com/ObrienlabsDev/blog/issues/13
+- https://github.com/ObrienlabsDev/blog/issues/9
 
 # Setup
 
