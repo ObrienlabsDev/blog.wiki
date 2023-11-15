@@ -1025,6 +1025,7 @@ sudo nvidia-ctk runtime configure --runtime=docker
 - 65 billion parameter LLM on 2 x 4090 https://github.com/kuleshov-group/llmtune
 - https://www.linkedin.com/pulse/google-io-updates-training-65b-model-single-gpu-hf-agent-cherukuri
 - https://people.maths.ox.ac.uk/gilesm/cuda/lecs/lecs.pdf
+- https://github.com/vectara/hallucination-leaderboard
 
 ## News
 - https://venturebeat.com/ai/mistral-ai-europe-startup-releases-mistral-7b-model/
