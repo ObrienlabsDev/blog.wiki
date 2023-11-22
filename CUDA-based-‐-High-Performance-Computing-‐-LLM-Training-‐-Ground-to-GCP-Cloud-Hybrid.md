@@ -1026,6 +1026,7 @@ sudo nvidia-ctk runtime configure --runtime=docker
 - https://www.linkedin.com/pulse/google-io-updates-training-65b-model-single-gpu-hf-agent-cherukuri
 - https://people.maths.ox.ac.uk/gilesm/cuda/lecs/lecs.pdf
 - https://github.com/vectara/hallucination-leaderboard
+- 20231122 from AlphaSignal - GPT web crawler - https://github.com/BuilderIO/gpt-crawler
 
 ## News
 - https://venturebeat.com/ai/mistral-ai-europe-startup-releases-mistral-7b-model/
