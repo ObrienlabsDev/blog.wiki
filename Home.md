@@ -1,6 +1,6 @@
 - [Biometric Heart Rate Streaming from Mobile Devices](https://github.com/ObrienlabsDev/blog/wiki/Biometric-Dual-Heart-Rate-Streaming-from-Mobile-Devices)
 - [Cloud Design Patterns](https://github.com/ObrienlabsDev/blog/wiki/Cloud-Design-Patterns)
-- [Cross-Cloud](https://github.com/ObrienlabsDev/blog/wiki/Cross-cloud)
+- [Cross-Cloud](https://github.com/ObrienlabsDev/blog/wiki/Cross-Cloud)
 - [Drone Streaming Extraction](https://github.com/ObrienlabsDev/blog/wiki/Drone-Streaming-Extraction)
 - [CUDA based - High Performance Computing - LLM Training - Ground to GCP Cloud Hybrid](https://github.com/ObrienlabsDev/blog/wiki/CUDA-based-%E2%80%90-High-Performance-Computing-%E2%80%90-LLM-Training-%E2%80%90-Ground-to-GCP-Cloud-Hybrid)
 - [Serverless Reference Architecture](https://github.com/ObrienlabsDev/blog/wiki/Serverless-Reference-Architecture)
