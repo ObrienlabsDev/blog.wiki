@@ -21,6 +21,8 @@ Disclaimer: I am new to CUDA, I last worked with GPUs under DirectX 5.0 in 1999 
 - Performance is expected lower than an Nvidia RTX-4090 (16384 cores) OC liquid cooled.  7700 ms vs 2200 ms on a PI calculation.
 ### GCP G2 VM running Linux with 2 L4 GPUs and the Deep Learning image
 - see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/747
+<img width="894" alt="Screenshot 2023-11-30 at 15 00 28" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/dacbd70e-f94a-43f3-a00d-c35505636399">
+
 ## Dual L4 g2-standard-24 24/96G - running DL image 
 - no need for manual driver install https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Debian&target_version=11&target_type=deb_local - but follow
 - https://cloud.google.com/compute/docs/gpus/install-drivers-gpu
