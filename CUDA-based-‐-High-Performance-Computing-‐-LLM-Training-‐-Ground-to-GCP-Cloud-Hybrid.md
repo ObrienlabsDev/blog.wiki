@@ -217,7 +217,17 @@ Epoch 30/30
 25/25 [==============================] - 4s 143ms/step - loss: 0.1834 - accuracy: 0.9515
 (base) michael@l4-4-2:~/machine-learning$ 
 ```
-<img width="898" alt="Screenshot 2023-11-30 at 15 31 16" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/ba065148-45ec-40de-a532-72644193c41a">
+```
+Batch = 2048, epochs = 25
+Epoch 24/25
+25/25 [==============================] - 4s 144ms/step - loss: 0.2537 - accuracy: 0.9221
+Epoch 25/25
+25/25 [==============================] - 4s 145ms/step - loss: 0.2258 - accuracy: 0.9300
+```
+<img width="1802" alt="Screenshot 2023-11-30 at 16 26 55" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/608c3ea4-b7cf-41e4-8033-00b21856287f">
+
+
+
 
 ### NVidia Virtual Workstation - Windows Server
 Use L4 (without NVlink) at US$2/h instead of A100's for now https://console.cloud.google.com/marketplace/product/nvidia/nvidia-rtx-virtual-workstation-windows-server-2022
