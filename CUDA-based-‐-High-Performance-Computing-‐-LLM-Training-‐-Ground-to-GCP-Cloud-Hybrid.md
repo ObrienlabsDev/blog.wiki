@@ -19,7 +19,82 @@ Disclaimer: I am new to CUDA, I last worked with GPUs under DirectX 5.0 in 1999 
 ### CUDA on GCP
 - Turn off organization policies compute.vmExternalIpAccess and compute.requireShieldedVm before - see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/426 and https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/252 for details
 - Performance is expected lower than an Nvidia RTX-4090 (16384 cores) OC liquid cooled.  7700 ms vs 2200 ms on a PI calculation.
+### GCP G2 VM running Linux with 2 L4 GPUs and the Deep Learning image
+- see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/747
+## Dual L4 g2-standard-24 24/96G - running DL image 
+- no need for manual driver install https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Debian&target_version=11&target_type=deb_local - but follow
+- https://cloud.google.com/compute/docs/gpus/install-drivers-gpu
+- 
+- supplied drivers : | NVIDIA-SMI 525.105.17 Driver Version: 525.105.17 CUDA Version: 12.0 |
+```
+michael@cloudshell:~ (clouddeploy-ol)$ gcloud config set project cuda-old
+Updated property [core/project].
+michael@cloudshell:~ (cuda-old)$ gcloud compute instances create l4-4-2 --project=cuda-old --zone=us-east4-c --machine-type=g2-standard-24 --network-interface=network-tier=PREMIUM,stack-type=IPV4_ONLY,subnet=default --maintenance-policy=TERMINATE --provisioning-model=STANDARD --service-account=196717963363-compute@developer.gserviceaccount.com --scopes=https://www.googleapis.com/auth/cloud-platform --accelerator=count=2,type=nvidia-l4 --tags=http-server,https-server --create-disk=auto-delete=yes,boot=yes,device-name=l4-4-2,image=projects/ml-images/global/images/c0-deeplearning-common-gpu-v20231105-debian-11-py310,mode=rw,size=50,type=projects/cuda-old/zones/us-central1-a/diskTypes/pd-balanced --no-shielded-secure-boot --shielded-vtpm --shielded-integrity-monitoring --labels=goog-ec-src=vm_add-gcloud --reservation-affinity=any
 
+Created [https://www.googleapis.com/compute/v1/projects/cuda-old/zones/us-east4-c/instances/l4-4-2].
+NAME: l4-4-2
+ZONE: us-east4-c
+MACHINE_TYPE: g2-standard-24
+PREEMPTIBLE: 
+INTERNAL_IP: 10.150.0.10
+EXTERNAL_IP: 34.
+STATUS: RUNNING
+```
+
+
+ssh
+```
+======================================
+Welcome to the Google Deep Learning VM
+======================================
+
+Version: common-gpu.m113
+Resources:
+ * Google Deep Learning Platform StackOverflow: https://stackoverflow.com/questions/tagged/google-dl-platform
+ * Google Cloud Documentation: https://cloud.google.com/deep-learning-vm
+ * Google Group: https://groups.google.com/forum/#!forum/google-dl-platform
+
+To reinstall Nvidia driver (if needed) run:
+sudo /opt/deeplearning/install-driver.sh
+Linux l4-4-2 5.10.0-26-cloud-amd64 #1 SMP Debian 5.10.197-1 (2023-09-29) x86_64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+
+This VM requires Nvidia drivers to function correctly.   Installation takes ~1 minute.
+Would you like to install the Nvidia driver? [y/n] 
+
+Uncompressing NVIDIA Accelerated Graphics Driver for Linux-x86_64 525.105.17......
+WARNING: The nvidia-drm module will not be installed. As a result, DRM-KMS will not function with
+         this installation of the NVIDIA driver.
+```
+
+oik
+```
+running a python ve
+(base) michael@l4-4-2:~$ nvidia-smi
+Thu Nov 30 19:51:56 2023       
++-----------------------------------------------------------------------------+
+| NVIDIA-SMI 525.105.17   Driver Version: 525.105.17   CUDA Version: 12.0     |
+|-------------------------------+----------------------+----------------------+
+| GPU  Name        Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf  Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                               |                      |               MIG M. |
+|===============================+======================+======================|
+|   0  NVIDIA L4           Off  | 00000000:00:03.0 Off |                    0 |
+| N/A   60C    P0    32W /  72W |      0MiB / 23034MiB |      0%      Default |
+|                               |                      |                  N/A |
++-------------------------------+----------------------+----------------------+
+|   1  NVIDIA L4           Off  | 00000000:00:04.0 Off |                    0 |
+| N/A   57C    P0    31W /  72W |      0MiB / 23034MiB |      7%      Default |
+|                               |                      |                  N/A |
+```
+
+### NVidia Virtual Workstation - Windows Server
 Use L4 (without NVlink) at US$2/h instead of A100's for now https://console.cloud.google.com/marketplace/product/nvidia/nvidia-rtx-virtual-workstation-windows-server-2022
   
 <img width="2043" alt="Screenshot 2023-07-15 at 00 51 59" src="https://github.com/ObrienlabsDev/blog/assets/24765473/44f376bf-7f68-453f-804d-ea0fbec8f63e">
