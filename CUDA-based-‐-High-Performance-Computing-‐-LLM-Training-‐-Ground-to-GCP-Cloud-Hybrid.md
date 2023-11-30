@@ -98,6 +98,8 @@ Thu Nov 30 19:51:56 2023
 
 ### TensforFlow / Keras test ML training run
 Run a standard concurrent saturation TensorFlow/Keras ML job from U of Toronto to check batch size optimums under 30 epochs to get close to 1.0 fitness - 25 avoids overfit
+
+https://github.com/ObrienlabsDev/machine-learning
 ```
 
 
