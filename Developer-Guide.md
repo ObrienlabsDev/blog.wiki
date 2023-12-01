@@ -12,3 +12,9 @@ $ ssh-add ~/.ssh/obrienlabs_org_github
 ```
 ssh-add ~/path-tokey
 ```
+
+# Software
+
+# Hardware
+#### PCI Express Lanes and GPU performance
+- https://www.pugetsystems.com/labs/articles/impact-of-gpu-pci-e-bandwidth-on-content-creation-performance/
