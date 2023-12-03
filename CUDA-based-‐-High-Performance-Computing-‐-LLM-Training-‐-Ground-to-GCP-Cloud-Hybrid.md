@@ -1237,7 +1237,7 @@ sudo nvidia-ctk runtime configure --runtime=docker
 - https://people.maths.ox.ac.uk/gilesm/cuda/lecs/lecs.pdf
 - https://github.com/vectara/hallucination-leaderboard
 - 20231122 from AlphaSignal - GPT web crawler - https://github.com/BuilderIO/gpt-crawler
-- Google Project Gemini https://blog.google/technology/ai/google-io-2023-keynote-sundar-pichai/#ai-products
+- Google Project Gemini - https://blog.google/technology/ai/google-io-2023-keynote-sundar-pichai/#ai-products is multimodal https://www.techopedia.com/definition/multimodal-ai-multimodal-artificial-intelligence - https://medium.com/@bedros-p/gemini-is-coming-to-makersuite-so-are-stubbs-32248f3924aa -  https://developers.googleblog.com/2023/09/make-with-makersuite-part1-introduction.html
 - Google C4 dataset (800G) of processed "common crawl" - https://github.com/allenai/allennlp/discussions/5056
 - 
 
@@ -1249,9 +1249,9 @@ sudo nvidia-ctk runtime configure --runtime=docker
 
 ## Appendix: GPU Chips
 ### Data Center: 
-Grace Hopper (Ada Lovelace gen) H100
-
-Ampere/Lovelace : L40, L40s
+- Grace Hopper (Ada Lovelace gen) H100
+- Ada Lovelace : L40, L40s - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/747
+- Ampere
 
 ### Professional: RTX
 
