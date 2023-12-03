@@ -1247,7 +1247,16 @@ sudo nvidia-ctk runtime configure --runtime=docker
 - https://www.techtarget.com/searchstorage/news/366537138/Storages-role-in-generative-AI
 
 
+## Appendix: TPU Asic Chips
+Add TPUv5 capability
+- https://cloud.google.com/blog/products/compute/announcing-cloud-tpu-v5e-and-a3-gpus-in-ga
+- https://cloud.google.com/blog/products/containers-kubernetes/whats-new-with-gke-at-google-cloud-next
+- TPUv5 added to PyTorch https://github.com/pytorch/xla/releases/tag/v2.1.0
+- Multislice for multi pod https://cloud.google.com/blog/products/compute/using-cloud-tpu-multislice-to-scale-ai-workloads
+- https://ai.googleblog.com/2022/04/pathways-language-model-palm-scaling-to.html
+
 ## Appendix: GPU Chips
+
 ### Data Center: 
 - Grace Hopper (Ada Lovelace gen) H100
 - Ada Lovelace : L40, L40s - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/747
