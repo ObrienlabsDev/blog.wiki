@@ -1237,6 +1237,9 @@ sudo nvidia-ctk runtime configure --runtime=docker
 - https://people.maths.ox.ac.uk/gilesm/cuda/lecs/lecs.pdf
 - https://github.com/vectara/hallucination-leaderboard
 - 20231122 from AlphaSignal - GPT web crawler - https://github.com/BuilderIO/gpt-crawler
+- Google Project Gemini https://blog.google/technology/ai/google-io-2023-keynote-sundar-pichai/#ai-products
+- Google C4 dataset (800G) of processed "common crawl" - https://github.com/allenai/allennlp/discussions/5056
+- 
 
 ## News
 - https://venturebeat.com/ai/mistral-ai-europe-startup-releases-mistral-7b-model/
