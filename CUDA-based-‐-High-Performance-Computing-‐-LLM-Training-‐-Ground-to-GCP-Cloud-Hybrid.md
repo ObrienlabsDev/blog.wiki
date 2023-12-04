@@ -1223,6 +1223,26 @@ sudo nvidia-ctk runtime configure --runtime=docker
 - Start with Introduction to Generative AI Learning Path at GCP - https://www.cloudskillsboost.google/journeys/118
 - Next - Generative AI for Developers Learning Path at GCP - https://www.cloudskillsboost.google/journeys/183
 
+# Appendix 
+## Appendix A: LLM from scratch via Google C4 - Colossal Clean Crawled Corpus
+P.256 of Generative Deep Learning 2nd Edition - David Foster
+https://towardsdatascience.com/how-to-build-an-llm-from-scratch-8c477768f1f9
+https://github.com/allenai/allennlp/discussions/5056
+https://support.terra.bio/hc/en-us/community/posts/4787320149915-Requester-Pays-Google-buckets-not-asking-for-project-to-bill
+- Google Project Gemini https://blog.google/technology/ai/google-io-2023-keynote-sundar-pichai/#ai-products
+
+C4 = Colossal Clean Crawled Corpus
+start 20231203:0021 - estimate $100 US for gcs egress
+An average of 300mbps with peaks of 900mbps from the GCP bucket means 800GB x 8 bits = 6400Gbits at .3Gbps = 6hours ~ ETA
+36GB in 26 min  = 25MB/sec = 200mbps = 11h (possibly limited by the hdd - go directly to NVMe next time
+- checked 0845 done
+- copy test HDD to HDD no raid -849 ~ 1330 = 4.5h
+- HDD to NVMe 1400-1455 - 250Mbps ~1h
+- copy test NVMe to NVMe  1456- 4-8 min  3.4-1.4 GB/s (thermal throttling) (990 pro 50% of max 8GB/s)
+
+$93 US for GCS egress
+<img width="734" alt="Screenshot 2023-12-04 at 09 39 39" src="https://github.com/ObrienlabsDev/machine-learning/assets/24765473/024247e1-8ef8-4e60-8b50-25363b9fedad">
+
 # Resources
 ##  Richard Ansorge of Cambridge
 - https://www.neuroscience.cam.ac.uk/directory/profile.php?rea1
