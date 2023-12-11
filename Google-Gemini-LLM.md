@@ -1,2 +1,3 @@
 - https://github.com/ObrienlabsDev/blog/issues/20
 - https://deepmind.google/technologies/gemini/#introduction
+- https://blog.google/technology/ai/google-gemini-ai/#performance
