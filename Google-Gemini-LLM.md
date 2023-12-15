@@ -6,5 +6,6 @@
 - https://github.com/ObrienlabsDev/blog/issues/20
 - https://deepmind.google/technologies/gemini/#introduction
 - https://blog.google/technology/ai/google-gemini-ai/#performance
+- https://cloud.google.com/blog/products/ai-machine-learning/bringing-gemini-to-organizations-everywhere
 
 
