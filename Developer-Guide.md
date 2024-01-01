@@ -1,3 +1,185 @@
+
+
+## AWS Linux
+### Install docker on AWS Linux
+```
+[ec2-user@ip-172-31-20-163 ~]$ docker ps
+-bash: docker: command not found
+[ec2-user@ip-172-31-20-163 ~]$ sudo yum update
+Last metadata expiration check: 9:20:47 ago on Sun Dec 31 16:50:32 2023.
+Dependencies resolved.
+Nothing to do.
+Complete!
+[ec2-user@ip-172-31-20-163 ~]$ sudo yum search docker
+Last metadata expiration check: 9:21:01 ago on Sun Dec 31 16:50:32 2023.
+============================================================================================== Name Exactly Matched: docker ===============================================================================================
+docker.x86_64 : Automates deployment of containerized applications
+================================================================================================= Summary Matched: docker =================================================================================================
+amazon-ecr-credential-helper.x86_64 : Amazon ECR Docker Credential Helper
+ecs-service-connect-agent.x86_64 : ECS Service Connect Agent containing the proxy docker image
+nerdctl.x86_64 : nerdctl is a Docker-compatible CLI for containerd.
+oci-add-hooks.x86_64 : Injects OCI hooks as a Docker runtime
+[ec2-user@ip-172-31-20-163 ~]$ ^[[200~sudo yum info docker~
+-bash: $'\E[200~sudo': command not found
+[ec2-user@ip-172-31-20-163 ~]$ sudo yum info docker
+Last metadata expiration check: 9:21:26 ago on Sun Dec 31 16:50:32 2023.
+Available Packages
+Name         : docker
+Version      : 24.0.5
+Release      : 1.amzn2023.0.3
+Architecture : x86_64
+Size         : 42 M
+Source       : docker-24.0.5-1.amzn2023.0.3.src.rpm
+Repository   : amazonlinux
+Summary      : Automates deployment of containerized applications
+URL          : http://www.docker.com
+License      : ASL 2.0 and MIT and BSD and MPLv2.0 and WTFPL
+Description  : Docker is an open-source engine that automates the deployment of any
+             : application as a lightweight, portable, self-sufficient container that will
+             : run virtually anywhere.
+             :
+             : Docker containers can encapsulate any payload, and will run consistently on
+             : and between virtually any server. The same container that a developer builds
+             : and tests on a laptop will run at scale, in production*, on VMs, bare-metal
+             : servers, OpenStack clusters, public instances, or combinations of the above.
+
+[ec2-user@ip-172-31-20-163 ~]$ sudo yum install docker
+Last metadata expiration check: 9:21:49 ago on Sun Dec 31 16:50:32 2023.
+Dependencies resolved.
+===========================================================================================================================================================================================================================
+ Package                                                     Architecture                                Version                                                    Repository                                        Size
+===========================================================================================================================================================================================================================
+Installing:
+ docker                                                      x86_64                                      24.0.5-1.amzn2023.0.3                                      amazonlinux                                       42 M
+Installing dependencies:
+ containerd                                                  x86_64                                      1.7.2-1.amzn2023.0.4                                       amazonlinux                                       34 M
+ iptables-libs                                               x86_64                                      1.8.8-3.amzn2023.0.2                                       amazonlinux                                      401 k
+ iptables-nft                                                x86_64                                      1.8.8-3.amzn2023.0.2                                       amazonlinux                                      183 k
+ libcgroup                                                   x86_64                                      3.0-1.amzn2023.0.1                                         amazonlinux                                       75 k
+ libnetfilter_conntrack                                      x86_64                                      1.0.8-2.amzn2023.0.2                                       amazonlinux                                       58 k
+ libnfnetlink                                                x86_64                                      1.0.1-19.amzn2023.0.2                                      amazonlinux                                       30 k
+ libnftnl                                                    x86_64                                      1.2.2-2.amzn2023.0.2                                       amazonlinux                                       84 k
+ pigz                                                        x86_64                                      2.5-1.amzn2023.0.3                                         amazonlinux                                       83 k
+ runc                                                        x86_64                                      1.1.7-1.amzn2023.0.3                                       amazonlinux                                      3.0 M
+
+Transaction Summary
+===========================================================================================================================================================================================================================
+Install  10 Packages
+
+Total download size: 80 M
+Installed size: 306 M
+Is this ok [y/N]: y
+Downloading Packages:
+(1/10): libnftnl-1.2.2-2.amzn2023.0.2.x86_64.rpm                                                                                                                                           1.2 MB/s |  84 kB     00:00
+(2/10): pigz-2.5-1.amzn2023.0.3.x86_64.rpm                                                                                                                                                 1.2 MB/s |  83 kB     00:00
+(3/10): runc-1.1.7-1.amzn2023.0.3.x86_64.rpm                                                                                                                                                29 MB/s | 3.0 MB     00:00
+(4/10): libcgroup-3.0-1.amzn2023.0.1.x86_64.rpm                                                                                                                                            1.8 MB/s |  75 kB     00:00
+(5/10): libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64.rpm                                                                                                                                      2.4 MB/s |  30 kB     00:00
+(6/10): iptables-nft-1.8.8-3.amzn2023.0.2.x86_64.rpm                                                                                                                                       4.8 MB/s | 183 kB     00:00
+(7/10): iptables-libs-1.8.8-3.amzn2023.0.2.x86_64.rpm                                                                                                                                      7.6 MB/s | 401 kB     00:00
+(8/10): libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64.rpm                                                                                                                             2.8 MB/s |  58 kB     00:00
+(9/10): docker-24.0.5-1.amzn2023.0.3.x86_64.rpm                                                                                                                                             54 MB/s |  42 MB     00:00
+(10/10): containerd-1.7.2-1.amzn2023.0.4.x86_64.rpm                                                                                                                                         34 MB/s |  34 MB     00:00
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Total                                                                                                                                                                                       69 MB/s |  80 MB     00:01
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                                                                                                                                                                   1/1
+  Installing       : runc-1.1.7-1.amzn2023.0.3.x86_64                                                                                                                                                                 1/10
+  Installing       : containerd-1.7.2-1.amzn2023.0.4.x86_64                                                                                                                                                           2/10
+  Running scriptlet: containerd-1.7.2-1.amzn2023.0.4.x86_64                                                                                                                                                           2/10
+  Installing       : libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64                                                                                                                                                        3/10
+  Installing       : libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64                                                                                                                                               4/10
+  Installing       : iptables-libs-1.8.8-3.amzn2023.0.2.x86_64                                                                                                                                                        5/10
+  Installing       : libcgroup-3.0-1.amzn2023.0.1.x86_64                                                                                                                                                              6/10
+  Installing       : pigz-2.5-1.amzn2023.0.3.x86_64                                                                                                                                                                   7/10
+  Installing       : libnftnl-1.2.2-2.amzn2023.0.2.x86_64                                                                                                                                                             8/10
+  Installing       : iptables-nft-1.8.8-3.amzn2023.0.2.x86_64                                                                                                                                                         9/10
+  Running scriptlet: iptables-nft-1.8.8-3.amzn2023.0.2.x86_64                                                                                                                                                         9/10
+  Running scriptlet: docker-24.0.5-1.amzn2023.0.3.x86_64                                                                                                                                                             10/10
+  Installing       : docker-24.0.5-1.amzn2023.0.3.x86_64                                                                                                                                                             10/10
+  Running scriptlet: docker-24.0.5-1.amzn2023.0.3.x86_64                                                                                                                                                             10/10
+Created symlink /etc/systemd/system/sockets.target.wants/docker.socket → /usr/lib/systemd/system/docker.socket.
+
+  Verifying        : runc-1.1.7-1.amzn2023.0.3.x86_64                                                                                                                                                                 1/10
+  Verifying        : libnftnl-1.2.2-2.amzn2023.0.2.x86_64                                                                                                                                                             2/10
+  Verifying        : pigz-2.5-1.amzn2023.0.3.x86_64                                                                                                                                                                   3/10
+  Verifying        : docker-24.0.5-1.amzn2023.0.3.x86_64                                                                                                                                                              4/10
+  Verifying        : libcgroup-3.0-1.amzn2023.0.1.x86_64                                                                                                                                                              5/10
+  Verifying        : libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64                                                                                                                                                        6/10
+  Verifying        : containerd-1.7.2-1.amzn2023.0.4.x86_64                                                                                                                                                           7/10
+  Verifying        : iptables-nft-1.8.8-3.amzn2023.0.2.x86_64                                                                                                                                                         8/10
+  Verifying        : iptables-libs-1.8.8-3.amzn2023.0.2.x86_64                                                                                                                                                        9/10
+  Verifying        : libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64                                                                                                                                              10/10
+
+Installed:
+  containerd-1.7.2-1.amzn2023.0.4.x86_64              docker-24.0.5-1.amzn2023.0.3.x86_64        iptables-libs-1.8.8-3.amzn2023.0.2.x86_64  iptables-nft-1.8.8-3.amzn2023.0.2.x86_64  libcgroup-3.0-1.amzn2023.0.1.x86_64
+  libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64  libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64  libnftnl-1.2.2-2.amzn2023.0.2.x86_64       pigz-2.5-1.amzn2023.0.3.x86_64            runc-1.1.7-1.amzn2023.0.3.x86_64
+
+Complete!
+[ec2-user@ip-172-31-20-163 ~]$ sudo usermod -a -G docker ec2-user
+[ec2-user@ip-172-31-20-163 ~]$ id ec2-user
+uid=1000(ec2-user) gid=1000(ec2-user) groups=1000(ec2-user),4(adm),10(wheel),190(systemd-journal),992(docker)
+[ec2-user@ip-172-31-20-163 ~]$ newgrp docker
+[ec2-user@ip-172-31-20-163 ~]$ sudo systemctl enable docker.service
+Created symlink /etc/systemd/system/multi-user.target.wants/docker.service → /usr/lib/systemd/system/docker.service.
+[ec2-user@ip-172-31-20-163 ~]$ sudo systemctl start docker.service
+[ec2-user@ip-172-31-20-163 ~]$ sudo systemctl status docker.service
+● docker.service - Docker Application Container Engine
+     Loaded: loaded (/usr/lib/systemd/system/docker.service; enabled; preset: disabled)
+     Active: active (running) since Mon 2024-01-01 02:13:54 UTC; 11s ago
+TriggeredBy: ● docker.socket
+       Docs: https://docs.docker.com
+    Process: 40050 ExecStartPre=/bin/mkdir -p /run/docker (code=exited, status=0/SUCCESS)
+    Process: 40051 ExecStartPre=/usr/libexec/docker/docker-setup-runtimes.sh (code=exited, status=0/SUCCESS)
+   Main PID: 40052 (dockerd)
+      Tasks: 8
+     Memory: 36.0M
+        CPU: 313ms
+     CGroup: /system.slice/docker.service
+             └─40052 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock --default-ulimit nofile=32768:65536
+
+Jan 01 02:13:53 ip-172-31-20-163.ec2.internal systemd[1]: Starting docker.service - Docker Application Container Engine...
+Jan 01 02:13:53 ip-172-31-20-163.ec2.internal dockerd[40052]: time="2024-01-01T02:13:53.636211367Z" level=info msg="Starting up"
+Jan 01 02:13:53 ip-172-31-20-163.ec2.internal dockerd[40052]: time="2024-01-01T02:13:53.696439185Z" level=info msg="Loading containers: start."
+Jan 01 02:13:54 ip-172-31-20-163.ec2.internal dockerd[40052]: time="2024-01-01T02:13:54.063614349Z" level=info msg="Loading containers: done."
+Jan 01 02:13:54 ip-172-31-20-163.ec2.internal dockerd[40052]: time="2024-01-01T02:13:54.139670810Z" level=info msg="Docker daemon" commit=a61e2b4 graphdriver=overlay2 version=24.0.5
+Jan 01 02:13:54 ip-172-31-20-163.ec2.internal dockerd[40052]: time="2024-01-01T02:13:54.139951537Z" level=info msg="Daemon has completed initialization"
+Jan 01 02:13:54 ip-172-31-20-163.ec2.internal dockerd[40052]: time="2024-01-01T02:13:54.181884577Z" level=info msg="API listen on /run/docker.sock"
+Jan 01 02:13:54 ip-172-31-20-163.ec2.internal systemd[1]: Started docker.service - Docker Application Container Engine.
+[ec2-user@ip-172-31-20-163 ~]$ docker version
+Client:
+ Version:           24.0.5
+ API version:       1.43
+ Go version:        go1.20.10
+ Git commit:        ced0996
+ Built:             Tue Nov 14 00:00:00 2023
+ OS/Arch:           linux/amd64
+ Context:           default
+
+Server:
+ Engine:
+  Version:          24.0.5
+  API version:      1.43 (minimum version 1.12)
+  Go version:       go1.20.10
+  Git commit:       a61e2b4
+  Built:            Tue Nov 14 00:00:00 2023
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          1.7.2
+  GitCommit:        0cae528dd6cb557f7201036e9f43420650207b58
+ runc:
+  Version:          1.1.7
+  GitCommit:        f19387a6bec4944c770f7668ab51c4348d9c2f38
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
+
+```
 ## Linux
 ### Start ssh-agent in git Bash
 ```
