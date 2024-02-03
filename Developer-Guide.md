@@ -196,6 +196,8 @@ ssh-add ~/path-tokey
 ```
 
 # Software
+## OSX
+- https://developer.apple.com/download/all
 
 # Hardware
 #### PCI Express Lanes and GPU performance
