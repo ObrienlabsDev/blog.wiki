@@ -4,7 +4,7 @@ Tracking - https://github.com/ObrienlabsDev/blog/issues/1 and https://github.com
 # Presentation
 I am planning a talk around [CUDA](https://en.wikipedia.org/wiki/CUDA#GPUs_supported) on Google Cloud (GCP) late 2023.  If you would like to attend let me know at fmichaelobrien at google.com.  I will be be posting the official 1-2h meet details very late 2023 - after [Google Next 23](https://cloud.withgoogle.com/next)
 
-Meta LLaMA 2 70B model on Apple M2 Ultra 64G
+Meta LLaMA 2 70B model on Apple M2 Ultra 64G via https://github.com/ggerganov/llama.cpp
 https://github.com/ObrienlabsDev/machine-learning/issues/7
 
 # Abstract
@@ -1262,7 +1262,7 @@ $93 US for GCS egress
 - 20231122 from AlphaSignal - GPT web crawler - https://github.com/BuilderIO/gpt-crawler
 - Google Project Gemini - https://blog.google/technology/ai/google-io-2023-keynote-sundar-pichai/#ai-products is multimodal https://www.techopedia.com/definition/multimodal-ai-multimodal-artificial-intelligence - https://medium.com/@bedros-p/gemini-is-coming-to-makersuite-so-are-stubbs-32248f3924aa -  https://developers.googleblog.com/2023/09/make-with-makersuite-part1-introduction.html
 - Google C4 dataset (800G) of processed "common crawl" - https://github.com/allenai/allennlp/discussions/5056
-- 
+- https://github.com/ggerganov/llama.cpp
 
 ## News
 - https://venturebeat.com/ai/mistral-ai-europe-startup-releases-mistral-7b-model/
