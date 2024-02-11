@@ -136,3 +136,17 @@ This blog details various configurations around running machine learning softwar
 - https://cloud.google.com/architecture/ml-on-gcp-best-practices#organize-your-ml-model-artifacts
 - https://www.tensorflow.org/lite/performance/post_training_quantization#:~:text=Post%2Dtraining%20quantization%20is%20a,little%20degradation%20in%20model%20accuracy.
 
+## Hardware
+### AD102 RTX-4090 Ada Consumer
+- 24GB 384 bit 1008 GB/s 16384 cores 76B transistors 1344 GTexels
+
+### AD104 RTX-3500 Ada Mobile Workstation P1Gen6 2023
+- 12GB 192 bit 432 GB/s 5120 cores 35B transistors 319 GTexels
+### RTX-A4500 Ampere Workstation 2021
+- 20GB
+### RTX-A4000 Ampere Workstation 2021
+- 16GB
+### RTX-5000 Lenovo P17Gen1 2020
+- 16GB
+
+
