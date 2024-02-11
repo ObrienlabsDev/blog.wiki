@@ -713,6 +713,9 @@ GPU running at 22% at 450 frames/sec, CPU at 100%
 
 Fix: in VS verify Project | Build Customizations | is set to a later CUDA version if switching machines (12.1 to 12.2)
 
+<img width="637" alt="image" src="https://github.com/ObrienlabsDev/blog/assets/24765473/f01a5888-791c-4936-a2f0-e22937870315">
+
+
 ```
 Error | MSB4019 | The imported project "C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\CUDA 12.1.props" was not found. Confirm that the expression in the Import declaration "C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\\BuildCustomizations\CUDA 12.1.props" is correct, and that the file exists on disk. | gpusum | C:\wse_github_vs\RichardAns\CUDA-Programs\Chapter01\gpusum\gpusum_vs2022.vcxproj | 35 |  
 ```
