@@ -188,6 +188,14 @@ $ eval `ssh-agent`
 Agent pid 480
 $ ssh-add ~/.ssh/obrienlabs_org_github
 
+or
+$ eval $(ssh-agent -s)
+Agent pid 1827
+$ ssh-add ~/.ssh/obrienlabs_org_github
+Identity added: /c/Users/micha/.ssh/obrienlabs_org_github (michael@obrienlabs.org)
+$ git push origin main
+
+
 
 ```
 ### Linux SSH Agent
