@@ -22,6 +22,38 @@ michael@instance-20240227-002215 ~ $
 michael@instance-20240227-002215 ~ $ curl http://127.0.0.1/nbi/api
 {"id":1,"content":"PASS remoteAddr: 172.17.0.1 localAddr: 172.17.0.2 remoteHost: 172.17.0.1 serverName: 127.0.0.1"}
 
+
+open up the firewall to instances not just tags
+{
+  "allowed": [
+    {
+      "IPProtocol": "tcp",
+      "ports": [
+        "80"
+      ]
+    }
+  ],
+  "creationTimestamp": "2023-11-30T10:27:00.856-08:00",
+  "description": "",
+  "direction": "INGRESS",
+  "disabled": false,
+  "enableLogging": false,
+  "id": "1173403927618874651",
+  "kind": "compute#firewall",
+  "logConfig": {
+    "enable": false
+  },
+  "name": "default-allow-http",
+  "network": "projects/cuda-old/global/networks/default",
+  "priority": 1000,
+  "selfLink": "projects/cuda-old/global/firewalls/default-allow-http",
+  "sourceRanges": [
+    "0.0.0.0/0"
+  ],
+  "targetTags": [
+    "http-server"
+  ]
+}
 ```
 
 ## AWS Linux
