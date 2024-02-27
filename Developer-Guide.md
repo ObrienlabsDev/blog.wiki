@@ -57,6 +57,9 @@ open up the firewall to instances not just tags
 ```
 ![image](https://github.com/ObrienlabsDev/blog/assets/24765473/eeeb5563-b4e5-48b0-b72a-75a82bc71f7f)
 
+## swagger
+![image](https://github.com/ObrienlabsDev/blog/assets/24765473/23f66762-a90b-437d-a350-19f07b611ee4)
+
 
 ## AWS Linux
 ### Install docker on AWS Linux
