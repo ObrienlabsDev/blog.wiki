@@ -55,6 +55,8 @@ open up the firewall to instances not just tags
   ]
 }
 ```
+![image](https://github.com/ObrienlabsDev/blog/assets/24765473/eeeb5563-b4e5-48b0-b72a-75a82bc71f7f)
+
 
 ## AWS Linux
 ### Install docker on AWS Linux
