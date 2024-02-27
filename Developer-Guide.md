@@ -9,6 +9,19 @@ d56ed6dbcdde   obrienlabs/magellan-nbi:0.0.3-ia64   "java -Djava.securit…"   A
 michael@instance-20240227-002215 ~ $ docker exec -it d56ed6dbcdde bash
 root@instance-20240227-002215:/# curl http://127.0.0.1:8080/nbi/api
 {"id":1,"content":"PASS remoteAddr: 127.0.0.1 localAddr: 127.0.0.1 remoteHost: 127.0.0.1 serverName: 127.0.0.1"}root@instance-20240227-002215:/# 
+
+
+stop and restart
+michael@instance-20240227-002215 ~ $ docker run --name magellan -d -p 80:8080 obrienlabs/magellan-nbi:0.0.3-ia64 
+d126be243fa0525de04bf7d4a60cb734d9159233e380e3b58d1521ab5671f9f9
+michael@instance-20240227-002215 ~ $ docker ps
+CONTAINER ID   IMAGE                                COMMAND                  CREATED         STATUS         PORTS                                   NAMES
+d126be243fa0   obrienlabs/magellan-nbi:0.0.3-ia64   "java -Djava.securit…"   3 seconds ago   Up 2 seconds   0.0.0.0:80->8080/tcp, :::80->8080/tcp   magellan
+michael@instance-20240227-002215 ~ $ 
+
+michael@instance-20240227-002215 ~ $ curl http://127.0.0.1/nbi/api
+{"id":1,"content":"PASS remoteAddr: 172.17.0.1 localAddr: 172.17.0.2 remoteHost: 172.17.0.1 serverName: 127.0.0.1"}
+
 ```
 
 ## AWS Linux
