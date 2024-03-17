@@ -12,7 +12,8 @@
 - https://pytorch.org/tutorials/beginner/basics/intro.html
 
 ## Discussion
-- PEFT
+- understand LoRA https://github.com/microsoft/LoRA
+- PEFT - Parameter Efficient Fine Tuning - https://github.com/huggingface/peft
 - NEMO
 - RAG - DLI lab is 
 - 8h https://courses.nvidia.com/courses/course-v1:DLI+S-FX-15+V1/
