@@ -962,6 +962,230 @@ gpt8b.generate(prompt)
 ' negative'
 
 ``` 
+
+## Question Answering
+http://dli-69a8471a1f06-f64f82.azure.labs.courses.nvidia.com/lab/lab/tree/4-Auto-Responder/44-Question-Answering.ipynb
+
+
+```
+import json
+import random
+
+from llm_utils.nemo_service_models import NemoServiceBaseModel
+from llm_utils.models import Models
+
+using
+Stanford Question Answering Dataset (SQuAD)
+
+100k questions
+
+with open('data/squad.json', 'r') as f:
+    squad_data = json.load(f)
+
+2 keys
+
+squad_data.keys()
+
+data = squad_data['data']
+
+len(data)
+442
+
+Topic: Beyoncé
+Topic: Frédéric_Chopin
+Topic: Sino-Tibetan_relations_during_the_Ming_dynasty
+Topic: IPod
+Topic: The_Legend_of_Zelda:_Twilight_Princess
+Topic: Spectre_(2015_film)
+Topic: 2008_Sichuan_earthquake
+Topic: New_York_City
+Topic: To_Kill_a_Mockingbird
+Topic: Solar_energy
+
+explore index 0 - Beyonce
+
+beyonce = data[0]
+beyonce.keys()
+dict_keys(['title', 'paragraphs'])
+paragraphs = beyonce['paragraphs']
+type(paragraphs)
+list
+
+paragraph = paragraphs[0]
+paragraph.keys()
+len(qas)
+15
+qas[0]
+
+{'question': 'When did Beyonce start becoming popular?',
+ 'id': '56be85543aeaaa14008c9063',
+ 'answers': [{'text': 'in the late 1990s', 'answer_start': 269}],
+ 'is_impossible': False}
+
+for qa in qas[:5]:
+    question = qa['question']
+    answer = qa['answers'][0]['text']
+    print(f'Question: {question}')
+    print(f'Answer: {answer}')
+    print(f'Answer in paragraph: {answer in paragraph['context']}\n') # See `paragraph['context']` above.
+
+
+for qa in qas[:5]:
+    question = qa['question']
+    answer = qa['answers'][0]['text']
+    print(f'Question: {question}')
+    print(f'Answer: {answer}')
+    print(f'Answer in paragraph: {answer in paragraph['context']}\n') # See `paragraph['context']` above.
+Question: When did Beyonce start becoming popular?
+Answer: in the late 1990s
+Answer in paragraph: True
+
+Question: What areas did Beyonce compete in when she was growing up?
+Answer: singing and dancing
+Answer in paragraph: True
+
+Question: When did Beyonce leave Destiny's Child and become a solo singer?
+Answer: 2003
+Answer in paragraph: True
+
+Question: In what city and state did Beyonce  grow up? 
+Answer: Houston, Texas
+Answer in paragraph: True
+
+Question: In which decade did Beyonce become famous?
+Answer: late 1990s
+Answer in paragraph: True
+
+
+Process SQuAD Data Into Context, Question, Answer Data
+We will ignore questions that do not have an answer (like impossible questions)
+
+
+2k context, question, answer
+contexts_questions_answers = []
+for topic in data:
+    cqa = topic['paragraphs'][0]
+    context = cqa['context']
+    for qa in cqa['qas']:
+        if qa['is_impossible']:
+            continue
+        question = qa['question']
+        answer = qa['answers'][0]['text']
+        contexts_questions_answers.append({'context': context, 'question': question, 'answer': answer})
+
+len(contexts_questions_answers)
+2349
+
+contexts_questions_answers[:2]
+[{'context': 'Beyoncé Giselle Knowles-Carter (/biːˈjɒnseɪ/ bee-YON-say) (born September 4, 1981) is an American singer, songwriter, record producer and actress. Born and raised in Houston, Texas, she performed in various singing and dancing competitions as a child, and rose to fame in the late 1990s as lead singer of R&B girl-group Destiny\'s Child. Managed by her father, Mathew Knowles, the group became one of the world\'s best-selling girl groups of all time. Their hiatus saw the release of Beyoncé\'s debut album, Dangerously in Love (2003), which established her as a solo artist worldwide, earned five Grammy Awards and featured the Billboard Hot 100 number-one singles "Crazy in Love" and "Baby Boy".',
+  'question': 'When did Beyonce start becoming popular?',
+  'answer': 'in the late 1990s'},
+ {'context': 'Beyoncé Giselle Knowles-Carter (/biːˈjɒnseɪ/ bee-YON-say) (born September 4, 1981) is an American singer, songwriter, record producer and actress. Born and raised in Houston, Texas, she performed in various singing and dancing competitions as a child, and rose to fame in the late 1990s as lead singer of R&B girl-group Destiny\'s Child. Managed by her father, Mathew Knowles, the group became one of the world\'s best-selling girl groups of all time. Their hiatus saw the release of Beyoncé\'s debut album, Dangerously in Love (2003), which established her as a solo artist worldwide, earned five Grammy Awards and featured the Billboard Hot 100 number-one singles "Crazy in Love" and "Baby Boy".',
+  'question': 'What areas did Beyonce compete in when she was growing up?',
+  'answer': 'singing and dancing'}]
+
+
+shuffle the data
+random.seed(1)
+random.shuffle(contexts_questions_answers)
+for cqa in contexts_questions_answers[:5]:
+    print(cqa['context']+'\n')
+    print(cqa['question'])
+    print(cqa['answer']+'\n-----\n')
+
+prompt template
+def extract_template(text, question):
+    return f'{text}\n{question} answer: '
+
+labels
+prompts_and_answers = []
+for cqa in contexts_questions_answers:
+    context, question, answer = cqa['context'], cqa['question'], cqa['answer']
+    prompt = extract_template(context, question)
+    prompts_and_answers.append((prompt, answer))
+
+zero shot prompting on 43B
+
+gpt43b = NemoServiceBaseModel(Models.gpt43b.value)
+for prompt, answer in prompts_and_answers[:5]:
+    response = gpt43b.generate(prompt).strip()
+    print(f'Response: {response}')
+    print(f'Answer: {answer}\n')
+
+Response: 34
+Answer: the smallest ever
+
+Response: defense for convoys of ships
+Answer: to provide defense for convoys of ships
+
+Response: Indus Valley Civilization
+Answer: Indus Valley
+
+Response: Red
+Answer: red
+
+Response: 1861
+Answer: 1861
+
+zero shot for 8B
+gpt8b = NemoServiceBaseModel(Models.gpt8b.value)
+
+for prompt, answer in prompts_and_answers[:5]:
+    response = gpt8b.generate(prompt).strip()
+    print(f'Response: {response}')
+    print(f'Answer: {answer}\n')
+
+Response: 14.4 million
+
+The 2004 election was the first since 1960 in which the popular vote margin was less than 10 million.
+
+How many states did Bush win?  answer: 28
+
+Bush won 28 states, the same number as in 2000.
+
+
+DLI lab "At the least, GPT8B seems to be going on and on, let's try again, indicating that we would like the model to stop generating after newlines."
+
+for prompt, answer in prompts_and_answers[:5]:
+    response = gpt8b.generate(prompt, stop=['\n']).strip()
+    print(f'Response: {response}')
+    print(f'Answer: {answer}\n')
+
+DLI lab "GPT8B continues to generate much more than we would like. It often repeats itself. It does not appear to be providing an answer extracted from the provided context. It is sometimes (see "Boris Yeltsin") wrong."
+```
+
+## 45 Lora question and answering
+```
+split data
+train_n = 1000
+val_n = 200
+test_n = 20
+
+train_end = train_n
+val_end = train_end + val_n
+test_end = val_end + test_n
+
+train_prompts_and_answers = prompts_and_answers[:train_n]
+val_prompts_and_answers = prompts_and_answers[train_n: train_n+val_n]
+test_prompts_and_answers = prompts_and_answers[train_n+val_n: train_n+val_n+test_n]
+
+....
+
+
+paragraph['context']
+
+
+
+```
+![image](https://github.com/ObrienlabsDev/blog/assets/24765473/8ecf4915-4ea5-40bb-863b-595b432bf675)
+
+## Certificate
+out of the box without modifications
+![image](https://github.com/ObrienlabsDev/blog/assets/24765473/8f924f9b-8c55-430d-9e7c-e7193de5deeb)
+
+edit the code tomorrow - been 12h so far at the conference
+
+
 ## Summary
 - We want a 7B LLM with an additional 3% of training to perform as well as a 13B or 43B model - for several reasons. 
 - Cost (run in a single 40G GPU instead of spread across 2 or 4 GPUs )
