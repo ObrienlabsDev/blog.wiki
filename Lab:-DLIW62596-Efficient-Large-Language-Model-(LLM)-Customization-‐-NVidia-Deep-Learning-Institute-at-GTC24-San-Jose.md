@@ -268,4 +268,28 @@ To quote NVidia DLI
 ![image](https://github.com/ObrienlabsDev/blog/assets/24765473/b118334a-fda2-470f-8a34-b0b923c20391)
 
 
+## 27 - Evaluate P-Tuning on full dataset
+![image](https://github.com/ObrienlabsDev/blog/assets/24765473/3d46d6be-abed-4471-aa9e-8ed3734c8deb)
+
+## 28 - LoRA (Low Rank Adaptation) PEFT
+Essentially LoRA overlays the existing LLM matrix by multiplying by a TBD r size matrix (or single dimensional vector) - to put effectively adapters in the LLM and leaving most of the original LLM matrix untouched.
+
+#### Performance Improvement using LoRA can be within 20% of the 20B model and even 43B model in terms of the origin 7B model
+
+As we know the smaller model runs faster and in a smaller GPU VRAM footprint and could be the difference between running a 2B Gemma on one GPU and the 7B Gemma on two GPU's with the performance limiting NVlink or PCIe sharing bandwidth.
+Zero shot prompting with LoRA model
+```
+model.evaluate(prompts_and_answers,
+            get_clean_prediction=strip_response,
+            write_results_to_csv=True,
+            experiment_name='LoRA',
+            csv_file_name='experiment_results/pubmed_experiment_results.csv',
+            model_description='gpt-8b-000',
+            tokens_to_generate=1)
+```
+![image](https://github.com/ObrienlabsDev/blog/assets/24765473/54040dc1-e7d1-4b33-aeaa-39a2af277b95)
+
+
+
+
 
