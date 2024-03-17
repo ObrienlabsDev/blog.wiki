@@ -11,6 +11,7 @@
 - Fundamentals of deep learning https://courses.nvidia.com/courses/course-v1:DLI+C-FX-01+V3/
 - https://colab.research.google.com/github/NVDLI/notebooks/blob/master/building-a-brain/BuildingABrian.ipynb#scrollTo=boTcxf3jUGum
 - https://pytorch.org/tutorials/beginner/basics/intro.html
+- https://www.mercity.ai/blog-post/fine-tuning-llms-using-peft-and-lora
 
 ## Discussion
 Q: P-Tuning vs LoRA?
