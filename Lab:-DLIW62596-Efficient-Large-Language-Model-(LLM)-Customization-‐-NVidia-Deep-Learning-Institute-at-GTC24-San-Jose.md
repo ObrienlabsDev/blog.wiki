@@ -35,6 +35,65 @@
 
 ![image](https://github.com/ObrienlabsDev/blog/assets/24765473/12152141-c1c4-40fc-a282-9bff5fa04d9d)
 
+## NEMO
+![image](https://github.com/ObrienlabsDev/blog/assets/24765473/14075ee0-0baf-4549-91a6-cd3bbd45e48a)
+
+
+
+```
+import os
+
+from nemollm.api import NemoLLM
+from llm_utils.nemo_service_models import NemoServiceBaseModel
+
+api_key = os.getenv('NGC_API_KEY')
+api_host = os.getenv('API_HOST')
+
+response = conn.list_models()
+models = {}
+
+for model in response['models']:
+    name = model.get('name')
+    features = model.get('features')
+    models[name] = features
+
+models
+{'gpt-43b-002-lora': {'support_lora_tuning': True},
+ 'gpt-8b-000-lora': {'support_lora_tuning': True},
+ 'gpt5b': {},
+ 'nemotron-3-22b-base-32k': {},
+ 'nemotron-3-22b-base-4k': {},
+ 'nemotron-3-8b-base-4k': {'support_ptuning': True},
+ 'gpt-8b-000': {'support_ptuning': True},
+ 'gpt20b': {'support_ptuning': True},
+ 'gpt-43b-001': {},
+ 'gpt-43b-002': {'support_ptuning': True},
+ 'gpt-43b-905': {'chat_compatible': True, 'steer_lm': True},
+ 'land-rover-car-manual-001': {},
+ 'nvit-ft-001': {},
+ 'llama-2-70b-chat-hf': {'chat_compatible': True},
+ 'llama-2-70b-hf': {'support_ptuning': True},
+ 'llama-2-70b-steerlm-chat': {'chat_compatible': True, 'steer_lm': True}}
+
+from llm_utils.models import Models, PtuneableModels, LoraModels
+gpt8b: gpt-8b-000
+gpt20b: gpt20b
+gpt43b_2: gpt-43b-002
+gpt43b: gpt-43b-001
+llama70b_chat: llama-2-70b-chat-hf
+llama70b: llama-2-70b-hf
+
+response = conn.generate(
+    model='gpt-43b-001',
+    prompt='Tell me about parameter efficient fine-tuning.'
+)
+print(response)
+{'text': ' Fine-tuning is a technique used to adapt a model to a new task. The idea is to use the model as', 'cumlogprobs': -14.868433, 'prompt_labels': [{'class_name': 'nontoxic', 'score': 0.9941823}], 'completion_labels': [{'class_name': 'nontoxic', 'score': 0.9869595}]}
+
+llm.generate('Tell me about large language models.', return_type='stream')
+
+```
+![image](https://github.com/ObrienlabsDev/blog/assets/24765473/fb8339d1-e232-47ff-84dd-2803a8921edd)
 
 
 
