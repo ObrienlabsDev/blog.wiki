@@ -29,6 +29,12 @@
 
 ## Start Notebook
 ![image](https://github.com/ObrienlabsDev/blog/assets/24765473/6541d2bd-6742-473f-aab8-a11fffc46685)
+- relaunch
+![image](https://github.com/ObrienlabsDev/blog/assets/24765473/4ec5fa04-09bf-4644-bdd9-e2240c4a56fa)
+
+![image](https://github.com/ObrienlabsDev/blog/assets/24765473/12152141-c1c4-40fc-a282-9bff5fa04d9d)
+
+
 
 
 
