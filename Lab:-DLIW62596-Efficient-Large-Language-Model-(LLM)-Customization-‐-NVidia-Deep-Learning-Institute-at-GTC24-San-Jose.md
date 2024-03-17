@@ -590,7 +590,82 @@ company_industry = 'bike'
 generate_list(5, 'affirmations')
 
 email_generator_llm = NemoServiceBaseModel(Models.gpt43b.value)
+
+
+def customer_email_prompt_template(sender_name, company_name, industry, product, mood, store_location):
+    return f"""\
+Write a 150 word email from a customer named {sender_name} to the fictitious company {company_name} \
+that ends in the customer's name.
+
+Context: The mood of the customer {sender_name} is {mood}.
+
+Instructions: Take the following steps in drafting this email from the customer {sender_name} to the {industry} company {company_name}:
+1) The customer makes a question or complaint about the following product: {product}.
+2) The customer tells a brief story about a relevant experience they had with their {company_name} {product}.
+3) The customer describes that they purchased the product at a {company_name} store location in {store_location}.
+4) The customer signs off in a way that matches their mood using their name {sender_name}.
+5) If the customer has\'t signed off with their name ({sender_name}) they sign off with their name ({sender_name}).
+"""
+
+customer_email_prompt = customer_email_prompt_template('Josh', 'NVIDI-OMG', 'tech', 'H100000', 'happy', 'Santa Clara')
+
+email_generator_llm.generate(customer_email_prompt)
+# generate moods
+
+mood_queues = [
+    "moods a happy customer might be in",
+    "moods a disgruntled customer might be in",
+    "moods an inquisitive customer might be in"
+]
+
+moods = []
+while len(moods) < 30:
+    for mood_queue in mood_queues:
+        mood = generate_list(5, mood_queue, top_k=8, temperature=1)
+        moods.extend(mood)
+        moods = list(set(moods))
+        print(len(moods))
+
+len(moods)
+30
+
+
+check all lists
+lists = {'sender_names': sender_names, 'products': products, 'moods': moods, 'store_locations': store_locations}
+good = True
+for k, l in lists.items():
+    if len(set(l)) < 30:
+        print(f'{k} only has {len(set(l))} items, please correct.')
+        good = False
+
+if good:
+    print('All your lists have at least 30 items.')
+
+
+emails = []
+progress_bar = tqdm(total=50)
+while len(emails) < 50:
+    sender_name = random.choice(sender_names)
+    product = random.choice(products)
+    mood = random.choice(moods)
+    store_location = random.choice(store_locations)
+
+    customer_email = generate_customer_email(sender_name, 
+                                             company_name, 
+                                             company_industry, 
+                                             product, 
+                                             mood, 
+                                             store_location, 
+                                             top_k=4, 
+                                             temperature=1.0)
+    emails.append(customer_email)
+    progress_bar.update(1)
+
+progress_bar.close()
+
+
 ```
+![image](https://github.com/ObrienlabsDev/blog/assets/24765473/6b719ddf-53cf-451a-8791-e2717b91bbde)
 
 ## Summary
 - We want a 7B LLM with an additional 3% of training to perform as well as a 13B or 43B model - for several reasons. 
