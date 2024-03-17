@@ -13,6 +13,10 @@
 - https://pytorch.org/tutorials/beginner/basics/intro.html
 
 ## Discussion
+Q: P-Tuning vs LoRA?
+- LoRA has more parameters - hence more accuracy
+- why use P-Tuning (large use cases)
+
 - understand LoRA https://github.com/microsoft/LoRA and https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)
 - PEFT - Parameter Efficient Fine Tuning - https://github.com/huggingface/peft
 - NEMO
