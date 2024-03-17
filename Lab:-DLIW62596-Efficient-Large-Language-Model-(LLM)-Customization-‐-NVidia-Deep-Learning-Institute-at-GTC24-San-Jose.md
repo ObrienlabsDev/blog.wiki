@@ -1,7 +1,8 @@
 ## Efficient Large Language Model (LLM) Customization
+- https://www.nvidia.com/gtc/training/
 - 20240317:0900 San Jose - NVidia GTC24 -
 - David Williams SA NVidia
-- 
+- https://github.com/NVIDIA/GenerativeAIExamples
 
 - https://courses.nvidia.com/courses/course-v1:DLI+C-FX-10+V2/course/
 - https://nvdam.widen.net/s/tnl8zlxpvg/nvt-new-llm-workshop-datasheet-2975329-web
@@ -12,7 +13,7 @@
 - https://pytorch.org/tutorials/beginner/basics/intro.html
 
 ## Discussion
-- understand LoRA https://github.com/microsoft/LoRA
+- understand LoRA https://github.com/microsoft/LoRA and https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)
 - PEFT - Parameter Efficient Fine Tuning - https://github.com/huggingface/peft
 - NEMO
 - RAG - DLI lab is 
