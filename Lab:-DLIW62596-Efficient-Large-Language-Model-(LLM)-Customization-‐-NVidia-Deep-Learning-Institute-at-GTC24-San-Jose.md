@@ -289,7 +289,283 @@ model.evaluate(prompts_and_answers,
 ```
 ![image](https://github.com/ObrienlabsDev/blog/assets/24765473/54040dc1-e7d1-4b33-aeaa-39a2af277b95)
 
+## 30 - Synthetic Data Generation
+- see LangChain https://www.langchain.com/
 
+Improve on
+```
+
+translate = 'How do I learn German' # Make a `translate` LLM function 
+
+
+def translate(text, source_language, target_language):
+    prompt = translation_template(text, source_language, target_language)
+    return llm.generate(prompt)
+    
+
+def make_llm_function(model, prompt_template_function, postprocessor=None):
+    
+    def llm_function(*prompt_template_args, **kwargs):
+
+        prompt = prompt_template_function(*prompt_template_args)
+        response = model.generate(prompt, **kwargs)
+
+        if postprocessor:
+            response = postprocessor(response)
+
+        return response
+
+    return llm_function
+
+
+translate_english_to_spanish = 'What time is it' # 
+
+def english_to_spanish_translation_template(text):
+    return f'Translate the following text from English to Spanish:\n{text}'
+
+#def translate_english_to_spanish2(text):
+#    temp =  english_to_spanish_translation_template(text)
+#    prompt = make_llm_function(llm, temp, postprocessor=strip) 
+#    return llm.generate(prompt)
+
+translate_english_to_spanish =  make_llm_function(llm,  english_to_spanish_translation_template, postprocessor=strip)
+
+
+#part 2 list generation
+
+import json
+import ast
+
+from llm_utils.models import LoraModels
+from llm_utils.nemo_service_models import NemoServiceBaseModel
+from llm_utils.prompt_creators import create_nemo_prompt_with_examples
+from llm_utils.llm_functions import make_llm_function
+model = NemoServiceBaseModel(LoraModels.gpt43b.value)
+
+LoraModels.list_models()
+
+def gen_list_template(n, topic):
+    conversation_examples = [
+        ('Make a python list of 2 animals.', '["dog", "spotted owl"]'),
+        ('Make a python list of 3 books.', '["The Three Body Problem", "Dandelion Wine", "Deep Learning and the Game of Go"]'),
+        ('Make a python list of 6 times of day.', '["morning", "evening", "night", "midday", "midnight", "dawn"]')
+    ]
+    main_prompt = f'Make a python list of {n} {topic}.'
+    return create_nemo_prompt_with_examples(main_prompt, conversation_examples=conversation_examples)
+
+generate_list = make_llm_function(model, gen_list_template, postprocess_list)
+
+generate_list(3, 'programming languages')
+good_qualities = generate_list(4, 'good qualities')
+
+
+ns = [3, 6, 4]
+topics = ['philosophies', 'technological breakthroughs', 'famous toys']
+
+generated_lists = []
+
+for n, topic in zip(ns, topics):
+    generated_lists.append(generate_list(n, topic))
+
+for n, topic, generated_list in zip(ns, topics, generated_lists):
+    print(f'topic: {topic}')
+    print(f'generated list: {generated_list}')
+    print(f'n: {n}')
+    print(f'generated list length: {len(generated_list)}')
+    print(f'lengths match: {len(generated_list) == n}\n')
+```
+
+## Seed Topic Generation
+
+```
+import json
+import ast
+import random
+
+from tqdm.notebook import tqdm
+
+from llm_utils.models import Models
+from llm_utils.nemo_service_models import NemoServiceBaseModel
+from llm_utils.helpers import edit_list
+from llm_utils.llm_functions import generate_list_43B as generate_list
+
+
+seed_topics = [...] # Imagine `seed_topics` contains some number of list generation topics
+new_topics = []
+for seed_topic in seed_topics:
+  n = random.randint(1, 7)
+  new_topics.extend(generate_list(n, seed_topic))
+
+# "Given this setup, the amount of new_topics we could generate would be limited primarily by the number of unique topics in seed_topics."
+
+```
+
+## Use a 43B LLM with seed topics to train generate synthetic training data, prompts and Labels used to fine tune a 7B model for list generation
+
+```
+import json
+import random
+
+from tqdm.notebook import tqdm
+
+from llm_utils.llm_functions import generate_list_43B as generate_list
+from llm_utils.prompt_templates import gen_list_template_zero_shot as gen_list_template
+
+ways = generate_list(5, 'ways to feel great every day.')
+
+ways
+
+['Get Enough Sleep',
+ 'Exercise',
+ 'Eat Healthy',
+ 'Do Something You Love',
+ 'Spend Time with Friends and Family']
+
+gen_list_template(5, 'good ideas')
+
+with open('data/254_seed_topics.json', 'r') as f:
+    seed_topics = json.load(f)
+
+len(seed_topics)
+255
+
+seed_topics[:10]
+
+['satellites',
+ 'hopes',
+ 'laptops',
+ 'submarines',
+ 'mushrooms',
+ 'waves',
+ 'dogs',
+ 'forks',
+ 'frogs',
+ 'wishes']
+
+for i, seed_topic in enumerate(seed_topics[:5]):
+    print(gen_list_template(i+2, seed_topic))
+
+
+for i, seed_topic in enumerate(seed_topics[:5]):
+    print(gen_list_template(i+2, seed_topic))
+Make a python list of 2 satellites.
+Make a python list of 3 hopes.
+Make a python list of 4 laptops.
+Make a python list of 5 submarines.
+Make a python list of 6 mushrooms.
+
+example_prompts_with_labels = []
+topics = ['colors', 'magicians']
+for i, topic in enumerate(topics):
+    n = i+2 # We don't want 0, or 1 things
+    prompt = gen_list_template(n, topic)
+    label = generate_list(n, prompt)
+    prompt_with_label = (prompt, label)
+    example_prompts_with_labels.append(prompt_with_label)
+
+example_prompts_with_labels
+
+[('Make a python list of 2 colors.', ['blue', 'red']),
+ ('Make a python list of 3 magicians.',
+  ['Derren Brown', 'Penn and Teller', 'David Copperfield'])]
+
+prompts_with_labels = []
+
+
+```
+![image](https://github.com/ObrienlabsDev/blog/assets/24765473/d7540b2d-cf2d-4dfb-903f-e276d8b79795)
+
+Example solution starter
+```
+random.seed(1) # We set a seed just for reproducibility
+solution_prompts_with_labels = []
+# Set to 10 for the sake of time.
+# In reality we would set to ~120 to overshoot our target of 100 in case of duplicates.
+for seed_topic in tqdm(seed_topics[:10]):
+    n = random.randint(2, 8)
+    prompt = gen_list_template(n, seed_topic)
+    label = generate_list(n, prompt)
+    if len(label) == n: # Make sure label is a well-formed list. Empty lists will not enter this `if` statement.
+        random.shuffle(label) # Not required, but will help avoid some duplication and possibly diversify data.
+        solution_prompts_with_labels.append((prompt, label))
+
+for p, l in solution_prompts_with_labels[:10]:
+    print(f'Prompt: {p}')
+    print(f'List: {l}\n')
+
+```
+![image](https://github.com/ObrienlabsDev/blog/assets/24765473/e710a9d5-af92-48fb-90cf-b63d29628550)
+
+```
+100%
+ 10/10 [00:13<00:00,  1.30s/it]
+Prompt: Make a python list of 3 satellites.
+List: ['MEO', 'GEO', 'LEO']
+
+Prompt: Make a python list of 4 hopes.
+List: ['I hope I can be happy', 'I hope I can find a good partner', 'I hope I can travel the world', 'I hope I can get a good job']
+
+Prompt: Make a python list of 5 laptops.
+List: ['Dell XPS 13', 'MacBook Pro', 'Asus ZenBook', 'HP Spectre', 'Lenovo ThinkPad']
+
+Prompt: Make a python list of 5 waves.
+List: ['random', 'square', 'sawtooth', 'triangle', 'sine']
+
+Prompt: Make a python list of 3 wishes.
+List: ['I wish to be happy', 'I wish to be healthy', 'I wish to be rich']
+
+```
+
+## 35: Apply LoRA to List Generation
+http://dli-69a8471a1f06-f64f82.azure.labs.courses.nvidia.com/lab/lab/tree/3-Synthetic-Data-Generation/35-List-Gen-LoRA.ipynb
+
+LoRA on full dataset
+```
+for prompt, label in tqdm(prompts_and_labels):
+    response = model.generate(prompt, return_type='text', stop=['\n']).strip()
+    response_len = get_good_gen_list_len(response)
+    is_correct = response_len == len(label)
+    if not is_correct:
+        print(prompt)
+        print(response+'\n')
+
+Make a python list of 8 drinks.
+
+
+Make a python list of 8 kinds of clothes.
+['pants', 'sweater', 'shirt', 'sweatpants', 'shorts', 'sweater', 'sweatpants', 'shirt']
+
+Make a python list of 1 books.
+['The Hitchhiker's Guide to the Galaxy']
+
+Make a python list of 8 movies.
+['The Matrix', 'The Matrix Reloaded', 'The Matrix Revolutions', 'The Animatrix', 'The Matrix Resurrections', 'The Matrix', 'The Matrix Reloaded', 'The Matrix Revolutions']
+
+Make a python list of 8 games.
+['go', 'chess', 'checkers', 'backgammon', 'mahjong', 'poker', 'slots', 'slots']
+
+Make a python list of 4 trees.
+
+Make a python list of 6 fish.
+
+Make a python list of 9 birds.
+
+Make a python list of 9 insects.
+
+Make a python list of 8 reptiles.
+
+Make a python list of 1 amphibians.
+
+Make a python list of 2 mammals.
+
+
+
+```
+
+## Summary
+- We want a 7B LLM with an additional 3% of training to perform as well as a 13B or 43B model - for several reasons. 
+- Cost (run in a single 40G GPU instead of spread across 2 or 4 GPUs )
+- Performance - the 7B model will have a faster token generation rate
 
 
 
