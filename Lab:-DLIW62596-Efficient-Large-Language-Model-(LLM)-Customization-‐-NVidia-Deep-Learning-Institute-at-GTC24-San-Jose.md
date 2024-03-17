@@ -257,3 +257,15 @@ Full model run
 
 
 ## 24: Gradient Based search
+### P-Tuning
+MLP (Multi Layer Perceptron) neural network is trained as a Prompt Encoder (typically a several million parameter LLM in itself) to emit Virtual Tokens (Virtual Prompts, Soft Prompts or Virtual Embeddings) which are added to the models import improving responses.  The weights of the LLM model are frozen and only the PE weights are adjusted - which makes this an "efficient" tuning mechanism.   In reality it is not the LLM that is trained - only the Prompt Encoder
+
+In the LLM Pipeline - the MLP sits just after the embeddings step after the prompt is tokenized - with virtual tokens being submitted to the LLM instead of the original tokens from the prompt.  We virtualize the prompt via an intermediate MLP step.
+
+P tuning can have the same performance with a small subset of data - that a full supervised training session would have.
+
+To quote NVidia DLI
+![image](https://github.com/ObrienlabsDev/blog/assets/24765473/b118334a-fda2-470f-8a34-b0b923c20391)
+
+
+
