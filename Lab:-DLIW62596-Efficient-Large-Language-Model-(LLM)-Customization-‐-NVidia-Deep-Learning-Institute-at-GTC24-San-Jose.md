@@ -14,6 +14,18 @@
 ## Discussion
 - PEFT
 - NEMO
+- RAG - DLI lab is 
+- 8h https://courses.nvidia.com/courses/course-v1:DLI+S-FX-15+V1/
+- 1h https://courses.nvidia.com/courses/course-v1:NVIDIA+S-FX-16+v1/
+
+### PEFT
+- labeled data generation for a 7B model from a 70B model (better answers) - to fine tune the 7B - ~200-1000 examples
+
+### RAG - Retrieval Augmented Generated
+- RAG with PEFT
+- lying/halucination handling
+- vector DB
+- Post training time questions - guardrails
 
 ## Start Notebook
 ![image](https://github.com/ObrienlabsDev/blog/assets/24765473/6541d2bd-6742-473f-aab8-a11fffc46685)
