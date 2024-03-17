@@ -1,6 +1,6 @@
 ## Efficient Large Language Model (LLM) Customization
 - 20240317:0900 San Jose - NVidia GTC24 -
-- David
+- David Williams SA NVidia
 - 
 
 - https://courses.nvidia.com/courses/course-v1:DLI+C-FX-10+V2/course/
