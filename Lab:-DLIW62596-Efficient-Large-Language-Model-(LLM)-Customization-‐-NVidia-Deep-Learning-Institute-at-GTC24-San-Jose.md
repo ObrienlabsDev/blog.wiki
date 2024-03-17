@@ -11,6 +11,10 @@
 - https://colab.research.google.com/github/NVDLI/notebooks/blob/master/building-a-brain/BuildingABrian.ipynb#scrollTo=boTcxf3jUGum
 - https://pytorch.org/tutorials/beginner/basics/intro.html
 
+## Discussion
+- PEFT
+- NEMO
+
 ## Start Notebook
 ![image](https://github.com/ObrienlabsDev/blog/assets/24765473/6541d2bd-6742-473f-aab8-a11fffc46685)
 
