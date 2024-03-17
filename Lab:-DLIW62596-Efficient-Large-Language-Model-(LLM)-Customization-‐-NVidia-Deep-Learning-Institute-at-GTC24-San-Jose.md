@@ -1,6 +1,6 @@
 ## Efficient Large Language Model (LLM) Customization
 - https://www.nvidia.com/gtc/training/
-- 20240317:0900 San Jose - NVidia GTC24 -
+- at 20240317:0900 San Jose - NVidia GTC24 - over 8 hours from 0900-1700 PDT
 - David Williams SA NVidia
 - https://github.com/NVIDIA/GenerativeAIExamples
 
