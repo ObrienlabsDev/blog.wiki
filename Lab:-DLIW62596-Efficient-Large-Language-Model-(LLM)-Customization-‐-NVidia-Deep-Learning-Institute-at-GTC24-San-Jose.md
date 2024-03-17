@@ -668,6 +668,295 @@ progress_bar.close()
 ```
 ![image](https://github.com/ObrienlabsDev/blog/assets/24765473/6b719ddf-53cf-451a-8791-e2717b91bbde)
 
+
+
+## 40: Auto-Responder
+
+
+using 400k amazon reviews
+
+```
+import json
+
+from llm_utils.nemo_service_models import NemoServiceBaseModel
+from llm_utils.models import Models
+
+Models.list_models()
+gpt8b: gpt-8b-000
+gpt20b: gpt20b
+gpt43b_2: gpt-43b-002
+gpt43b: gpt-43b-001
+llama70b_chat: llama-2-70b-chat-hf
+llama70b: llama-2-70b-hf
+
+!wc -l data/reviews.txt
+!head -3 data/reviews.txt
+
+
+def sentiment_template(text):
+    return f'Is the overall sentiment of the following review "positive" or "negative"? {review} Sentiment:'
+
+review = f'''\
+One of the best game music soundtracks - for a game I didn't really play: Despite the fact that I \
+have only played a small portion of the game, the music I heard (plus the connection to Chrono Trigger \
+which was great as well) led me to purchase the soundtrack, and it remains one of my favorite albums. \
+There is an incredible mix of fun, epic, and emotional songs. Those sad and beautiful tracks I especially \
+like, as there's not too many of those kinds of songs in my other video game soundtracks. \
+I must admit that one of the songs (Life-A Distant Promise) has brought tears to my eyes on many occasions.\
+My one complaint about this soundtrack is that they use guitar fretting effects in many of the songs, \
+which I find distracting. But even if those weren't included I would still consider the collection worth it.\
+'''
+
+print(sentiment_template(review))
+
+Is the overall sentiment of the following review "positive" or "negative"? One of the best game music soundtracks - for a game I didn't really play: Despite the fact that I have only played a small portion of the game, the music I heard (plus the connection to Chrono Trigger which was great as well) led me to purchase the soundtrack, and it remains one of my favorite albums. There is an incredible mix of fun, epic, and emotional songs. Those sad and beautiful tracks I especially like, as there's not too many of those kinds of songs in my other video game soundtracks. I must admit that one of the songs (Life-A Distant Promise) has brought tears to my eyes on many occasions.My one complaint about this soundtrack is that they use guitar fretting effects in many of the songs, which I find distracting. But even if those weren't included I would still consider the collection worth it. Sentiment:
+
+
+
+# create 1500 samples dataset with 20 test samples
+
+prompts_with_labels = []
+
+with open('data/reviews.txt', 'r', encoding='utf-8') as file:
+    for i, line in enumerate(file):
+        if i >= 1520:  # Stop after reading 1520 lines
+            break
+
+        label, review = line.strip().split(' ', 1)
+        sentiment = 'positive' if label == '__label__2' else 'negative'
+        prompts_with_labels.append((sentiment_template(review), sentiment))
+
+print(prompts_with_labels[0])
+
+print(prompts_with_labels[0])
+('Is the overall sentiment of the following review "positive" or "negative"? Great CD: My lovely Pat has one of the GREAT voices of her generation. I have listened to this CD for YEARS and I still LOVE IT. When I\'m in a good mood it makes me feel better. A bad mood just evaporates like sugar in the rain. This CD just oozes LIFE. Vocals are jusat STUUNNING and lyrics just kill. One of life\'s hidden gems. This is a desert isle CD in my book. Why she never made it big is just beyond me. Everytime I play this, no matter black, white, young, old, male, female EVERYBODY says one thing "Who was that singing ?" Sentiment:', 'positive')
+
+train and test lists
+train_prompts_with_labels = prompts_with_labels[:1500]
+test_prompts_with_labels = prompts_with_labels[1500:]
+len(test_prompts_with_labels)
+20
+
+with open('data/sentiment_prompts_labels_train_1500.json', 'w') as f:
+    json.dump(train_prompts_with_labels, f)
+
+with open('data/sentiment_prompts_labels_test_20.json', 'w') as f:
+    json.dump(test_prompts_with_labels, f)
+
+test zero shot
+gpt43b = NemoServiceBaseModel(Models.gpt43b.value)
+
+sanity
+prompt, label = test_prompts_with_labels[0]
+
+label
+'negative'
+
+# with a space
+gpt43b.generate(prompt)
+
+gpt43 on full set
+num_correct = 0
+num_samples = len(test_prompts_with_labels)
+for prompt, label in test_prompts_with_labels:
+    response = gpt43b.generate(prompt).strip()
+    is_correct = response == label
+    if is_correct:
+        num_correct += 1
+    print(f'Response: {response}')
+    print(f'Label: {label}')
+    print(f'Is Correct: {response == label}\n')
+
+print(f'Number Correct: {num_correct}/{num_samples}')
+print(f'Percentage Correct: {num_correct / num_samples*100:.1f}%')
+
+Response: negative
+Label: negative
+Is Correct: True
+
+Response: Negative
+Label: negative
+Is Correct: False
+
+Response: positive
+Label: positive
+Is Correct: True
+
+Response: positive
+Label: positive
+Is Correct: True
+
+Response: positive
+Label: positive
+Is Correct: True
+
+Response: positive
+Label: positive
+Is Correct: True
+
+Response: negative
+Label: negative
+Is Correct: True
+
+Response: positive
+Label: positive
+Is Correct: True
+
+Response: positive
+Label: positive
+Is Correct: True
+
+Response: positive
+Label: positive
+Is Correct: True
+
+Response: positive
+Label: positive
+Is Correct: True
+
+Response: negative
+Label: negative
+Is Correct: True
+
+Response: negative
+Label: negative
+Is Correct: True
+
+Response: positive
+Label: positive
+Is Correct: True
+
+Response: negative
+Label: negative
+Is Correct: True
+
+Response: positive
+Label: positive
+Is Correct: True
+
+Response: positive
+Label: positive
+Is Correct: True
+
+Response: negative
+Label: negative
+Is Correct: True
+
+Response: negative
+Label: negative
+Is Correct: True
+
+Response: negative
+Label: negative
+Is Correct: True
+
+Number Correct: 19/20
+Percentage Correct: 95.0%
+
+try smaller 8B
+
+gpt8b = NemoServiceBaseModel(Models.gpt8b.value)
+
+prompt, label = test_prompts_with_labels[0]
+
+too long after answering negative
+' Negative\n\nReviewer: jennie - favorite favorite favorite favorite favorite - April 27, 2007\n\nSubject: Clay Aiken is a disgrace to the North Carolina name I\'m sorry: I\'m sorry for everyone out there who actually spent their money on Clay\'s CD. I\'m amazed that Clay even made it to the top ten on American Idol. I think that the only people that voted for him were people that thought he was "cute". Personally I think he is a disgrace to the North Carolina name. In conclusion, the only reason I give this CD one star is because you can\'t give a CD zero stars, if I could give it zero stars I would. Sentiment: Negative\n\nReviewer: jennie - favorite favorite favorite favorite favorite - April 27, 2007\n\nSubject: Clay Aiken is a disgrace to the North Carolina name I\'m sorry: I\'m sorry for everyone'
+
+8B on full data set
+num_correct = 0
+num_samples = len(test_prompts_with_labels)
+for prompt, label in test_prompts_with_labels:
+    response = gpt8b.generate(prompt, stop=['\n']).strip().lower()
+    is_correct = response == label
+    if is_correct:
+        num_correct += 1
+    print(f'Response: {response}')
+    print(f'Label: {label}')
+    print(f'Is Correct: {response == label}\n')
+
+print(f'Number Correct: {num_correct}/{num_samples}')
+print(f'Percentage Correct: {num_correct / num_samples*100:.1f}%')
+
+some false positives
+
+Response: negative
+Label: negative
+Is Correct: True
+
+Response: negative.
+Label: negative
+Is Correct: False
+
+
+LoRA for sentiment analysis
+
+
+sentiment_lora_train_data = [{'prompt': prompt, 'completion': label} for prompt, label in train_prompts_with_labels]
+
+
+sentiment_train_data_filename = 'data/sentiment_train_data_1500.jsonl'
+with open(sentiment_train_data_filename, 'w') as f:
+    for d in sentiment_lora_train_data:
+        f.write(json.dumps(d) + '\n')
+
+upload to nemo
+train_response = upload(sentiment_train_data_filename)
+
+{'id': '8d55c2d8-c124-46bd-bbf6-864e22f2be9f',
+ 'name': 'data/sentiment_train_data_1500.jsonl',
+ 'size': 853195,
+ 'number_of_samples': 1500,
+ 'format': 'jsonl',
+ 'usage_category': 'dataset',
+ 'org_id': 'abcdefghijkl',
+ 'user_id': 'abcdefghijklmnopqrstuvwxyz',
+ 'ready_at': '0001-01-01T00:00:00Z',
+ 'created_at': '2024-03-17T22:56:56.087373Z'}
+
+
+fine tune for LoRA on 8B
+create_customization(model=LoraModels.gpt8b.value,
+                     training_dataset_file_id='8d55c2d8-c124-46bd-bbf6-864e22f2be9f',
+                     adapter_dim=32,
+                     epochs=3)
+
+'LoRA customization job for GPT8B succesfully launched! Customization ID: a8ddd3ab-f74b-40e6-972a-6c18c4690d7b'
+
+perform sentiment 
+gpt8b_lora = NemoServiceBaseModel(LoraModels.gpt8b.value, customization_id='a8ddd3ab-f74b-40e6-972a-6c18c4690d7b')
+
+try on testd data
+
+num_correct = 0
+num_samples = len(test_prompts_with_labels)
+for prompt, label in test_prompts_with_labels:
+    response = gpt8b_lora.generate(prompt).strip()
+    is_correct = response == label
+    if is_correct:
+        num_correct += 1
+    print(f'Response: {response}')
+    print(f'Label: {label}')
+    print(f'Is Correct: {response == label}\n')
+
+print(f'Number Correct: {num_correct}/{num_samples}')
+print(f'Percentage Correct: {num_correct / num_samples*100:.1f}%')
+
+
+No change though - a previous bug on 41 to 42
+Number Correct: 16/20
+Percentage Correct: 80.0%
+
+
+
+Number Correct: 16/20
+Percentage Correct: 80.0%
+
+
+gpt8b.generate(prompt)
+
+' negative'
+
+``` 
 ## Summary
 - We want a 7B LLM with an additional 3% of training to perform as well as a 13B or 43B model - for several reasons. 
 - Cost (run in a single 40G GPU instead of spread across 2 or 4 GPUs )
