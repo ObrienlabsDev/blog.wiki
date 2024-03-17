@@ -559,7 +559,37 @@ Make a python list of 1 amphibians.
 Make a python list of 2 mammals.
 
 
+```
 
+## 36 - Synthetic Customer Emails with sentiment
+```
+sender_name = 'Josh'
+company_name = 'NVIDI-OMG'
+industry = 'tech'
+product = 'H100000'
+mood = 'happy'
+store_location = 'Santa Clara'
+
+example_customer_email = example_generate_customer_email(sender_name, 
+                                                         company_name, 
+                                                         industry, 
+                                                         product, 
+                                                         mood, 
+                                                         store_location, 
+                                                         top_k=4, 
+                                                         temperature=0.7)
+
+print(example_customer_email)
+Dear NVIDI-OMG,
+I am very happy with my H100000 and I love the way it makes me feel. I was in Santa Clara and saw it at a store and bought it right away. I have never been happier with a product. Thank you so much for creating it.
+Sincerely,
+Josh
+
+company_name = 'StarBikes'
+company_industry = 'bike'
+generate_list(5, 'affirmations')
+
+email_generator_llm = NemoServiceBaseModel(Models.gpt43b.value)
 ```
 
 ## Summary
