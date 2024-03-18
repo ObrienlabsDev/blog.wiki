@@ -264,6 +264,19 @@ $ git push origin main
 ssh-add ~/path-tokey
 ```
 
+# Security
+## Home Router
+- change default password, update firmware, turn on firewall
+## Google
+### Google Advanced Protection
+- Requires 2 MFA keys
+- https://support.google.com/accounts/answer/7519408
+## OSX
+### Secure by default
+## Windows
+### User Account Control on
+### Windows Defender
+
 # Software
 ## OSX
 - https://developer.apple.com/download/all
