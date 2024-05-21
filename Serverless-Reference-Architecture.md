@@ -1,2 +1,3 @@
-in progress...
-<img width="1316" alt="Screenshot 2023-07-06 at 13 12 31" src="https://github.com/ObrienlabsDev/blog/assets/24765473/5603ef02-e51e-47b6-a203-e2df4ecab0fd">
+# Biometric Telemetry
+- https://github.com/ObrienlabsDev/biometric-gcp-functions/issues/1
+
