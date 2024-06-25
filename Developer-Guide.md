@@ -72,7 +72,7 @@ open up the firewall to instances not just tags
 ## swagger
 ![image](https://github.com/ObrienlabsDev/blog/assets/24765473/23f66762-a90b-437d-a350-19f07b611ee4)
 
-
+# AWS
 ## AWS Linux
 ### Install docker on AWS Linux
 ```
@@ -253,7 +253,7 @@ Server:
   GitCommit:        de40ad0
 
 ```
-## Linux
+# Linux
 ### Start ssh-agent in git Bash
 ```
 micha@p1gen6 MINGW64 /c/wse_github/obrienlabs
@@ -271,10 +271,112 @@ $ git push origin main
 
 
 ```
-### Linux SSH Agent
+## Linux SSH Agent
 ```
 ssh-add ~/path-tokey
 ```
+
+# Microsoft
+## Azure
+### Azure DevOps
+see work in https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/399
+#### ADO Setup
+- Get a Microsoft account
+- Get an Azure account
+- Get an ADO account
+- - https://learn.microsoft.com/en-us/azure/devops/organizations/billing/overview?view=azure-devops
+
+#### ADO SSH key
+- https://learn.microsoft.com/en-us/azure/devops/repos/git/use-ssh-keys-to-authenticate?view=azure-devops
+
+```
+# on mac
+ssh-keygen -t rsa -b 4096 -C "mic..yz" 
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % cp ado_olxyz.* ~/keys 
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % cp ado_olxyz ~/keys       
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % chmod 400 ~/keys/ado_olxyz
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % ssh-add ~/keys/ado_olxyz
+Identity added: /Users/michaelobrien/keys/ado_olxyz (michael@obrienlabs.xyz)
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % cat ~/keys/ado_olxyz.pub 
+
+paste to https://dev.azure.com/obrienlabsxyz/_usersSettings/keys
+```
+<img width="1629" alt="Screenshot 2024-05-27 at 12 14 08" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/93a35fd1-f4b6-475c-899a-2db1f47044a7">
+
+
+## Upstream Repository Sync
+- https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/387
+
+## github (upstream) - to ado repo
+
+```
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % git remote add upstream https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding.git 
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % git fetch upstream
+remote: Enumerating objects: 8, done.
+remote: Counting objects: 100% (8/8), done.
+remote: Compressing objects: 100% (8/8), done.
+remote: Total 8 (delta 2), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (8/8), 7.72 KiB | 878.00 KiB/s, done.
+From https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding
+ * [new branch]      243-tef-retrofit                                               -> upstream/243-tef-retrofit
+...
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % git merge upstream/main main  
+Already up to date.
+```
+expected - as we just cloned the repo into ADO - however pull in some new changes on the upstream branch
+```
+
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % git checkout --track origin/gh399-ado
+branch 'gh399-ado' set up to track 'origin/gh399-ado'.
+Switched to a new branch 'gh399-ado'
+
+
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % git remote -v                                                                            
+origin	https://obrienlabsxyz@dev.azure.com/obrienlabsxyz/pbmm-on-gcp-onboarding/_git/pbmm-on-gcp-onboarding (fetch)
+origin	https://obrienlabsxyz@dev.azure.com/obrienlabsxyz/pbmm-on-gcp-onboarding/_git/pbmm-on-gcp-onboarding (push)
+upstream	https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding.git (fetch)
+upstream	https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding.git (push)
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % vi 0-bootstrap/terraform.example.tfvars                                                  
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % git merge upstream/gh399-ado gh399-ado                                                                        
+Merge made by the 'ort' strategy.
+ 0-bootstrap/README-Azure-DevOps.md   | 115 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-----
+ 0-bootstrap/README.md                |  19 +++++++++++++++++++
+ 0-bootstrap/terraform.example.tfvars |  18 +++++++++++++++++-
+ 0-bootstrap/variables.tf             |   7 +++++++
+ 0-bootstrap/versions.tf              |   7 +++++++
+ 5 files changed, 160 insertions(+), 6 deletions(-)
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % git status
+On branch gh399-ado
+Your branch is ahead of 'origin/gh399-ado' by 14 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % git commit -m "#399 - github to ado upstream merge"
+On branch gh399-ado
+Your branch is ahead of 'origin/gh399-ado' by 14 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+michaelobrien@mbp7 pbmm-on-gcp-onboarding % git push origin gh399-ado                                                                                     
+Enumerating objects: 74, done.
+Counting objects: 100% (68/68), done.
+Delta compression using up to 10 threads
+Compressing objects: 100% (54/54), done.
+Writing objects: 100% (54/54), 14.85 KiB | 14.85 MiB/s, done.
+Total 54 (delta 40), reused 0 (delta 0), pack-reused 0
+remote: Analyzing objects... (54/54) (10 ms)
+remote: Validating commits... (14/14) done (1 ms)
+remote: Storing packfile... done (89 ms)
+remote: Storing index... done (63 ms)
+To https://dev.azure.com/obrienlabsxyz/pbmm-on-gcp-onboarding/_git/pbmm-on-gcp-onboarding
+   bb6d4e0..bc6bc4c  gh399-ado -> gh399-ado
+
+
+```
+<img width="1463" alt="Screenshot 2024-04-29 at 12 04 05" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/446984cd-3b24-478c-878f-90bc3c9505e7">
+
+
+
 
 # Security
 ## Home Router
