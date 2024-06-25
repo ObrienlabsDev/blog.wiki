@@ -296,7 +296,7 @@ michaelobrien@mbp7 pbmm-on-gcp-onboarding % cp ado_olxyz.* ~/keys
 michaelobrien@mbp7 pbmm-on-gcp-onboarding % cp ado_olxyz ~/keys       
 michaelobrien@mbp7 pbmm-on-gcp-onboarding % chmod 400 ~/keys/ado_olxyz
 michaelobrien@mbp7 pbmm-on-gcp-onboarding % ssh-add ~/keys/ado_olxyz
-Identity added: /Users/michaelobrien/keys/ado_olxyz (michael@obrienlabs.xyz)
+Identity added: /Users/michaelobrien/keys/ado_olxyz (mich...yz)
 michaelobrien@mbp7 pbmm-on-gcp-onboarding % cat ~/keys/ado_olxyz.pub 
 
 paste to https://dev.azure.com/obrienlabsxyz/_usersSettings/keys
