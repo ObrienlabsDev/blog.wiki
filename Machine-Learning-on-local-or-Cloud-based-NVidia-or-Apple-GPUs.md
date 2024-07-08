@@ -3,6 +3,7 @@ This blog details various configurations around running machine learning softwar
 
 
 # Quickstart
+- https://obrienlabs.medium.com/running-the-larger-google-gemma-7b-35gb-llm-for-7x-inference-performance-gain-8b63019523bb
 - https://github.com/ObrienlabsDev/machine-learning/issues
 - https://github.com/ObrienlabsDev/blog/issues/13
 - https://github.com/ObrienlabsDev/blog/issues/9
