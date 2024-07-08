@@ -1,3 +1,4 @@
+- Latest Article = https://obrienlabs.medium.com/running-the-larger-google-gemma-7b-35gb-llm-for-7x-inference-performance-gain-8b63019523bb
 
 - [Biometric Heart Rate Streaming from Mobile Devices](https://github.com/ObrienlabsDev/blog/wiki/Biometric-Dual-Heart-Rate-Streaming-from-Mobile-Devices)
 - [Cloud Design Patterns](https://github.com/ObrienlabsDev/blog/wiki/Cloud-Design-Patterns)
