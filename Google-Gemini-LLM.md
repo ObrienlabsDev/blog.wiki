@@ -1,3 +1,5 @@
+# Gemma 7B Inference
+- https://obrienlabs.medium.com/running-the-larger-google-gemma-7b-35gb-llm-for-7x-inference-performance-gain-8b63019523bb
 # Google Gemini API
 ## Vertex AI Gemini API Function Calling API
 - Announced GA Preview 20231215
