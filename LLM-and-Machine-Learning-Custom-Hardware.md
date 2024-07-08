@@ -1,7 +1,7 @@
 # Google Cloud
 
 # Asus Z790 H for Intel 14900K running a dual RTX-A4500 NVLink bridge
-
+- https://obrienlabs.medium.com/running-the-larger-google-gemma-7b-35gb-llm-for-7x-inference-performance-gain-8b63019523bb
 
 ## Keep CPU Undervolt Protection off for 15% performance improvement under CPU AI Overclocking
 
