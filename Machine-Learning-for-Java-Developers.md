@@ -1,0 +1,5 @@
+# Java Developers do ML training and inference
+- https://www.infoworld.com/article/3224505/machine-learning-for-java-developers.html
+- https://github.com/ObrienlabsDev/machine-learning/issues/24
+- https://github.com/ObrienlabsDev/blog/issues/27
+- https://github.com/ObrienlabsDev/blog/issues/16
