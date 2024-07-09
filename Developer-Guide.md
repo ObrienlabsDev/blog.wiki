@@ -352,12 +352,22 @@ full again at 1.6G max
 <img width="888" alt="Screenshot 2024-07-09 at 16 06 09" src="https://github.com/ObrienlabsDev/blog/assets/24765473/2fed770f-217b-4a29-a037-45dd454acf52">
 
 Found it - my 64g virtual volume is full (after volume delete)
+
 <img width="474" alt="Screenshot 2024-07-09 at 16 11 32" src="https://github.com/ObrienlabsDev/blog/assets/24765473/0e2af027-980a-400b-b1b8-f360dd93110b">
 fixed by increasing from 64 to 128G
 <img width="519" alt="Screenshot 2024-07-09 at 16 16 25" src="https://github.com/ObrienlabsDev/blog/assets/24765473/6743beaf-5052-491b-8e61-a62bb63d34ec">
 
 <img width="621" alt="Screenshot 2024-07-09 at 16 16 01" src="https://github.com/ObrienlabsDev/blog/assets/24765473/944bcc11-6d86-4781-8385-85dbc3a48eed">
+
 ```
+# mysql 5.7.44 legacy database version
+docker run --name mysql-dev0 -v mysql-data:/var/lib/mysql -e MYSQL_ROOT_PASSWORD=root -d -p 3506:3306 arm64v8/mysql:8.0.38
+
+# client container
+docker % docker run --name mysql-dev2 -it --network="host" --rm arm64v8/mysql:8.0.38 sh -c "mysql -h 127.0.0.1 -P 3506 -u root -p"
+
+# mysql workbench import
+
 16:17:38 Restoring /Users/michaelobrien/dumps/Dump20240709_w_schema.sql
 Running: /Applications/MySQLWorkbench.app/Contents/MacOS/mysql --defaults-file="/var/folders/rj/kcxp4sbj2y18fnl4sq1gdvj40000gn/T/tmp2t1ia59j/extraparams.cnf"  --protocol=tcp --host=127.0.0.1 --user=root --port=3506 --default-character-set=utf8 --comments  < "/Users/mi..en/dumps/Dump20240709_w_schema.sql"
 16:22:36 Import of /Users/michaelobrien/dumps/Dump20240709_w_schema.sql has finished
