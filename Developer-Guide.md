@@ -359,6 +359,8 @@ fixed by increasing from 64 to 128G
 
 <img width="621" alt="Screenshot 2024-07-09 at 16 16 01" src="https://github.com/ObrienlabsDev/blog/assets/24765473/944bcc11-6d86-4781-8385-85dbc3a48eed">
 
+see https://github.com/ObrienlabsDev/biometric-backend/issues/2
+
 ```
 # mysql 5.7.44 legacy database version
 docker run --name mysql-dev0 -v mysql-data:/var/lib/mysql -e MYSQL_ROOT_PASSWORD=root -d -p 3506:3306 arm64v8/mysql:8.0.38
