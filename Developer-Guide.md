@@ -10,6 +10,14 @@ Running: mysqldump.exe --defaults-file="..tmpxdhx4_.cnf"  --host=127.0.0.1 --pro
 Import
 - https://cloud.google.com/sql/docs/mysql/import-export/import-export-sql#gcloud
 
+### Export MySQL 5.7.44 off AWS 
+#### Create tunnel
+```
+ ssh -L 3406:pro...sy.us-east-1.rds.amazonaws.com:3306 ubuntu@3..6
+
+Running: /Applications/MySQLWorkbench.app/Contents/MacOS/mysqldump --defaults-file="/var/folders/rj/kcxp4sbj2y18fnl4sq1gdvj40000gn/T/tmpjq_gq0ft/extraparams.cnf"  --host=127.0.0.1 --port=3406 --default-character-set=utf8 --user=obr...s --protocol=tcp --skip-triggers --skip-column-statistics "biometric" "gps_record"
+```
+
 ## GCP Default Docker Container
 ```
 gcloud compute instances create-with-container instance-20240227-002215 --project=cuda-old --zone=us-central1-a --machine-type=e2-medium --network-interface=address=34.69.213.211,network-tier=PREMIUM,stack-type=IPV4_ONLY,subnet=default --maintenance-policy=MIGRATE --provisioning-model=STANDARD --service-account=196717963363-compute@developer.gserviceaccount.com --scopes=https://www.googleapis.com/auth/cloud-platform --image=projects/cos-cloud/global/images/cos-stable-109-17800-147-15 --boot-disk-size=10GB --boot-disk-type=pd-balanced --boot-disk-device-name=instance-20240227-002215 --container-image=obrienlabs/magellan-nbi:0.0.3-ia64 --container-restart-policy=always --no-shielded-secure-boot --shielded-vtpm --shielded-integrity-monitoring --labels=goog-ec-src=vm_add-gcloud,container-vm=cos-stable-109-17800-147-15
@@ -100,99 +108,7 @@ Available Packages
 Name         : docker
 Version      : 24.0.5
 Release      : 1.amzn2023.0.3
-Architecture : x86_64
-Size         : 42 M
-Source       : docker-24.0.5-1.amzn2023.0.3.src.rpm
-Repository   : amazonlinux
-Summary      : Automates deployment of containerized applications
-URL          : http://www.docker.com
-License      : ASL 2.0 and MIT and BSD and MPLv2.0 and WTFPL
-Description  : Docker is an open-source engine that automates the deployment of any
-             : application as a lightweight, portable, self-sufficient container that will
-             : run virtually anywhere.
-             :
-             : Docker containers can encapsulate any payload, and will run consistently on
-             : and between virtually any server. The same container that a developer builds
-             : and tests on a laptop will run at scale, in production*, on VMs, bare-metal
-             : servers, OpenStack clusters, public instances, or combinations of the above.
 
-[ec2-user@ip-172-31-20-163 ~]$ sudo yum install docker
-Last metadata expiration check: 9:21:49 ago on Sun Dec 31 16:50:32 2023.
-Dependencies resolved.
-===========================================================================================================================================================================================================================
- Package                                                     Architecture                                Version                                                    Repository                                        Size
-===========================================================================================================================================================================================================================
-Installing:
- docker                                                      x86_64                                      24.0.5-1.amzn2023.0.3                                      amazonlinux                                       42 M
-Installing dependencies:
- containerd                                                  x86_64                                      1.7.2-1.amzn2023.0.4                                       amazonlinux                                       34 M
- iptables-libs                                               x86_64                                      1.8.8-3.amzn2023.0.2                                       amazonlinux                                      401 k
- iptables-nft                                                x86_64                                      1.8.8-3.amzn2023.0.2                                       amazonlinux                                      183 k
- libcgroup                                                   x86_64                                      3.0-1.amzn2023.0.1                                         amazonlinux                                       75 k
- libnetfilter_conntrack                                      x86_64                                      1.0.8-2.amzn2023.0.2                                       amazonlinux                                       58 k
- libnfnetlink                                                x86_64                                      1.0.1-19.amzn2023.0.2                                      amazonlinux                                       30 k
- libnftnl                                                    x86_64                                      1.2.2-2.amzn2023.0.2                                       amazonlinux                                       84 k
- pigz                                                        x86_64                                      2.5-1.amzn2023.0.3                                         amazonlinux                                       83 k
- runc                                                        x86_64                                      1.1.7-1.amzn2023.0.3                                       amazonlinux                                      3.0 M
-
-Transaction Summary
-===========================================================================================================================================================================================================================
-Install  10 Packages
-
-Total download size: 80 M
-Installed size: 306 M
-Is this ok [y/N]: y
-Downloading Packages:
-(1/10): libnftnl-1.2.2-2.amzn2023.0.2.x86_64.rpm                                                                                                                                           1.2 MB/s |  84 kB     00:00
-(2/10): pigz-2.5-1.amzn2023.0.3.x86_64.rpm                                                                                                                                                 1.2 MB/s |  83 kB     00:00
-(3/10): runc-1.1.7-1.amzn2023.0.3.x86_64.rpm                                                                                                                                                29 MB/s | 3.0 MB     00:00
-(4/10): libcgroup-3.0-1.amzn2023.0.1.x86_64.rpm                                                                                                                                            1.8 MB/s |  75 kB     00:00
-(5/10): libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64.rpm                                                                                                                                      2.4 MB/s |  30 kB     00:00
-(6/10): iptables-nft-1.8.8-3.amzn2023.0.2.x86_64.rpm                                                                                                                                       4.8 MB/s | 183 kB     00:00
-(7/10): iptables-libs-1.8.8-3.amzn2023.0.2.x86_64.rpm                                                                                                                                      7.6 MB/s | 401 kB     00:00
-(8/10): libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64.rpm                                                                                                                             2.8 MB/s |  58 kB     00:00
-(9/10): docker-24.0.5-1.amzn2023.0.3.x86_64.rpm                                                                                                                                             54 MB/s |  42 MB     00:00
-(10/10): containerd-1.7.2-1.amzn2023.0.4.x86_64.rpm                                                                                                                                         34 MB/s |  34 MB     00:00
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-Total                                                                                                                                                                                       69 MB/s |  80 MB     00:01
-Running transaction check
-Transaction check succeeded.
-Running transaction test
-Transaction test succeeded.
-Running transaction
-  Preparing        :                                                                                                                                                                                                   1/1
-  Installing       : runc-1.1.7-1.amzn2023.0.3.x86_64                                                                                                                                                                 1/10
-  Installing       : containerd-1.7.2-1.amzn2023.0.4.x86_64                                                                                                                                                           2/10
-  Running scriptlet: containerd-1.7.2-1.amzn2023.0.4.x86_64                                                                                                                                                           2/10
-  Installing       : libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64                                                                                                                                                        3/10
-  Installing       : libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64                                                                                                                                               4/10
-  Installing       : iptables-libs-1.8.8-3.amzn2023.0.2.x86_64                                                                                                                                                        5/10
-  Installing       : libcgroup-3.0-1.amzn2023.0.1.x86_64                                                                                                                                                              6/10
-  Installing       : pigz-2.5-1.amzn2023.0.3.x86_64                                                                                                                                                                   7/10
-  Installing       : libnftnl-1.2.2-2.amzn2023.0.2.x86_64                                                                                                                                                             8/10
-  Installing       : iptables-nft-1.8.8-3.amzn2023.0.2.x86_64                                                                                                                                                         9/10
-  Running scriptlet: iptables-nft-1.8.8-3.amzn2023.0.2.x86_64                                                                                                                                                         9/10
-  Running scriptlet: docker-24.0.5-1.amzn2023.0.3.x86_64                                                                                                                                                             10/10
-  Installing       : docker-24.0.5-1.amzn2023.0.3.x86_64                                                                                                                                                             10/10
-  Running scriptlet: docker-24.0.5-1.amzn2023.0.3.x86_64                                                                                                                                                             10/10
-Created symlink /etc/systemd/system/sockets.target.wants/docker.socket → /usr/lib/systemd/system/docker.socket.
-
-  Verifying        : runc-1.1.7-1.amzn2023.0.3.x86_64                                                                                                                                                                 1/10
-  Verifying        : libnftnl-1.2.2-2.amzn2023.0.2.x86_64                                                                                                                                                             2/10
-  Verifying        : pigz-2.5-1.amzn2023.0.3.x86_64                                                                                                                                                                   3/10
-  Verifying        : docker-24.0.5-1.amzn2023.0.3.x86_64                                                                                                                                                              4/10
-  Verifying        : libcgroup-3.0-1.amzn2023.0.1.x86_64                                                                                                                                                              5/10
-  Verifying        : libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64                                                                                                                                                        6/10
-  Verifying        : containerd-1.7.2-1.amzn2023.0.4.x86_64                                                                                                                                                           7/10
-  Verifying        : iptables-nft-1.8.8-3.amzn2023.0.2.x86_64                                                                                                                                                         8/10
-  Verifying        : iptables-libs-1.8.8-3.amzn2023.0.2.x86_64                                                                                                                                                        9/10
-  Verifying        : libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64                                                                                                                                              10/10
-
-Installed:
-  containerd-1.7.2-1.amzn2023.0.4.x86_64              docker-24.0.5-1.amzn2023.0.3.x86_64        iptables-libs-1.8.8-3.amzn2023.0.2.x86_64  iptables-nft-1.8.8-3.amzn2023.0.2.x86_64  libcgroup-3.0-1.amzn2023.0.1.x86_64
-  libnetfilter_conntrack-1.0.8-2.amzn2023.0.2.x86_64  libnfnetlink-1.0.1-19.amzn2023.0.2.x86_64  libnftnl-1.2.2-2.amzn2023.0.2.x86_64       pigz-2.5-1.amzn2023.0.3.x86_64            runc-1.1.7-1.amzn2023.0.3.x86_64
-
-Complete!
 [ec2-user@ip-172-31-20-163 ~]$ sudo usermod -a -G docker ec2-user
 [ec2-user@ip-172-31-20-163 ~]$ id ec2-user
 uid=1000(ec2-user) gid=1000(ec2-user) groups=1000(ec2-user),4(adm),10(wheel),190(systemd-journal),992(docker)
@@ -202,55 +118,7 @@ Created symlink /etc/systemd/system/multi-user.target.wants/docker.service → /
 [ec2-user@ip-172-31-20-163 ~]$ sudo systemctl start docker.service
 [ec2-user@ip-172-31-20-163 ~]$ sudo systemctl status docker.service
 ● docker.service - Docker Application Container Engine
-     Loaded: loaded (/usr/lib/systemd/system/docker.service; enabled; preset: disabled)
-     Active: active (running) since Mon 2024-01-01 02:13:54 UTC; 11s ago
-TriggeredBy: ● docker.socket
-       Docs: https://docs.docker.com
-    Process: 40050 ExecStartPre=/bin/mkdir -p /run/docker (code=exited, status=0/SUCCESS)
-    Process: 40051 ExecStartPre=/usr/libexec/docker/docker-setup-runtimes.sh (code=exited, status=0/SUCCESS)
-   Main PID: 40052 (dockerd)
-      Tasks: 8
-     Memory: 36.0M
-        CPU: 313ms
-     CGroup: /system.slice/docker.service
-             └─40052 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock --default-ulimit nofile=32768:65536
 
-Jan 01 02:13:53 ip-172-31-20-163.ec2.internal systemd[1]: Starting docker.service - Docker Application Container Engine...
-Jan 01 02:13:53 ip-172-31-20-163.ec2.internal dockerd[40052]: time="2024-01-01T02:13:53.636211367Z" level=info msg="Starting up"
-Jan 01 02:13:53 ip-172-31-20-163.ec2.internal dockerd[40052]: time="2024-01-01T02:13:53.696439185Z" level=info msg="Loading containers: start."
-Jan 01 02:13:54 ip-172-31-20-163.ec2.internal dockerd[40052]: time="2024-01-01T02:13:54.063614349Z" level=info msg="Loading containers: done."
-Jan 01 02:13:54 ip-172-31-20-163.ec2.internal dockerd[40052]: time="2024-01-01T02:13:54.139670810Z" level=info msg="Docker daemon" commit=a61e2b4 graphdriver=overlay2 version=24.0.5
-Jan 01 02:13:54 ip-172-31-20-163.ec2.internal dockerd[40052]: time="2024-01-01T02:13:54.139951537Z" level=info msg="Daemon has completed initialization"
-Jan 01 02:13:54 ip-172-31-20-163.ec2.internal dockerd[40052]: time="2024-01-01T02:13:54.181884577Z" level=info msg="API listen on /run/docker.sock"
-Jan 01 02:13:54 ip-172-31-20-163.ec2.internal systemd[1]: Started docker.service - Docker Application Container Engine.
-[ec2-user@ip-172-31-20-163 ~]$ docker version
-Client:
- Version:           24.0.5
- API version:       1.43
- Go version:        go1.20.10
- Git commit:        ced0996
- Built:             Tue Nov 14 00:00:00 2023
- OS/Arch:           linux/amd64
- Context:           default
-
-Server:
- Engine:
-  Version:          24.0.5
-  API version:      1.43 (minimum version 1.12)
-  Go version:       go1.20.10
-  Git commit:       a61e2b4
-  Built:            Tue Nov 14 00:00:00 2023
-  OS/Arch:          linux/amd64
-  Experimental:     false
- containerd:
-  Version:          1.7.2
-  GitCommit:        0cae528dd6cb557f7201036e9f43420650207b58
- runc:
-  Version:          1.1.7
-  GitCommit:        f19387a6bec4944c770f7668ab51c4348d9c2f38
- docker-init:
-  Version:          0.19.0
-  GitCommit:        de40ad0
 
 ```
 # Linux
@@ -392,6 +260,119 @@ To https://dev.azure.com/obrienlabsxyz/pbmm-on-gcp-onboarding/_git/pbmm-on-gcp-o
 ### Windows Defender
 
 # Software
+## MySQL
+### MySQL on Docker
+IA64
+https://hub.docker.com/_/mysql/tags?page=9&page_size=&name=&ordering=
+```
+docker run --name mysql-dev -e MYSQL_ROOT_PASSWORD=root -d -p 3506:3306 mysql:5.7
+```
+
+ARMv64
+https://hub.docker.com/r/arm64v8/mysql/tags?page=1&page_size=&name=&ordering=
+```
+docker % docker run --name mysql-dev -e MYSQL_ROOT_PASSWORD=root -d -p 3506:3306 arm64v8/mysql:8.0.38
+
+# check the container (pass is root)
+docker exec -it mysql-dev mysql -uroot -p
+
+# run a 2nd container as client to the first
+docker run --name mysql-dev2 -it --network="host" --rm arm64v8/mysql:8.0.38 sh -c "mysql -h 127.0.0.1 -P 3506 -u root -p"
+
+mysql> select * from sys.sys_config;
++--------------------------------------+-------+---------------------+--------+
+| variable                             | value | set_time            | set_by |
++--------------------------------------+-------+---------------------+--------+
+| diagnostics.allow_i_s_tables         | OFF   | 2024-07-09 19:19:53 | NULL   |
+| diagnostics.include_raw              | OFF   | 2024-07-09 19:19:53 | NULL   |
+| ps_thread_trx_info.max_length        | 65535 | 2024-07-09 19:19:53 | NULL   |
+| statement_performance_analyzer.limit | 100   | 2024-07-09 19:19:53 | NULL   |
+| statement_performance_analyzer.view  | NULL  | 2024-07-09 19:19:53 | NULL   |
+| statement_truncate_len               | 64    | 2024-07-09 19:19:53 | NULL   |
++--------------------------------------+-------+---------------------+--------+
+6 rows in set (0.01 sec)
+
+```
+#### Import database using Workbench
+```
+15:32:06 Restoring /Users/michaelobrien/dumps/Dump20240709_w_schema.sql
+Running: /Applications/MySQLWorkbench.app/Contents/MacOS/mysql --defaults-file="/var/folders/rj/kcxp4sbj2y18fnl4sq1gdvj40000gn/T/tmpkd_pmwd9/extraparams.cnf"  --protocol=tcp --host=127.0.0.1 --user=root --port=3506 --default-character-set=utf8 --comments  < "/Users/m..n/dumps/Dump20240709_w_schema.sql"
+ERROR 1114 (HY000) at line 1848: The table 'gps_record' is full
+
+docker logs mysql-dev
+2024-07-09T19:33:35.743709Z 21 [ERROR] [MY-012639] [InnoDB] Write to file ./biometric/gps_record.ibd failed at offset 1530920960, 1048576 bytes should have been written, only 548864 were written. Operating system error number 28. Check that your OS and file system support files of this size. Check also that the disk is not full or a disk quota exceeded.
+2024-07-09T19:33:35.743719Z 21 [ERROR] [MY-012640] [InnoDB] Error number 28 means 'No space left on device'
+
+# check (only 5M of 13M
+mysql> select count(1) from biometric.gps_record;
++----------+
+| count(1) |
++----------+
+|  4972752 |
++----------+
+1 row in set (0.46 sec)
+```
+
+#### Mount external persistent volume
+```
+ docker volume create mysql-data
+
+# -v mysql-data:/var/lib/mysql
+docker run --name mysql-dev0 -v mysql-data:/var/lib/mysql -e MYSQL_ROOT_PASSWORD=root -d -p 3506:3306 arm64v8/mysql:8.0.38
+
+michaelobrien@mbp7 ~ % docker ps
+CONTAINER ID   IMAGE                  COMMAND                  CREATED          STATUS         PORTS                               NAMES
+3a41346c78cb   arm64v8/mysql:8.0.38   "docker-entrypoint.s…"   10 seconds ago   Up 9 seconds   33060/tcp, 0.0.0.0:3506->3306/tcp   mysql-dev0
+
+# reconnect client
+docker % docker run --name mysql-dev2 -it --network="host" --rm arm64v8/mysql:8.0.38 sh -c "mysql -h 127.0.0.1 -P 3506 -u root -p"
+```
+
+<img width="894" alt="Screenshot 2024-07-09 at 16 01 59" src="https://github.com/ObrienlabsDev/blog/assets/24765473/e52f0d6d-fed7-47bf-bb28-4e0881800391">
+import
+<img width="1207" alt="Screenshot 2024-07-09 at 16 04 10" src="https://github.com/ObrienlabsDev/blog/assets/24765473/67551794-dded-4ce2-9410-564f4e87138f">
+
+```
+check size
+mysql> select count(1) from biometric.gps_record;
++----------+
+| count(1) |
++----------+
+|  4972752 |
++----------+
+1 row in set (0.46 sec)
+
+full again at 1.6G max
+024-07-09T20:04:32.405245Z 19 [ERROR] [MY-012639] [InnoDB] Write to file ./biometric/gps_record.ibd failed at offset 1530920960, 1048576 bytes should have been written, only 565248 were written. Operating system error number 28. Check that your OS and file system support files of this size. Check also that the disk is not full or a disk quota exceeded.
+2024-07-09T20:04:32.405290Z 19 [ERROR] [MY-012640] [InnoDB] Error number 28 means 'No space left on device'
+2024-07-09T20:04:32.405300Z 19 [Warning] [MY-012145] [InnoDB] Error while writing 4194304 zeroes to ./biometric/gps_record.ibd starting at offset 1530920960
+
+```
+
+<img width="888" alt="Screenshot 2024-07-09 at 16 06 09" src="https://github.com/ObrienlabsDev/blog/assets/24765473/2fed770f-217b-4a29-a037-45dd454acf52">
+
+Found it - my 64g virtual volume is full (after volume delete)
+<img width="474" alt="Screenshot 2024-07-09 at 16 11 32" src="https://github.com/ObrienlabsDev/blog/assets/24765473/0e2af027-980a-400b-b1b8-f360dd93110b">
+fixed by increasing from 64 to 128G
+<img width="519" alt="Screenshot 2024-07-09 at 16 16 25" src="https://github.com/ObrienlabsDev/blog/assets/24765473/6743beaf-5052-491b-8e61-a62bb63d34ec">
+
+<img width="621" alt="Screenshot 2024-07-09 at 16 16 01" src="https://github.com/ObrienlabsDev/blog/assets/24765473/944bcc11-6d86-4781-8385-85dbc3a48eed">
+```
+16:17:38 Restoring /Users/michaelobrien/dumps/Dump20240709_w_schema.sql
+Running: /Applications/MySQLWorkbench.app/Contents/MacOS/mysql --defaults-file="/var/folders/rj/kcxp4sbj2y18fnl4sq1gdvj40000gn/T/tmp2t1ia59j/extraparams.cnf"  --protocol=tcp --host=127.0.0.1 --user=root --port=3506 --default-character-set=utf8 --comments  < "/Users/mi..en/dumps/Dump20240709_w_schema.sql"
+16:22:36 Import of /Users/michaelobrien/dumps/Dump20240709_w_schema.sql has finished
+
+mysql> select count(1) from biometric.gps_record;
++----------+
+| count(1) |
++----------+
+| 15456722 |
++----------+
+1 row in set (1.51 sec)
+
+15 million records
+```
+
 ## OSX
 - https://developer.apple.com/download/all
 
