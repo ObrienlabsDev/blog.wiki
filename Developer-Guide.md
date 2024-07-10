@@ -1,3 +1,60 @@
+# AWS
+## AWS Linux
+### Install docker on AWS Linux
+```
+[ec2-user@ip-172-31-20-163 ~]$ docker ps
+-bash: docker: command not found
+[ec2-user@ip-172-31-20-163 ~]$ sudo yum update
+Last metadata expiration check: 9:20:47 ago on Sun Dec 31 16:50:32 2023.
+Dependencies resolved.
+Nothing to do.
+Complete!
+[ec2-user@ip-172-31-20-163 ~]$ sudo yum search docker
+Last metadata expiration check: 9:21:01 ago on Sun Dec 31 16:50:32 2023.
+============================================================================================== Name Exactly Matched: docker ===============================================================================================
+docker.x86_64 : Automates deployment of containerized applications
+================================================================================================= Summary Matched: docker =================================================================================================
+amazon-ecr-credential-helper.x86_64 : Amazon ECR Docker Credential Helper
+ecs-service-connect-agent.x86_64 : ECS Service Connect Agent containing the proxy docker image
+nerdctl.x86_64 : nerdctl is a Docker-compatible CLI for containerd.
+oci-add-hooks.x86_64 : Injects OCI hooks as a Docker runtime
+[ec2-user@ip-172-31-20-163 ~]$ ^[[200~sudo yum info docker~
+-bash: $'\E[200~sudo': command not found
+[ec2-user@ip-172-31-20-163 ~]$ sudo yum info docker
+Last metadata expiration check: 9:21:26 ago on Sun Dec 31 16:50:32 2023.
+Available Packages
+Name         : docker
+Version      : 24.0.5
+Release      : 1.amzn2023.0.3
+
+[ec2-user@ip-172-31-20-163 ~]$ sudo usermod -a -G docker ec2-user
+[ec2-user@ip-172-31-20-163 ~]$ id ec2-user
+uid=1000(ec2-user) gid=1000(ec2-user) groups=1000(ec2-user),4(adm),10(wheel),190(systemd-journal),992(docker)
+[ec2-user@ip-172-31-20-163 ~]$ newgrp docker
+[ec2-user@ip-172-31-20-163 ~]$ sudo systemctl enable docker.service
+Created symlink /etc/systemd/system/multi-user.target.wants/docker.service → /usr/lib/systemd/system/docker.service.
+[ec2-user@ip-172-31-20-163 ~]$ sudo systemctl start docker.service
+[ec2-user@ip-172-31-20-163 ~]$ sudo systemctl status docker.service
+● docker.service - Docker Application Container Engine
+
+
+
+# Kubernetes
+## Kubernetes on prem - Docker Desktop
+As of 20240710 - Docker desktop will provision the patch version Kubernetes 1.29.2 https://kubernetes.io/releases/
+![image](https://github.com/ObrienlabsDev/blog/assets/24765473/48d2f5c8-96ed-4fca-a7ca-dcf805338931)
+
+## Kubernetes on prem - the hard way
+## Kubernetes on prem - Rancher RKE
+## Kubernetes on prem - Rancher K3S
+## Kubernetes on prem - IBM / Redhat OCP
+## Kubernetes on AWS
+## Kubernetes on Azure
+## Kubernetes on GCP
+
+
+
+
 # gcp
 ## MySQL Import
 ### From AWS to GCP
@@ -79,45 +136,6 @@ open up the firewall to instances not just tags
 
 ## swagger
 ![image](https://github.com/ObrienlabsDev/blog/assets/24765473/23f66762-a90b-437d-a350-19f07b611ee4)
-
-# AWS
-## AWS Linux
-### Install docker on AWS Linux
-```
-[ec2-user@ip-172-31-20-163 ~]$ docker ps
--bash: docker: command not found
-[ec2-user@ip-172-31-20-163 ~]$ sudo yum update
-Last metadata expiration check: 9:20:47 ago on Sun Dec 31 16:50:32 2023.
-Dependencies resolved.
-Nothing to do.
-Complete!
-[ec2-user@ip-172-31-20-163 ~]$ sudo yum search docker
-Last metadata expiration check: 9:21:01 ago on Sun Dec 31 16:50:32 2023.
-============================================================================================== Name Exactly Matched: docker ===============================================================================================
-docker.x86_64 : Automates deployment of containerized applications
-================================================================================================= Summary Matched: docker =================================================================================================
-amazon-ecr-credential-helper.x86_64 : Amazon ECR Docker Credential Helper
-ecs-service-connect-agent.x86_64 : ECS Service Connect Agent containing the proxy docker image
-nerdctl.x86_64 : nerdctl is a Docker-compatible CLI for containerd.
-oci-add-hooks.x86_64 : Injects OCI hooks as a Docker runtime
-[ec2-user@ip-172-31-20-163 ~]$ ^[[200~sudo yum info docker~
--bash: $'\E[200~sudo': command not found
-[ec2-user@ip-172-31-20-163 ~]$ sudo yum info docker
-Last metadata expiration check: 9:21:26 ago on Sun Dec 31 16:50:32 2023.
-Available Packages
-Name         : docker
-Version      : 24.0.5
-Release      : 1.amzn2023.0.3
-
-[ec2-user@ip-172-31-20-163 ~]$ sudo usermod -a -G docker ec2-user
-[ec2-user@ip-172-31-20-163 ~]$ id ec2-user
-uid=1000(ec2-user) gid=1000(ec2-user) groups=1000(ec2-user),4(adm),10(wheel),190(systemd-journal),992(docker)
-[ec2-user@ip-172-31-20-163 ~]$ newgrp docker
-[ec2-user@ip-172-31-20-163 ~]$ sudo systemctl enable docker.service
-Created symlink /etc/systemd/system/multi-user.target.wants/docker.service → /usr/lib/systemd/system/docker.service.
-[ec2-user@ip-172-31-20-163 ~]$ sudo systemctl start docker.service
-[ec2-user@ip-172-31-20-163 ~]$ sudo systemctl status docker.service
-● docker.service - Docker Application Container Engine
 
 
 ```
