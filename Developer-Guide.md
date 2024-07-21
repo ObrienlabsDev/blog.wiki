@@ -37,7 +37,7 @@ Created symlink /etc/systemd/system/multi-user.target.wants/docker.service → /
 [ec2-user@ip-172-31-20-163 ~]$ sudo systemctl status docker.service
 ● docker.service - Docker Application Container Engine
 
-
+```
 
 # Kubernetes
 ## Kubernetes on prem - Docker Desktop
