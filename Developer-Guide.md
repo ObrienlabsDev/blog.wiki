@@ -140,7 +140,6 @@ open up the firewall to instances not just tags
 ![image](https://github.com/ObrienlabsDev/blog/assets/24765473/23f66762-a90b-437d-a350-19f07b611ee4)
 
 
-```
 # Linux
 ### Start ssh-agent in git Bash
 ```
