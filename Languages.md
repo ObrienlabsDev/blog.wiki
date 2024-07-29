@@ -2,6 +2,18 @@
 TLDR; Developers should code every day and do so in multiple languages.
 
 # Abstract
+Transitioning and maintaining proficiency in multiple languages.
+
+# Transitioning from/to other Languages
+## Transitioning from Smalltalk to Java
+
+# Experienced Java Developers Transitioning
+## Transitioning from Java 1.8+ to Microsoft C-sharp
+## Transitioning from Java 1.7 to 1.8 functional programming 
+## Transitioning from Java 1.8 through to Java 11, 17 and 25 LTS
+## Java to Python 3
+## Java to Go
+
 
 # History
 I am currently as of mid 2024 primarily a Java developer with some Objective C, C, C++, Python, Smalltalk, Go experience.  While I have been using Java since its' inception in 1995 by James Gosling and professionally since around 1999 when Java EE started to arrive - I have transitioned from other languages in the past.  This brings me to the main point of this evolving article - learning new coding languages.
@@ -46,12 +58,16 @@ My progression spanned the following, however Smalltalk - specifically Digitalk 
 - WebAssembly
 
 - I skipped Ruby and Ruby on Rails even though I have the highest respect for the Smalltalk lineage.
-# Transitioning from/to other Languages
-## Transitioning from Smalltalk to Java
 
-# Experienced Java Developers Transitioning
-## Transitioning from Java 1.8+ to Microsoft C-sharp
-## Transitioning from Java 1.7 to 1.8 functional programming 
-## Transitioning from Java 1.8 through to Java 11, 17 and 25 LTS
-## Java to Python 3
-## Java to Go
+# Appendix A: Language List
+A curated list of the larger Wikipedia list at https://en.wikipedia.org/wiki/List_of_programming_languages
+
+## C based
+### C
+### C++
+## Objective C
+### Swift
+
+## Java based
+### Java
+### C-Sharp
