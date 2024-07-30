@@ -7,6 +7,7 @@
 - 1 certification
 - https://learning.edx.org/course/course-v1:LinuxFoundationX+LFS158x+1T2024/home
 - https://trainingportal.linuxfoundation.org/learn/dashboard?labels=%5B%5D&page=1&values=%5B%5D
+- https://trainingportal.linuxfoundation.org/courses/kubernetes-and-cloud-native-essentials-lfs250
 ## Training of Interest in order
 - LFS-250 - Kubernetes and Cloud Native Essentials - towards the KCNA foundational certification
 - LFS-146 - Introduction to Cilium (CNI Networking) - 26h - https://trainingportal.linuxfoundation.org/learn/course/introduction-to-cilium-lfs146/chapter-1-course-introduction/course-information
@@ -14,4 +15,7 @@
 
 ### LF Certification Paths
 - CKA - Certified Kubernetes Administrator - https://training.linuxfoundation.org/wp-content/uploads/2023/07/CKA_CurriculumPath_Jul23.pdf
+- CKAD - 
+
 # Oracle
+- 
