@@ -7,4 +7,9 @@
 - 1 certification
 - https://learning.edx.org/course/course-v1:LinuxFoundationX+LFS158x+1T2024/home
 - https://trainingportal.linuxfoundation.org/learn/dashboard?labels=%5B%5D&page=1&values=%5B%5D
+## Training of Interest in order
+- LFS-250 - Kubernetes and Cloud Native Essentials - towards the KCNA foundational certification
+- LFS-146 - Introduction to Cilium (CNI Networking) - https://trainingportal.linuxfoundation.org/learn/course/introduction-to-cilium-lfs146/chapter-1-course-introduction/course-information
+- LFD-259 - Kubernetes for Developers https://trainingportal.linuxfoundation.org/learn/course/kubernetes-for-developers-lfd259/course-introduction/course-information
+- 
 # Oracle
