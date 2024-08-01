@@ -11,6 +11,8 @@
 - [Duet AI for LLM based Acceleration in GCP](https://github.com/ObrienlabsDev/blog/wiki/Using-Duet-AI-for-LLM-based-Acceleration-in-GCP)
 - [Machine Learning on Local or Cloud based NVidia or Apple GPUs](https://github.com/ObrienlabsDev/blog/wiki/Machine-Learning-on-local-or-Cloud-based-NVidia-or-Apple-GPUs)
 - [LLM and Machine Learning Custom Hardware](https://github.com/ObrienlabsDev/blog/wiki/LLM-and-Machine-Learning-Custom-Hardware)
+- [Training](https://github.com/ObrienlabsDev/blog/wiki/Training)
+
 - [70B LLaMA 2 LLM local inference on metal via llama.cpp on Mac Studio M2 Ultra - LinkedIn](https://www.linkedin.com/posts/michaelobrien-developer_running-70b-llama-2-llm-locally-metal-3-via-activity-7160125112103370753-dya9?utm_source=share&utm_medium=member_desktop) 
 - [70B LLaMA 2 LLM local inference on metal via llama.cpp on Mac Studio M2 Ultra - Medium](https://obrienlabs.medium.com/running-the-70b-llama-2-llm-locally-on-metal-via-llama-cpp-on-mac-studio-m2-ultra-32b3179e9cbe)
 - see: https://obrienlabs.atlassian.net/wiki/spaces/LABS
