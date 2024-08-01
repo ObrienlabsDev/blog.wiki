@@ -22,3 +22,10 @@
 
 # Oracle
 - 
+
+
+# AI / ML Masters and Professional Certificates
+- Stanford
+- MIT
+- Leeds https://pg-online.leeds.ac.uk/cpm/artificial-intelligence/
+
