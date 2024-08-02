@@ -1,22 +1,42 @@
-# Google Kubernetes Engine
-# AWS EKS
-# Azure
-# IBM Redhat Openshift Container Platform
+# Kubernetes Installations
+## Docker Desktop
+Enable kubernetes 1.29
+
+### Triage kubectl not working
+For
+```
+ichaelobrien@mbp7 kubernetes % kubectl get nodes
+E0802 19:52:50.751864   60075 memcache.go:265] couldn't get current server API group list: Get "https://127.0.0.1:64151/api?timeout=32s": dial tcp 127.0.0.1:64151: connect: connection refused
+The connection to the server 127.0.0.1:64151 was refused - did you specify the right host or port?
+```
+If previously running "kind" switch to docker desktop
+
+<img width="383" alt="Screenshot 2024-08-02 at 19 56 31" src="https://github.com/user-attachments/assets/fa72b3c8-8a79-46cd-9582-83e13460720b">
+
+```
+michaelobrien@mbp7 kubernetes % kubectl get nodes    
+NAME             STATUS   ROLES           AGE     VERSION
+docker-desktop   Ready    control-plane   4m18s   v1.29.2
+```
+## Google Kubernetes Engine - GKE
+## AWS EKS
+## Azure
+## IBM Redhat Openshift Container Platform
 - Latest 4.12
 
-## OCP Training
+### OCP Training
 - https://www.redhat.com/en/services/training/do080-deploying-containerized-applications-technical-overview
 - - https://rhtapps.redhat.com/promo/course/do080?segment=0
 - https://www.redhat.com/en/services/training/red-hat-openshift-administration-i-operating-a-production-cluster
 - https://www.redhat.com/en/services/training/do281-red-hat-openshift-administration-ii-configuring-a-production-cluster-with-exam
 
 
-## OCP on RHEL on prem
+### OCP on RHEL on prem
 - https://www.redhat.com/en/technologies/cloud-computing/openshift/pricing
 - https://www.redhat.com/en/technologies/cloud-computing/openshift/kubernetes-engine#buy
 
 
-## OCP on AWS
+### OCP on AWS
 - https://www.redhat.com/en/technologies/cloud-computing/openshift/pricing
-## OCP on Azure
-## OCP on GCP
+### OCP on Azure
+### OCP on GCP
