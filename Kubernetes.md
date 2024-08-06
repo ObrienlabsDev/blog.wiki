@@ -1,4 +1,11 @@
 # Kubernetes Installations
+# RKE / Rancher
+Rancher 1.6 to 2.0 was the goto bare metal or VM supported kubernetes distribution in the 2017-2019 timeframe around Kubernetes 1.7.  The rancher product was integrated into SUSE and continues to support RKE 1 (original) and RKE 2 (FedRAMP compliant).  K3s is the edge version of the RKE distribution as a CNCF project.
+
+https://docs.rke2.io/
+
+see - https://github.com/ObrienlabsDev/biometric-backend/issues/11
+
 ## Docker Desktop
 Enable kubernetes 1.29
 
