@@ -411,7 +411,7 @@ mysql> select count(1) from biometric.gps_record;
 
 ## VMWare
 ### VMWare Workstation
-- disable hyperv on windows systems to be able to spin up VT-x nested virtualization (docker and kubernetes in the VM)
+- disable hyperv, containers, virtual machine platform - on windows systems to be able to spin up VT-x nested virtualization (docker and kubernetes in the VM)
 - Solves "VMware Workstation does not support nested virtualization on this host."
 
 ![image](https://github.com/user-attachments/assets/d341c397-1a5c-4c5c-ba9b-dfe05c94a507)
