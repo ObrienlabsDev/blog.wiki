@@ -1,10 +1,26 @@
 # Kubernetes Installations
-# RKE / Rancher
+## RKE / Rancher
 Rancher 1.6 to 2.0 was the goto bare metal or VM supported kubernetes distribution in the 2017-2019 timeframe around Kubernetes 1.7.  The rancher product was integrated into SUSE and continues to support RKE 1 (original) and RKE 2 (FedRAMP compliant).  K3s is the edge version of the RKE distribution as a CNCF project.
 
 https://docs.rke2.io/
 
 see - https://github.com/ObrienlabsDev/biometric-backend/issues/11
+
+### RKE supported versions
+Limit installations to Ubuntu 22.04+ on IA64 (ARM64 is experimental).  As of 202408 the following kubernetes components are supported for v1.30.2
+- Kubernetes: v1.30.2
+- RKE2 Version: v1.30.2+rke2r1
+- Etcd: v3.5.13-k3s1
+- Containerd: v1.7.17-k3s1
+- Runc: v1.1.12
+- Metrics-server: v0.7.1
+- CoreDNS: v1.11.1
+- Ingress-Nginx: v1.10.1-hardened1
+- Helm-controller: v0.16.1
+- CNI: Canal (Flannel: v0.25.4, Calico: v3.28.0)
+- CNI: Calico v3.27.3
+- CNI: Cilium v1.15.5
+- CNI: Multus v4.0.2
 
 ## Docker Desktop
 Enable kubernetes 1.29
