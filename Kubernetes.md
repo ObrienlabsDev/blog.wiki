@@ -22,6 +22,16 @@ Limit installations to Ubuntu 22.04+ on IA64 (ARM64 is experimental).  As of 202
 - CNI: Cilium v1.15.5
 - CNI: Multus v4.0.2
 
+## Minikube
+- https://minikube.sigs.k8s.io/docs/start/?arch=%2Fmacos%2Farm64%2Fstable%2Fbinary+download
+
+### Minikube on Ubuntu 22 on MAC IA64 Hardware
+```
+curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64
+sudo install minikube-linux-amd64 /usr/local/bin/minikube && rm minikube-linux-amd64
+minikube start
+```
+
 ## Docker Desktop
 Enable kubernetes 1.29
 
