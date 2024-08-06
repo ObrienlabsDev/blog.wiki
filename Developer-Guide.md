@@ -409,6 +409,18 @@ mysql> select count(1) from biometric.gps_record;
 ## OSX
 - https://developer.apple.com/download/all
 
+## VMWare
+### VMWare Workstation
+- disable hyperv on windows systems to be able to spin up VT-x nested virtualization (docker and kubernetes in the VM)
+- Solves "VMware Workstation does not support nested virtualization on this host."
+
+![image](https://github.com/user-attachments/assets/d341c397-1a5c-4c5c-ba9b-dfe05c94a507)
+
+![image](https://github.com/user-attachments/assets/846aba78-111d-406f-91ef-c9d682512673)
+
+### VMWare Fusion
+
+
 # Hardware
 #### PCI Express Lanes and GPU performance
 - https://www.pugetsystems.com/labs/articles/impact-of-gpu-pci-e-bandwidth-on-content-creation-performance/
