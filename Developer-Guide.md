@@ -157,6 +157,7 @@ As of 20240710 - Docker desktop will provision the patch version Kubernetes 1.29
 ## Kubernetes on GCP
 
 ## Helm for Kubernetes
+- see https://github.com/ObrienlabsDev/blog/issues/44
 - see https://github.com/ObrienlabsDev/biometric-backend/issues/6#issuecomment-2275686040
 ## Kpt for Kubernetes
 - see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/gh766-script/solutions/setup.sh#L218 and https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/766
