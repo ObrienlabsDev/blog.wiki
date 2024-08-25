@@ -4,3 +4,7 @@
 - https://github.com/ObrienlabsDev/machine-learning/issues/24
 - https://github.com/ObrienlabsDev/blog/issues/27
 - https://github.com/ObrienlabsDev/blog/issues/16
+
+
+# RAG
+- https://arxiv.org/pdf/2005.11401
