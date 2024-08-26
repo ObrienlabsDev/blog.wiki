@@ -7,4 +7,5 @@
 
 
 # RAG
+- https://github.com/ObrienlabsDev/blog/issues/47
 - https://arxiv.org/pdf/2005.11401
