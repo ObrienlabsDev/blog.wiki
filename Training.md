@@ -3,6 +3,8 @@
 - 3 certifications
 # GCP
 - 10 certifications
+- https://grow.google/certificates/interview-warmup/
+
 # Linux Foundation / CNCF
 - 1 certification
 - https://learning.edx.org/course/course-v1:LinuxFoundationX+LFS158x+1T2024/home
