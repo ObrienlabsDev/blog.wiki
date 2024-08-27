@@ -4,6 +4,8 @@
 # GCP
 - 10 certifications
 - https://grow.google/certificates/interview-warmup/
+- https://techdevguide.withgoogle.com/paths/interview
+
 
 # Linux Foundation / CNCF
 - 1 certification
