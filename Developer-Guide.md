@@ -428,6 +428,9 @@ mysql> select count(1) from biometric.gps_record;
 ![image](https://github.com/user-attachments/assets/846aba78-111d-406f-91ef-c9d682512673)
 
 ### VMWare Fusion
+#### VMWare Fusion 13.5.2 OSX ARM64
+- Download latest ARM64 22.04 ISO https://ubuntu.com/download/server/arm
+
 
 
 # Hardware
