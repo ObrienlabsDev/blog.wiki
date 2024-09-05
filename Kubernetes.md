@@ -12,7 +12,10 @@
 #### persistenVolumeClaim
 ### ConfigMaps
 ### Secrets
-### Ingres Controllers
+### Ingress Controllers
+
+## Kubeadm
+- https://github.com/ObrienlabsDev/blog/issues/50
 
 ## Helm
 - https://github.com/ObrienlabsDev/biometric-backend/issues/6#issuecomment-2275686040
