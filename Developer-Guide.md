@@ -1,7 +1,7 @@
 # Linux
 ## Bastion
 ```
- ssh -J ubuntu@107.20..117 ubuntu@10.1.173.192
+ssh -J ubuntu@107.20..117 ubuntu@10.1.173.192
 ```
 # Microsoft
 Microsoft supports developers unconditionally since the 70's (myself since 1981 on my TRS-80 COCO Basic interpreter) - even more so in the last 10 years under [CEO Satya Nadella](https://en.wikipedia.org/wiki/Satya_Nadella) since 2014.
@@ -395,11 +395,10 @@ see https://github.com/ObrienlabsDev/biometric-backend/issues/2
 
 ```
 # mysql 5.7.44 legacy database version
-docker run --name mysql-dev0 -v mysql-data:/var/lib/mysql -e MYSQL_ROOT_PASSWORD=root -d -p 3506:3306 arm64v8/mysql:8.0.38
+docker run --name mysql-dev0 -v mysql-data:/var/lib/mysql -e MYSQL_ROOT_PASSWORD= -d -p 3506:3306 arm64v8/mysql:8.0.38
 
 or for intel
-
-
+docker run --name mysql-dev0 -v mysql-data:/var/lib/mysql --network="mysql" -e MYSQL_ROOT_PASSWORD= -d -p 3506:3306 mysql:8.0.38
 
 # client container
 docker % docker run --name mysql-dev2 -it --network="host" --rm arm64v8/mysql:8.0.38 sh -c "mysql -h 127.0.0.1 -P 3506 -u root -p"
