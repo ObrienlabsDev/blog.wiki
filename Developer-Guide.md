@@ -432,7 +432,9 @@ truncate table biometric.gps_record;
 17:10:03 Restoring /Users/michaelobrien/dumps/Dump20240916.sql
 Running: /Applications/MySQLWorkbench.app/Contents/MacOS/mysql --defaults-file="/var/folders/rj/kcxp4sbj2y18fnl4sq1gdvj40000gn/T/tmp6volj4z7/extraparams.cnf"  --protocol=tcp --host=192.168.0.105 --user=root --port=3506 --default-character-set=utf8 --comments --database=biometric  < "/Users/michaelobrien/dumps/Dump20240916.sql"
 
-510 - min @ 35% cpu
+510 - 30+ min @ 35% cpu
+
+| 15604685 |
 ``` 
 
 ## OSX
