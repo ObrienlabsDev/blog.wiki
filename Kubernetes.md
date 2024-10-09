@@ -1,4 +1,14 @@
 # Kubernetes
+## Best Practices
+### Kubernetes Landing Zone - KLZ
+#### Base Services
+##### Prometheus
+##### Grafana
+##### Consul
+##### ELK
+##### Gitlab
+##### ArgoCD
+
 ## Kubernetes Commands
 ### Pods
 ### Deployments
@@ -9,7 +19,7 @@
 #### hostPath
 #### configMap.secret
 #### nfs
-#### persistenVolumeClaim
+#### persistentVolumeClaim
 ### ConfigMaps
 ### Secrets
 ### Ingress Controllers
