@@ -2,6 +2,7 @@
 ## OSX
 ### Install Dev Software
 #### Homebrew via XCode Developer Tools
+- [brew.sh](https://brew.sh)
 #### git included with XCode
 #### awscli 2
 
