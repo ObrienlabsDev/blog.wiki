@@ -1,3 +1,18 @@
+# Developer Environments
+## OSX
+### Install Dev Software
+#### Homebrew via XCode Developer Tools
+#### git included with XCode
+#### awscli 2
+
+#### kubectl
+#### helm 3
+#### go
+#### python 3
+## Windows
+## Packages
+
+
 # Linux
 ## Bastion
 ```
