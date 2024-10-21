@@ -7,6 +7,10 @@
 #### awscli 2
 
 #### kubectl
+#### kubed (config-syncer)
+- https://config-syncer.com/docs/v0.15.2/setup/install/
+- https://github.com/config-syncer/config-syncer
+
 #### helm 3
 #### go
 #### python 3
