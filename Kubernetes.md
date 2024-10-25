@@ -94,6 +94,22 @@ Select Kubernetes V1.31 - as V1.30 will autocharge support fees in 8 months "End
 ```
 aws eks update-kubeconfig --region us-east-1 --name prod
 Added new context arn:aws:eks:us-east-1:45..:cluster/prod to /Users/..n/.kube/config
+
+kubectl get nodes
+NAME                            STATUS   ROLES    AGE   VERSION
+ip-172-31-42-248.ec2.internal   Ready    <none>   21h   v1.30.4-eks-a737599
+ip-172-31-80-165.ec2.internal   Ready    <none>   21h   v1.30.4-eks-a737599
+
+kubectl get pods --all-namespaces
+NAMESPACE     NAME                           READY   STATUS    RESTARTS   AGE
+kube-system   aws-node-8bwzk                 2/2     Running   0          21h
+kube-system   aws-node-f9mz4                 2/2     Running   0          21h
+kube-system   coredns-586b798467-fdvwr       1/1     Running   0          11d
+kube-system   coredns-586b798467-gff7r       1/1     Running   0          11d
+kube-system   eks-pod-identity-agent-cq8nn   1/1     Running   0          21h
+kube-system   eks-pod-identity-agent-g4wxv   1/1     Running   0          21h
+kube-system   kube-proxy-b8v4z               1/1     Running   0          21h
+kube-system   kube-proxy-h2ttb               1/1     Running   0          21h
 ```
 
 ## Azure
