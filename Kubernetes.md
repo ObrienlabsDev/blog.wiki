@@ -83,6 +83,19 @@ docker-desktop   Ready    control-plane   4m18s   v1.29.2
 ```
 ## Google Kubernetes Engine - GKE
 ## AWS EKS
+- 20241025: follow https://docs.aws.amazon.com/eks/latest/userguide/create-cluster.html
+
+### Create VPC
+Create a VPC with 2 public, 2 private subnets - https://docs.aws.amazon.com/eks/latest/userguide/creating-a-vpc.html#_public_and_private_subnets
+
+Select Kubernetes V1.31 - as V1.30 will autocharge support fees in 8 months "End of standard support for Kubernetes version 1.30 is July 28, 2025. On that date, your cluster will enter the extended support period with additional fees. For more information"
+
+### Connect via kubectl context
+```
+aws eks update-kubeconfig --region us-east-1 --name prod
+Added new context arn:aws:eks:us-east-1:45..:cluster/prod to /Users/..n/.kube/config
+```
+
 ## Azure
 ## IBM Redhat Openshift Container Platform
 - Latest 4.12
