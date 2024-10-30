@@ -1,8 +1,8 @@
 # Kubernetes
 - Kubernetes / AWS Architecture Platform - https://github.com/ObrienlabsDev/kubernetes-aws-platform-infra
 
-# CNCF
-- https://github.com/kubernetes/community/issues/8134
+# My Kubernetes Issues on the CNCF
+- https://github.com/kubernetes/kubernetes/issues/128460
 
 ## Best Practices
 ### Kubernetes Landing Zone - KLZ
