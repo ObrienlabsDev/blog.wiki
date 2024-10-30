@@ -3,6 +3,9 @@
 
 # My Kubernetes Issues on the CNCF
 - https://github.com/kubernetes/kubernetes/issues/128460
+<img width="1697" alt="Screenshot 2024-10-30 at 16 11 03" src="https://github.com/user-attachments/assets/c21f0d5e-9539-4557-b894-8e63ec0dd76c">
+
+
 
 ## Best Practices
 ### Kubernetes Landing Zone - KLZ
