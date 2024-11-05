@@ -18,8 +18,8 @@
 - GKE autopilot security - https://unit42.paloaltonetworks.com/gke-autopilot-vulnerabilities/
 - Service Perimeter - https://cloud.google.com/vpc-service-controls/docs/service-perimeters
 
-# Google Professional DevOps Engineer
-## SRE Principles
+## Google Professional DevOps Engineer
+### SRE Principles
 Google has defined Site Reliability Engineering tenets.
 
 - Emergency Response (MTTR, MTTF)
@@ -37,7 +37,6 @@ See Chapter 4 of "Google Cloud for DevOps Engineers" for the SRE section - https
 ### Links
 - https://sre.google/
 - https://sre.google/books/
-
 
 
 
