@@ -31,7 +31,7 @@ Google has defined Site Reliability Engineering tenets.
 
 In the [Google Professional Cloud DevOps Engineer Certification](https://cloud.google.com/learn/certification/guides/cloud-devops-engineer) exam - 25% of the questions are on SRE principles in section 3
 
-See Chapter 4 of "Google Cloud for DevOps Engineers" for the SRE section - https://www.google.ca/books/edition/Google_Cloud_for_DevOps_Engineers/DH8zEAAAQBAJ?hl=en&gbpv=1
+See Chapter 4 of "Google Cloud for DevOps Engineers" for the 25 Page SRE section - https://www.google.ca/books/edition/Google_Cloud_for_DevOps_Engineers/DH8zEAAAQBAJ?hl=en&gbpv=1
 
 
 ### Links
