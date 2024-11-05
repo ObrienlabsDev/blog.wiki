@@ -2,7 +2,7 @@
 
 - [Architecture](https://github.com/ObrienlabsDev/blog/wiki/Architecture)
 - [AWS](https://github.com/ObrienlabsDev/blog/wiki/AWS)
-- [Certification[(https://github.com/ObrienlabsDev/blog/wiki/Certification)
+- [Certification](https://github.com/ObrienlabsDev/blog/wiki/Certification)
 - [Coding Languages](https://github.com/ObrienlabsDev/blog/wiki/Languages)
 - [Biometric Heart Rate Streaming from Mobile Devices](https://github.com/ObrienlabsDev/blog/wiki/Biometric-Dual-Heart-Rate-Streaming-from-Mobile-Devices)
 - [DevRel Developer Guide](https://github.com/ObrienlabsDev/blog/wiki/Developer-Guide)
