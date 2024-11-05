@@ -20,3 +20,5 @@
 - [70B LLaMA 2 LLM local inference on metal via llama.cpp on Mac Studio M2 Ultra - Medium](https://obrienlabs.medium.com/running-the-70b-llama-2-llm-locally-on-metal-via-llama-cpp-on-mac-studio-m2-ultra-32b3179e9cbe)
 - see: https://obrienlabs.atlassian.net/wiki/spaces/LABS
 - see: https://github.com/cloud-quickstart/wiki/tree/main
+- see: https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki
+- see: 
