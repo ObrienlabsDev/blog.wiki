@@ -4,6 +4,25 @@ TLDR; Developers should code every day and do so in multiple languages.
 # Abstract
 Transitioning and maintaining proficiency in multiple languages.
 
+
+# Go
+Go (golang) was developed at Google by the same team that worked on Blaze.  Go is an evolution of both C, C++ with influences from Java, Python and Smalltalk.
+
+## Go Usage
+- Kubernetes
+- Terraform
+- Helm
+- Kubernetes Cluster API
+- 
+## Go Training
+- Go on Google Cloud - https://www.cloudskillsboost.google/course_templates/730
+## Go Books
+- The Go Programming Language
+- Learning Go
+
+
+
+
 # Transitioning from/to other Languages
 ## Transitioning from Smalltalk to Java
 
