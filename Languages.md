@@ -14,6 +14,9 @@ Transitioning and maintaining proficiency in multiple languages.
 ## Java to Python 3
 ## Java to Go
 
+Go (golang) was developed at Google by the same team that worked on Blaze.
+
+
 
 # History
 I am currently as of mid 2024 primarily a Java developer with some Objective C, C, C++, Python, Smalltalk, Go experience.  While I have been using Java since its' inception in 1995 by James Gosling and professionally since around 1999 when Java EE started to arrive - I have transitioned from other languages in the past.  This brings me to the main point of this evolving article - learning new coding languages.
