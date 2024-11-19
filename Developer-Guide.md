@@ -2,7 +2,13 @@
 ## OSX
 ### Install Dev Software
 #### Homebrew via XCode Developer Tools
-- [brew.sh](https://brew.sh)
+- [brew.sh](https://brew.sh) - run where mbp6 is your username 
+```
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+echo >> /Users/mpb6/.zprofile
+echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/mpb6/.zprofile
+"$(/opt/homebrew/bin/brew shellenv)"
+```
 #### git included with XCode
 #### awscli 2
 
@@ -13,7 +19,18 @@
 
 #### helm 3
 #### go
+```
+helm install go
+```
 #### python 3
+- Use Python 3.9.6 to be able to use Metal on tensorflow 2.14.0
+```
+helm install python@3.9
+mpb6@mbp6 wse_github % python3.9 --version
+Python 3.9.20
+
+python -m pip install tensorflow==2.14.0
+```
 ## Windows
 ## Packages
 
