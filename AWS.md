@@ -40,7 +40,7 @@ michaelobrien@mbp7 benchmark % aws ecr list-images --repository-name michael2024
 ```
 michaelobrien@mbp7 benchmark % aws ecr delete-repository --repository-name michael20241122
 
-An error occurred (RepositoryNotEmptyException) when calling the DeleteRepository operation: The repository with name 'michael20241122' in registry with id '453279094200' cannot be deleted because it still contains images
+An error occurred (RepositoryNotEmptyException) when calling the DeleteRepository operation: The repository with name 'michael20241122' in registry with id '4...0' cannot be deleted because it still contains images
 
 use --force
 michaelobrien@mbp7 benchmark % aws ecr delete-repository --repository-name michael20241122 --force
