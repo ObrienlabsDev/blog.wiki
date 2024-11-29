@@ -13,6 +13,10 @@ echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/mpb6/.zprofile
 #### awscli 2
 ```
 brew install awscli
+
+will install python3 3.9.6
+% python3 --version
+Python 3.9.6
 ```
 #### kubectl
 Will install the latest - as of 20241128 - v1.31.3
