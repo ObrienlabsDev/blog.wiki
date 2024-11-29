@@ -11,21 +11,34 @@ echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/mpb6/.zprofile
 ```
 #### git included with XCode
 #### awscli 2
-
+```
+brew install awscli
+```
 #### kubectl
+Will install the latest - as of 20241128 - v1.31.3
+```
+brew install kubernetes-cli
+```
 #### kubed (config-syncer)
 - https://config-syncer.com/docs/v0.15.2/setup/install/
 - https://github.com/config-syncer/config-syncer
 
 #### helm 3
+```
+```
 #### go
 ```
-helm install go
+brew install go
+```
+
+### jq
+```
+brew install jq
 ```
 #### python 3
 - Use Python 3.9.6 to be able to use Metal on tensorflow 2.14.0
 ```
-helm install python@3.9
+brew install python@3.9
 mpb6@mbp6 wse_github % python3.9 --version
 Python 3.9.20
 
