@@ -4,7 +4,7 @@ This blog details various configurations around running machine learning softwar
 # Performance
 Batch Size variations among GPUs (shorter time per iteration is better). Notice that a dual GPU setup is performant only for large batch sizes over 1024 and correlates to GPU core count - in this case 32768 cores for the dual RTX-4050.
 
-<img width="845" alt="Screenshot 2024-12-01 at 12 59 10" src="https://github.com/user-attachments/assets/6010e5f6-5ad3-4c18-858b-ca623662391c">
+<img width="1098" alt="Screenshot 2024-12-01 at 13 07 19" src="https://github.com/user-attachments/assets/08d0d0d1-7ca0-41b0-b358-a78d939510ca">
 
 
 # Quickstart
