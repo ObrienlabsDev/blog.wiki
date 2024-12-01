@@ -2,7 +2,7 @@
 This blog details various configurations around running machine learning software towards LLM or general AI based applications on a variety of hardware including NVidia professional workstation GPUs locally or on the cloud or local Apple ARM hardware.
 
 # Performance
-Batch Size variations among GPUs (shorter time per iteration is better). Notice that a dual GPU setup is performant only for large batch sizes over 1024.
+Batch Size variations among GPUs (shorter time per iteration is better). Notice that a dual GPU setup is performant only for large batch sizes over 1024 and correlates to GPU core count - in this case 32768 cores for the dual RTX-4050.
 
 <img width="845" alt="Screenshot 2024-12-01 at 12 59 10" src="https://github.com/user-attachments/assets/6010e5f6-5ad3-4c18-858b-ca623662391c">
 
