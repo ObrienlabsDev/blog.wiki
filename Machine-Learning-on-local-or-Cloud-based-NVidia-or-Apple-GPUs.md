@@ -2,9 +2,9 @@
 This blog details various configurations around running machine learning software towards LLM or general AI based applications on a variety of hardware including NVidia professional workstation GPUs locally or on the cloud or local Apple ARM hardware.
 
 # Performance
-Batch Size variations among GPUs (shorter time per iteration is better)
+Batch Size variations among GPUs (shorter time per iteration is better). Notice that a dual GPU setup is performant only for large batch sizes over 1024.
 
-<img width="853" alt="Screenshot 2024-12-01 at 12 08 14" src="https://github.com/user-attachments/assets/bb5ff1af-6208-4147-99de-539b4c52d1a0">
+<img width="845" alt="Screenshot 2024-12-01 at 12 59 10" src="https://github.com/user-attachments/assets/6010e5f6-5ad3-4c18-858b-ca623662391c">
 
 
 # Quickstart
