@@ -11,6 +11,7 @@
 - [Kubernetes](https://github.com/ObrienlabsDev/blog/wiki/Kubernetes)
 - [Serverless Reference Architecture](https://github.com/ObrienlabsDev/blog/wiki/Serverless-Reference-Architecture)
 - [Calling Google Cloud APIs privately from on prem using Private Service Connect](Calling-Google-Cloud-APIs-privately-from-on-prem-using-Private-Service-Connect)
+- [Quantum Computing](https://github.com/ObrienlabsDev/blog/wiki/Quantum-Computing)
 - [Google Gemini LLM](https://github.com/ObrienlabsDev/blog/wiki/Google-Gemini-LLM)
 - [Duet AI for LLM based Acceleration in GCP](https://github.com/ObrienlabsDev/blog/wiki/Using-Duet-AI-for-LLM-based-Acceleration-in-GCP)
 - [Machine Learning on Local or Cloud based NVidia or Apple GPUs](https://github.com/ObrienlabsDev/blog/wiki/Machine-Learning-on-local-or-Cloud-based-NVidia-or-Apple-GPUs)
