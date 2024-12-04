@@ -1,1 +1,10 @@
+# Quantum Leaders
+- China
+- UK
+- US - https://quantumai.google/ and https://www.ibm.com/quantum
+- Germany
+- 
 ## Quantum in Canada
+- https://ised-isde.canada.ca/site/national-quantum-strategy/en/canadas-national-quantum-strategy
+### Funding
+- 18 Million at Waterloo IQC - https://uwaterloo.ca/news/government-canada-invests-184-million-quantum-research#:~:text=The%20Institute%20for%20Quantum%20Computing%20(IQC)%20at%20the%20University%20of,Strategic%20Science%20Fund%20(SSF)
