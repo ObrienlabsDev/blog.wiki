@@ -5,6 +5,7 @@
 - Germany
 - 
 ## Quantum in Canada
-- https://ised-isde.canada.ca/site/national-quantum-strategy/en/canadas-national-quantum-strategy
+- ISED - https://ised-isde.canada.ca/site/national-quantum-strategy/en/canadas-national-quantum-strategy
+- DND DRDC - https://www.canada.ca/en/department-national-defence/services/operations/allies-partners/norad/norad-modernization-project-timelines/research-development.html#toc8
 ### Funding
 - 18 Million at Waterloo IQC - https://uwaterloo.ca/news/government-canada-invests-184-million-quantum-research#:~:text=The%20Institute%20for%20Quantum%20Computing%20(IQC)%20at%20the%20University%20of,Strategic%20Science%20Fund%20(SSF)
