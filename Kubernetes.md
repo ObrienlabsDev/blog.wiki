@@ -16,6 +16,8 @@
 ##### ELK
 ##### Gitlab
 ##### ArgoCD
+##### cert-manager
+- see https://github.com/ObrienlabsDev/pipeline/issues/3
 
 ## Kubernetes Commands
 ### Pods
