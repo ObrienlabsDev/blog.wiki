@@ -1,9 +1,16 @@
 # Quantum Leaders
 - China
+- Japan
+- EU
 - UK
 - US - https://quantumai.google/ and https://www.ibm.com/quantum
+- South Korea
+- Tiawan
 - Germany
-- 
+- Canada
+- Switzerland
+- Russia
+
 ## Quantum in Canada
 - ISED - https://ised-isde.canada.ca/site/national-quantum-strategy/en/canadas-national-quantum-strategy
 - DND DRDC - https://www.canada.ca/en/department-national-defence/services/operations/allies-partners/norad/norad-modernization-project-timelines/research-development.html#toc8
