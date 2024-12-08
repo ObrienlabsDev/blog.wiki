@@ -35,7 +35,7 @@
 ### Ingress Controllers
 
 # Kubernetes Installation
-## 2 Local Ubuntu 24.04 8Gb VMs on VMWare Fusion 13 on Macbook Pro M4 Max
+## Via Kubeadm on 2 Local Ubuntu 24.04 8Gb VMs on VMWare Fusion 13 on Macbook Pro M4 Max
 
 ### Provision two Ubuntu VMs in VMWare
 Use 60g HD, 10 of 16 cores, 8G ram.
@@ -57,10 +57,14 @@ Test remote login and add ssh-key
 
 <img width="1089" alt="Screenshot 2024-12-07 at 19 02 37" src="https://github.com/user-attachments/assets/d8cc61cc-a660-40bb-89e8-502f271c4808">
 
+## Follow Kubernetes Docs - Install Kubeadm
+
+https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/
 
 
 
-## 8 Local Ubuntu 24.04 on Raspberry PI 5 8Gb
+
+## Via Kubeadm on 8 Local Ubuntu 24.04 on Raspberry PI 5 8Gb
 ## Kubeadm
 - https://github.com/ObrienlabsDev/blog/issues/50
 
