@@ -37,6 +37,8 @@
 # Kubernetes Installation
 ## Via Kubeadm on 2 Local Ubuntu 24.04 8Gb VMs on VMWare Fusion 13 on Macbook Pro M4 Max
 
+Tracking: https://github.com/ObrienlabsDev/blog/issues/75
+
 ### Provision two Ubuntu VMs in VMWare
 Use 60g HD, 10 of 16 cores, 8G ram.
 
@@ -57,7 +59,9 @@ Test remote login and add ssh-key
 
 <img width="1089" alt="Screenshot 2024-12-07 at 19 02 37" src="https://github.com/user-attachments/assets/d8cc61cc-a660-40bb-89e8-502f271c4808">
 
-## Follow Kubernetes Docs - Install Kubeadm
+## Follow Kubernetes Docs - Install Kubeadm 
+
+On both machines...
 
 https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/
 
@@ -81,7 +85,33 @@ MAC addresses are different - if VMs were independently created.
 
 <img width="1085" alt="Screenshot 2024-12-07 at 19 18 45" src="https://github.com/user-attachments/assets/c6703fa4-f637-4d93-87a0-e7e116f5f63c">
 
+Disable swap
 
+https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/#swap-configuration
+
+Add a container runtime
+
+https://kubernetes.io/docs/setup/production-environment/container-runtimes/
+
+IPv4 Packet filtering
+```
+ubuntu@ubuntu01:~$ cat <<EOF | sudo tee /etc/sysctl.d/k8s.conf
+net.ipv4.ip_forward = 1
+EOF
+net.ipv4.ip_forward = 1
+ubuntu@ubuntu01:~$ cat /etc/sysctl.d/k8s.conf 
+net.ipv4.ip_forward = 1
+
+ubuntu@ubuntu01:~$ sudo sysctl --system
+sysctl net.ipv4.ip_forward
+
+```
+
+Containerd install
+
+https://kubernetes.io/docs/setup/production-environment/container-runtimes/#containerd
+via
+https://github.com/containerd/containerd/blob/main/docs/getting-started.md
 
 
 
