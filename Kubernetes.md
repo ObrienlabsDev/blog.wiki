@@ -34,6 +34,33 @@
 ### Secrets
 ### Ingress Controllers
 
+# Kubernetes Installation
+## 2 Local Ubuntu 24.04 8Gb VMs on VMWare Fusion 13 on Macbook Pro M4 Max
+
+### Provision two Ubuntu VMs in VMWare
+Use 60g HD, 10 of 16 cores, 8G ram.
+
+<img width="1970" alt="Screenshot 2024-12-07 at 18 52 57" src="https://github.com/user-attachments/assets/002dea21-9008-4648-ac2d-08fcf3fbba9e">
+
+<img width="1997" alt="Screenshot 2024-12-07 at 18 54 22" src="https://github.com/user-attachments/assets/a1ea2504-8bb5-4ef4-90e3-5660947347d9">
+
+Don't add anything except Open SSH server
+<img width="1995" alt="Screenshot 2024-12-07 at 18 56 27" src="https://github.com/user-attachments/assets/79892404-d871-4d70-a250-1d1fa96201d3">
+
+install net-tools for ifconfig
+```
+sudo apt install net-tools
+```
+<img width="1982" alt="Screenshot 2024-12-07 at 18 59 31" src="https://github.com/user-attachments/assets/a107b537-751a-4bb9-b37a-38bef9ae8f5a">
+
+Test remote login and add ssh-key
+
+<img width="1089" alt="Screenshot 2024-12-07 at 19 02 37" src="https://github.com/user-attachments/assets/d8cc61cc-a660-40bb-89e8-502f271c4808">
+
+
+
+
+## 8 Local Ubuntu 24.04 on Raspberry PI 5 8Gb
 ## Kubeadm
 - https://github.com/ObrienlabsDev/blog/issues/50
 
@@ -61,6 +88,8 @@ Limit installations to Ubuntu 22.04+ on IA64 (ARM64 is experimental).  As of 202
 - CNI: Calico v3.27.3
 - CNI: Cilium v1.15.5
 - CNI: Multus v4.0.2
+
+
 
 ## Minikube
 - https://minikube.sigs.k8s.io/docs/start/?arch=%2Fmacos%2Farm64%2Fstable%2Fbinary+download
