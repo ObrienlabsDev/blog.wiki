@@ -6,7 +6,7 @@ Transitioning and maintaining proficiency in multiple languages.
 
 
 # Go
-Go (golang) was developed at Google by the same team that worked on Blaze.  Go is an evolution of both C, C++ with influences from Java, Python and Smalltalk.
+Go (golang) was developed at Google by the same team that worked on Blaze.  Go is an evolution of both C, C++ with influences from Java, Python and Smalltalk.  Swift and Go are very similar
 
 ## Go Usage
 - Kubernetes
@@ -89,6 +89,8 @@ A curated list of the larger Wikipedia list at https://en.wikipedia.org/wiki/Lis
 ### C++
 ## Objective C
 ### Swift
+Swift and Go are very similar
+https://developer.apple.com/tutorials/develop-in-swift/welcome-to-develop-in-swift-tutorials
 
 ## Java based
 
