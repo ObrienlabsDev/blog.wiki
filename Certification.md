@@ -2,9 +2,12 @@
 ## GCP Certification
 - https://cloud.google.com/learn/certification
 - PCA
-- PCD
-- PCDE
-- PCSE do PCSC and PCNE together
+- PC Data - do PCD and PCDB together
+- PC Database
+- PCD Developer do PCDE and PCD together
+
+- PCDE DevOps
+- PCSE do PCSE and PCNE together
 - PCNE
 - ACE do ACE before PCA
 - CDL do CDL to get familiar with the testing environment
@@ -14,7 +17,7 @@
 - non-GKE deployment frameworks like appspot
 - [Firebase Test Lab](https://firebase.google.com/docs/test-lab) iOS and Android testing
 - Pub/Sub - triage producer perf
-- gke horizantal pod autoscaling
+- gke horizontal pod autoscaling
 - GKE autopilot security - https://unit42.paloaltonetworks.com/gke-autopilot-vulnerabilities/
 - Service Perimeter - https://cloud.google.com/vpc-service-controls/docs/service-perimeters
 
@@ -191,3 +194,9 @@ https://learn.microsoft.com/en-us/credentials/certifications/resources/study-gui
 ## NVidia Certifiaction
 
 ## Java Certification
+
+## Linux Foundation Certification for Kubernetes
+- https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/
+## Apple Swift Certification
+- https://developer.apple.com/learn/
+- https://certiport.pearsonvue.com/Certifications/Apple/App-Dev-With-Swift/Overview
