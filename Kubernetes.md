@@ -61,6 +61,32 @@ Test remote login and add ssh-key
 
 https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/
 
+start at 
+
+https://kubernetes.io/docs/setup/
+
+we will come back to the learning section
+
+https://kubernetes.io/docs/tasks/tools/
+
+We go directly to "installing kubeadm" in the production section
+
+https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/
+
+Check prerequisites
+
+https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/#verify-mac-address
+
+MAC addresses are different - if VMs were independently created.
+
+<img width="1085" alt="Screenshot 2024-12-07 at 19 18 45" src="https://github.com/user-attachments/assets/c6703fa4-f637-4d93-87a0-e7e116f5f63c">
+
+
+
+
+
+
+
 
 
 
