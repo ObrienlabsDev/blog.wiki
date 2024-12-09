@@ -182,6 +182,7 @@ docker-desktop   Ready    control-plane   4m18s   v1.29.2
 ```
 ## Google Kubernetes Engine - GKE
 ## AWS EKS
+- setup eksctl https://docs.aws.amazon.com/eks/latest/userguide/install-kubectl.html#eksctl-install-update
 - 20241025: follow https://docs.aws.amazon.com/eks/latest/userguide/create-cluster.html
 
 ### Create VPC
