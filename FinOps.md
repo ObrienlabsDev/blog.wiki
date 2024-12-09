@@ -1,4 +1,11 @@
 # AWS
+## RDS Extended Support
+- 2x cost
+## EKS Extended Support
+- 5x control plane cost of $75/month
+## ELB for EKS pod
+- $0.60/day or $19/month
+
 # Azure
 # GCP
 ## GCP BigTable
