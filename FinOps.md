@@ -5,6 +5,9 @@
 - 5x control plane cost of $75/month
 ## ELB for EKS pod
 - $0.60/day or $19/month
+<img width="877" alt="Screenshot 2024-12-09 at 10 10 18" src="https://github.com/user-attachments/assets/3df60199-a65a-4edb-97ad-7d60eb4e57c1">
+- see 
+https://github.com/ObrienlabsDev/pipeline/issues/3
 
 # Azure
 # GCP
