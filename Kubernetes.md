@@ -10,6 +10,8 @@
 ## Best Practices
 ### Kubernetes Landing Zone - KLZ
 #### Base Services
+##### Karpenter
+- vertical and horizonatl autoscaling - https://karpenter.sh/
 ##### Prometheus
 ##### Grafana
 ##### Consul
