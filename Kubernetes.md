@@ -234,3 +234,8 @@ kube-system   kube-proxy-h2ttb               1/1     Running   0          21h
 - https://www.redhat.com/en/technologies/cloud-computing/openshift/pricing
 ### OCP on Azure
 ### OCP on GCP
+
+
+
+# Kubernetes Projects
+- config-syncer (was kubed) - similar to GCP config-sync - https://github.com/config-syncer/config-syncer
