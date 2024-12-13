@@ -1,3 +1,6 @@
+# Performance
+- gou performance - https://github.com/obrienlabs/benchmark/issues/13
+- cpu performance - https://github.com/obrienlabs/benchmark/issues/12
 
 # Experiments
 ## 20241212: Observation
