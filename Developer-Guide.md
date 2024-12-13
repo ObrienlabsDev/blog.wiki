@@ -512,8 +512,14 @@ If you wish to run VMWare Workstation instead of docker for finer VM level contr
 ![image](https://github.com/user-attachments/assets/846aba78-111d-406f-91ef-c9d682512673)
 
 ### VMWare Fusion
-#### VMWare Fusion 13.5.2 OSX ARM64
-- Download latest ARM64 22.04 ISO https://ubuntu.com/download/server/arm
+VMWare fusion works very well on OSX
+#### VMWare Fusion 13.6.3 OSX ARM64
+- Download latest ARM64 24.04 ISO https://ubuntu.com/download/server/arm
+
+#### Turn on bridge networking mode to enable external IPAM
+switch from the private to public network by selecting "Virtual Machine | Network Adapter | Bridged
+
+<img width="754" alt="Screenshot 2024-12-13 at 09 05 29" src="https://github.com/user-attachments/assets/226cbcb8-b0f0-4ef5-9713-06f4d5d649ca" />
 
 
 
