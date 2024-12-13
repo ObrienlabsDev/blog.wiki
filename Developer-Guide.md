@@ -517,6 +517,19 @@ VMWare fusion works very well on OSX
 - Download latest ARM64 24.04 ISO https://ubuntu.com/download/server/arm
 
 #### Turn on bridge networking mode to enable external IPAM
+
+Either during VM creation or after
+
+During
+
+<img width="633" alt="Screenshot 2024-12-13 at 09 35 03" src="https://github.com/user-attachments/assets/40ae464f-80c0-4b81-85ff-ea24abd5672b" />
+
+<img width="1274" alt="Screenshot 2024-12-13 at 09 36 37" src="https://github.com/user-attachments/assets/3651465f-309e-4237-9f3b-3aaa356b0b88" />
+
+<img width="1271" alt="Screenshot 2024-12-13 at 09 37 50" src="https://github.com/user-attachments/assets/14789bbd-cc26-4802-8406-58e33a193c70" />
+
+After
+
 switch from the private to public network by selecting "Virtual Machine | Network Adapter | Bridged
 
 <img width="754" alt="Screenshot 2024-12-13 at 09 05 29" src="https://github.com/user-attachments/assets/226cbcb8-b0f0-4ef5-9713-06f4d5d649ca" />
