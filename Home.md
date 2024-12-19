@@ -1,3 +1,17 @@
+
+## Michael O'Brien | Cloud Engineer @ Cisco : Ex-Google | Cloud Architect / Developer | Java | CUDA | Kubernetes | GCP | AWS 
+- PMLE - Google Certified Professional Cloud Machine Learning Engineer
+- PDBE - Google Certified Professional Cloud Database Engineer
+- PDE - Google Certified Professional Cloud Data Engineer
+- PCDE - Google Certified Professional Cloud Devops Engineer
+- PCSE - Google Certified Professional Cloud Security Engineer
+- PCNE - Google Certified Professional Cloud Network Engineer
+- PCD - Google Certified Professional Cloud Developer
+- PCA - Google Certified Professional Cloud Architect
+- AWS-SAP - AWS Solution Architect Professional
+- CNCF Kubernetes & Cloud Native Associate 
+
+## Articles
 - Latest Article = https://obrienlabs.medium.com/running-the-larger-google-gemma-7b-35gb-llm-for-7x-inference-performance-gain-8b63019523bb
 
 - [Architecture](https://github.com/ObrienlabsDev/blog/wiki/Architecture)
