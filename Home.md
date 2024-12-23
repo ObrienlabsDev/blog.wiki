@@ -10,6 +10,7 @@
 - PCA - Google Certified Professional Cloud Architect
 - AWS-SAP - AWS Solution Architect Professional
 - CNCF Kubernetes & Cloud Native Associate 
+- CNCF Kubernetes & Cloud Native Security Associate
 
 ## Articles
 - Latest Article = https://obrienlabs.medium.com/running-the-larger-google-gemma-7b-35gb-llm-for-7x-inference-performance-gain-8b63019523bb
