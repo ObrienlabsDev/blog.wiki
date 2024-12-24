@@ -38,3 +38,13 @@
 - see: https://github.com/cloud-quickstart/wiki/tree/main
 - see: https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki
 - see: https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki
+
+
+## Open Source 
+- EclipseLink
+- Neo4J
+- ONAP
+- Rancher
+- - https://github.com/rancher/rancher/issues/12178
+- Kubernetes
+- Google Cloud Platform
