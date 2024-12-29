@@ -1,4 +1,5 @@
 # Performance
+- performance testing via single/multithreaded, gpu code - https://github.com/ObrienlabsDev/blog/issues/91
 - gou performance - https://github.com/obrienlabs/benchmark/issues/13
 - cpu performance - https://github.com/obrienlabs/benchmark/issues/12
 
