@@ -1,0 +1,3 @@
+- Richard Feynman
+- Roger Penrose - https://en.wikipedia.org/wiki/The_Emperor%27s_New_Mind
+- Season 3 Episode 7 of the the Crowne - https://www.imdb.com/title/tt8071424/
