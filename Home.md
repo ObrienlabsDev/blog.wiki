@@ -13,6 +13,7 @@
 - CNCF Kubernetes & Cloud Native Security Associate
 
 ## Articles
+- https://github.com/ObrienlabsDev/blog/wiki/_Inspiration_Gratitude
 - Latest Article = https://obrienlabs.medium.com/running-the-larger-google-gemma-7b-35gb-llm-for-7x-inference-performance-gain-8b63019523bb
 
 - [Architecture](https://github.com/ObrienlabsDev/blog/wiki/Architecture)
