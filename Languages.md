@@ -100,3 +100,6 @@ https://developer.apple.com/tutorials/develop-in-swift/welcome-to-develop-in-swi
 
 ## Bend
 - https://github.com/HigherOrderCO/Bend
+
+# Appendix B: Programming Language Examples in alphabetical order
+- https://github.com/ObrienlabsDev/blog/blob/main/programming_language_index.md
