@@ -16,35 +16,6 @@
 - 2025: Performance - https://github.com/ObrienlabsDev/performance
 - Latest Article = https://obrienlabs.medium.com/running-the-larger-google-gemma-7b-35gb-llm-for-7x-inference-performance-gain-8b63019523bb
 
-
-## Markdown
-view in vcode - shift-ctrl-v
-**bold**, *italic*
-> blockquote
-    code
-1. ordered
-2. lists
-    1. indented
-- unordered
-    - list
-
-    <code> block indented 4 spaces or in code bracket </code>
-
-line below
-
----
-
-# diagrams
-https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams
-
-```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
-
 - https://github.com/ObrienlabsDev/blog/wiki/_Inspiration_Gratitude
 - [Architecture](https://github.com/ObrienlabsDev/blog/wiki/Architecture)
 - [AWS](https://github.com/ObrienlabsDev/blog/wiki/AWS)
@@ -80,3 +51,33 @@ graph TD;
 - - https://github.com/rancher/rancher/issues/12178
 - Kubernetes
 - Google Cloud Platform
+
+
+
+## Markdown
+view in vcode - shift-ctrl-v
+**bold**, *italic*
+> blockquote
+    code
+1. ordered
+2. lists
+    1. indented
+- unordered
+    - list
+
+    <code> block indented 4 spaces or in code bracket </code>
+
+line below
+
+---
+
+# diagrams
+https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
