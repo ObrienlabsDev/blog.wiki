@@ -12,6 +12,8 @@
 - Russia
 
 ## Quantum in Canada
+- Xanadu - https://www.newswire.ca/news-releases/xanadu-introduces-aurora-world-s-first-scalable-networked-and-modular-quantum-computer-888201360.html
+- DWave - https://www.dwavesys.com/
 - ISED - https://ised-isde.canada.ca/site/national-quantum-strategy/en/canadas-national-quantum-strategy
 - DND DRDC - https://www.canada.ca/en/department-national-defence/services/operations/allies-partners/norad/norad-modernization-project-timelines/research-development.html#toc8
 ### Funding
