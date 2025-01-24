@@ -30,6 +30,9 @@
 
 # AI / ML Masters and Professional Certificates
 - Stanford
+- - https://mystanfordconnection.stanford.edu/portal/student/studentHome.do?method=load
+- Stanford - deeplearning.ai
+- - https://www.coursera.org/specializations/machine-learning-introduction
 - MIT
 - Leeds https://pg-online.leeds.ac.uk/cpm/artificial-intelligence/
 
