@@ -33,6 +33,7 @@
 - [Google Gemini LLM](https://github.com/ObrienlabsDev/blog/wiki/Google-Gemini-LLM)
 - [Duet AI for LLM based Acceleration in GCP](https://github.com/ObrienlabsDev/blog/wiki/Using-Duet-AI-for-LLM-based-Acceleration-in-GCP)
 - [Machine Learning on Local or Cloud based NVidia or Apple GPUs](https://github.com/ObrienlabsDev/blog/wiki/Machine-Learning-on-local-or-Cloud-based-NVidia-or-Apple-GPUs)
+- [LLMs - Yes and Why?](https://github.com/ObrienlabsDev/blog/wiki/LLMs-%E2%80%90-Yes-and-Why)
 - [LLM and Machine Learning Custom Hardware](https://github.com/ObrienlabsDev/blog/wiki/LLM-and-Machine-Learning-Custom-Hardware)
 - [Training](https://github.com/ObrienlabsDev/blog/wiki/Training)
 
