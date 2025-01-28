@@ -13,3 +13,12 @@ Or even - everyone has access to knowledge in books since the printing press rep
 ## Usage 1: Use as a partner
 ## Usage 2: Limit use as a copy/paste developer
 - You still need broad base knowledge that needs daily rework/practice/use to avoid the depleting capacitor effect
+
+
+
+## Anecdotes
+
+## Analogies
+Remember Bradley Cooper in "Burnt" - he was a Michelin level chef.  When confronted with the Sous Vide style cooking (plastic bags in boiling water) - he initially rejected the idea.  However, taking on a new method allowed him to explore areas previously uncharted.
+
+In the same way that the computer has enabled us/me to run numerical simulations without being slowed down by paper.  The GPU allows us to experience levels of mathematical insight that is 10-1000x accelerated.
