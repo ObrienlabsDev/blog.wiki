@@ -14,7 +14,9 @@
 
 ## Articles
 - 2025: Performance - https://github.com/ObrienlabsDev/performance
-- Latest Article = https://obrienlabs.medium.com/running-the-larger-google-gemma-7b-35gb-llm-for-7x-inference-performance-gain-8b63019523bb
+- Latest Articles
+- https://obrienlabs.medium.com/running-reasoning-llms-like-the-deepseek-r1-70b-43g-locally-for-private-offline-air-gapped-259fa437da8f
+- https://obrienlabs.medium.com/running-the-larger-google-gemma-7b-35gb-llm-for-7x-inference-performance-gain-8b63019523bb
 
 - https://github.com/ObrienlabsDev/blog/wiki/_Inspiration_Gratitude
 - [Architecture](https://github.com/ObrienlabsDev/blog/wiki/Architecture)
