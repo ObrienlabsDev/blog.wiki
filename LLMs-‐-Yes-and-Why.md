@@ -1,5 +1,7 @@
 # In progress....
 
+see https://obrienlabs.medium.com/running-reasoning-llms-like-the-deepseek-r1-70b-43g-locally-for-private-offline-air-gapped-259fa437da8f
+
 LLMs are the future - embrace the change, use them to go to the next level.
 As in we dont write everything in machine code anymore.
 Or we don't throw our Sabo into the looms anymore.
