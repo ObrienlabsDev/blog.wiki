@@ -1,3 +1,6 @@
+# NVIDIA or Apple Silicon - Local
+- https://obrienlabs.medium.com/running-reasoning-llms-like-the-deepseek-r1-70b-43g-locally-for-private-offline-air-gapped-259fa437da8f
+
 # Google Cloud
 
 # Asus Z790 H for Intel 14900K running a dual RTX-A4500 NVLink bridge
