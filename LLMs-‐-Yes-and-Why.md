@@ -6,8 +6,8 @@ Or we don't throw our Sabo into the looms anymore.
 Or even - everyone has access to knowledge in books since the printing press replaced scribes.
 
 ## Point 0: Enabling Introverted Programmers
-## Point 1: Purity - no more attitude, questions
-- We have all seed answers to a question like - "why are you doing this", "stop using x and use y"....
+## Point 1: Purity - no more attitude-questions
+- We have all seen answers to a question we would like some expertise shared with us - but have received the following, like - "why are you doing this", "stop using x and use y"....
 ## Point 2: Access to an expert that assists, summarizes, reviews your questions and code
 
 ## Usage 1: Use as a partner
