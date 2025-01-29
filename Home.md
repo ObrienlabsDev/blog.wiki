@@ -84,3 +84,6 @@ graph TD;
     B-->D;
     C-->D;
 ```
+
+Quotes
+- "The mystery is in the questions" - Matt Galloway 20250129
