@@ -4,6 +4,10 @@
 - https://github.com/ObrienlabsDev/machine-learning/issues/24
 - https://github.com/ObrienlabsDev/blog/issues/27
 - https://github.com/ObrienlabsDev/blog/issues/16
+- https://github.com/ObrienlabsDev/tensorflow-java-models-fork
+- https://github.com/tensorflow/java-models
+- https://github.com/ObrienlabsDev/tensorflow-java-fork
+- https://github.com/tensorflow/java
 
 
 # RAG
