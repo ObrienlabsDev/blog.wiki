@@ -37,7 +37,12 @@
 ### Ingress Controllers
 
 # Kubernetes Installation
-## Via Kubeadm on 2 Local Ubuntu 24.04 8Gb VMs on VMWare Fusion 13 on Macbook Pro M4 Max
+## Kubernetes via Kubeadm on 3 Mac Mini M4 pro machines running Ubuntu 24.04 8Gb VMs on VMWare Fusion 13
+- Kubernetes on Mac Mini M4 Pro Machines using Thunderbolt 5 networking on VMWare Fusion 13 Ubuntu 24.04 VMs
+Tracking: https://github.com/ObrienlabsDev/blog/issues/110
+
+
+## Kubernetes via Kubeadm on 2 Local Ubuntu 24.04 8Gb VMs on VMWare Fusion 13 on Macbook Pro M4 Max
 
 Tracking: https://github.com/ObrienlabsDev/blog/issues/75
 
