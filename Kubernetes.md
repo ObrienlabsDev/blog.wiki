@@ -129,9 +129,13 @@ https://github.com/containerd/containerd/blob/main/docs/getting-started.md
 
 
 
-## Via Kubeadm on 8 Local Ubuntu 24.04 on Raspberry PI 5 8Gb
+## Via Kubeadm on 7 Local Ubuntu 24.04 on Raspberry PI 5 8Gb
+<img width="1416" alt="Screenshot 2025-02-12 at 22 04 37" src="https://github.com/user-attachments/assets/027d056c-eae7-4d72-87bb-0f317a2546a2" />
+
+
 ## Kubeadm
 - https://github.com/ObrienlabsDev/blog/issues/50
+- https://github.com/ObrienlabsDev/blog/issues/54
 
 ## Helm
 - https://github.com/ObrienlabsDev/biometric-backend/issues/6#issuecomment-2275686040
