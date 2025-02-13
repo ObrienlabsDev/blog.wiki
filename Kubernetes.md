@@ -40,6 +40,8 @@
 ## Kubernetes via Kubeadm on 3 Mac Mini M4 pro machines running Ubuntu 24.04 8Gb VMs on VMWare Fusion 13
 - Kubernetes on Mac Mini M4 Pro Machines using Thunderbolt 5 networking on VMWare Fusion 13 Ubuntu 24.04 VMs
 Tracking: https://github.com/ObrienlabsDev/blog/issues/110
+<img width="1418" alt="Screenshot 2025-02-12 at 21 48 06" src="https://github.com/user-attachments/assets/233f82cc-3cee-457a-a466-2d9bbc04dc52" />
+
 
 
 ## Kubernetes via Kubeadm on 2 Local Ubuntu 24.04 8Gb VMs on VMWare Fusion 13 on Macbook Pro M4 Max
