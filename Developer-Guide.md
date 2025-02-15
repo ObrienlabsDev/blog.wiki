@@ -53,6 +53,13 @@ python -m pip install tensorflow==2.14.0
 
 
 # Linux
+## Java SDK Installation
+```
+sudo apt install openjdk-21-jdk-headless
+javac --version
+java --version
+```
+
 ## Bastion
 ```
 ssh -J ubuntu@107.20..117 ubuntu@10.1.173.192
