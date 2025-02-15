@@ -59,6 +59,20 @@ sudo apt install openjdk-21-jdk-headless
 javac --version
 java --version
 ```
+## Maven Installation
+```
+   mkdir opt
+   cd opt
+   wget https://dlcdn.apache.org/maven/maven-3/3.9.9/binaries/apache-maven-3.9.9-bin.zip
+   sudo apt install unzip
+   unzip apache-maven-3.9.9-bin.zip 
+   sudo vi ~/.bash_profile
+M2_HOME=~/opt/apache-maven-3.9.9
+PATH=$M2_HOME/bin:$PATH
+
+   source ~/.bash_profile 
+   mvn --version
+```
 
 ## Bastion
 ```
