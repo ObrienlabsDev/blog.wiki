@@ -3,7 +3,7 @@
 - Japan
 - EU
 - UK
-- US - https://quantumai.google/ and https://www.ibm.com/quantum
+- US - https://quantumai.google/ and https://www.ibm.com/quantum and https://news.microsoft.com/source/features/ai/microsofts-majorana-1-chip-carves-new-path-for-quantum-computing/
 - South Korea
 - Tiawan
 - Germany
