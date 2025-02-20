@@ -37,6 +37,10 @@
 ### Ingress Controllers
 
 # Kubernetes Installation
+## CAPI Management cluster
+- https://github.com/ObrienlabsDev/pipeline/issues/13
+- https://github.com/ObrienlabsDev/blog/issues/112
+
 ## Kubernetes via Kubeadm on 3 Mac Mini M4 pro machines running Ubuntu 24.04 8Gb VMs on VMWare Fusion 13
 - Kubernetes on Mac Mini M4 Pro Machines using Thunderbolt 5 networking on VMWare Fusion 13 Ubuntu 24.04 VMs
 Tracking: https://github.com/ObrienlabsDev/blog/issues/110
