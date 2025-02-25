@@ -4,8 +4,10 @@
 - cpu performance - https://github.com/ObrienlabsDev/performance/tree/main/cpu https://github.com/ObrienlabsDev/cuda/blob/main/add_example/kernel_collatz.cu https://github.com/obrienlabs/benchmark/issues/12
 
 # Experiments
-## Collatz | Hailstone numbers | 3n+1 problem
-#### option 1: Cuda or Metal GPUs
+
+## Mandelbrot Set
+
+### option 1: Cuda or Metal GPUs
 - https://github.com/ObrienlabsDev/fractals
 
 perf | sec | /run | # GPUs | % GPU | Watts | TDP | Chip | Cores | GPU spec
@@ -22,6 +24,9 @@ perf | sec | /run | # GPUs | % GPU | Watts | TDP | Chip | Cores | GPU spec
 0.78 | 344 | .0688 | 2 | 97 | 120 | ? | M2 Ultra 60 | 7680 | Mac Studio 2 M2Ultra 64G
 0.47 | 571 | .1142 | 1 | 79-98 |  | ? | M4 Pro 16 | 2048 | Mac Mini M4 Pro 24G
 0.39 | 693 | .1386 | 1 | 95 |  | ? | M1 Max 32 | 4096 | Macbook Pro 16 M1Max 32G
+
+## Collatz | Hailstone numbers | 3n+1 problem
+
 #### option 3: Java 8 lambda/streams parallelization
 see https://github.com/ObrienlabsDev/performance/issues/19
 ```
