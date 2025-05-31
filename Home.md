@@ -1,5 +1,6 @@
 
-## Michael O'Brien | Cloud Engineer @ Cisco : Ex-Google | Cloud Architect / Developer | Java | CUDA | Kubernetes | GCP | AWS 
+## Michael O'Brien | Cloud Engineer @ Cisco : Ex-Google | Cloud Architect / Developer | Java | CUDA | Kubernetes | GCP | AWS
+- GAIL - Google Certified Generative AI Leader 
 - PMLE - Google Certified Professional Cloud Machine Learning Engineer
 - PDBE - Google Certified Professional Cloud Database Engineer
 - PDE - Google Certified Professional Cloud Data Engineer
@@ -11,6 +12,7 @@
 - AWS-SAP - AWS Solution Architect Professional
 - CNCF Kubernetes & Cloud Native Associate 
 - CNCF Kubernetes & Cloud Native Security Associate
+- Partner Certification https://rsvp.withgoogle.com/events/partner-learning/renew-your-google-cloud-certification
 
 ## Articles
 - 2025: Performance - https://github.com/ObrienlabsDev/performance
