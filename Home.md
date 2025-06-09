@@ -1,5 +1,5 @@
 
-## Michael O'Brien | Cloud Engineer @ Cisco : Ex-Google | Cloud Architect / Developer | Java | CUDA | Kubernetes | GCP | AWS
+## Michael O'Brien | Cloud Engineer : Ex-Google | Cloud Architect / Developer | Java | CUDA | Kubernetes | GCP | AWS
 - GAIL - Google Certified Generative AI Leader 
 - PMLE - Google Certified Professional Cloud Machine Learning Engineer
 - PDBE - Google Certified Professional Cloud Database Engineer
