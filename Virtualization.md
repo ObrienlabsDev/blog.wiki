@@ -38,6 +38,13 @@ switch from the private to public network by selecting "Virtual Machine | Networ
 
 <img width="754" alt="Screenshot 2024-12-13 at 09 05 29" src="https://github.com/user-attachments/assets/226cbcb8-b0f0-4ef5-9713-06f4d5d649ca" />
 
+or attach to an existing NIC to get an externally accessible IP address
+
+![Screenshot 2025-06-22 at 09 59 01](https://github.com/user-attachments/assets/3c0d1ce2-4cd8-48b2-9632-ad0495bcdd6f)
+
+resulting address
+
+![Screenshot 2025-06-22 at 09 59 15](https://github.com/user-attachments/assets/40a47ffe-b1fb-4ae1-9ff3-1b45ded724d4)
 
 
 # Kubernetes
