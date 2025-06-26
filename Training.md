@@ -35,4 +35,5 @@
 - - https://www.coursera.org/specializations/machine-learning-introduction
 - MIT
 - Leeds https://pg-online.leeds.ac.uk/cpm/artificial-intelligence/
+- https://www.coursera.org/degrees/master-of-data-science-university-of-pittsburgh
 
