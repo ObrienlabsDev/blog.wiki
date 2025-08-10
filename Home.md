@@ -81,16 +81,7 @@ line below
 https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams
 
 ```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-
-
 graph LR;
-  %% Auto-generated from example.csv
-  %% Delivery Flow
   n1["Design"];
   n2["Implementation"];
   n3["Code Review"];
@@ -103,5 +94,12 @@ graph LR;
   n5 -->|feedback| n1;
 ```
 
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
 Quotes
 - "The mystery is in the questions" - Matt Galloway 20250129
