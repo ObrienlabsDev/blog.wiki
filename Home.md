@@ -80,6 +80,29 @@ line below
 # diagrams
 https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams
 
+## Feature to Technology coverage mapping
+
+```mermaid
+graph LR;
+  f1["create"];
+  f2["read"];
+  f3["update"];
+  f4["delete"];
+  f5["search"];
+
+  tGFE["GFE"];
+  t2["webapp"];
+  t3["REST API Server"];
+  t4["Sharded DB"];
+  t5["Bigquery"];
+
+  f1 --> tGFE;
+  f2 --> t2;
+  f3 --> t3;
+  f5 --> t5;
+```
+
+
 ```mermaid
 graph LR;
   n1["Design"];
