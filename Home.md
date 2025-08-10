@@ -86,6 +86,21 @@ graph TD;
     A-->C;
     B-->D;
     C-->D;
+
+
+graph LR;
+  %% Auto-generated from example.csv
+  %% Delivery Flow
+  n1["Design"];
+  n2["Implementation"];
+  n3["Code Review"];
+  n4["Merge"];
+  n5["Research"];
+  n1 -->|hand-off| n2;
+  n2 -->|PR| n3;
+  n3 -->|ok| n4;
+  n1 --> n5;
+  n5 -->|feedback| n1;
 ```
 
 Quotes
