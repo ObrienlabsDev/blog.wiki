@@ -97,6 +97,10 @@ graph LR;
   t5["Bigquery"];
 
   f1 --> tGFE;
+  f2 --> tGFE;
+  f3 --> tGFE;
+  f4 --> tGFE;
+  f5 --> tGFE;
   f2 --> t2;
   f3 --> t3;
   f5 --> t5;
