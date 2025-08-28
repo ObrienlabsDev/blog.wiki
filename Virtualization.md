@@ -46,6 +46,9 @@ resulting address
 
 ![Screenshot 2025-06-22 at 09 59 15](https://github.com/user-attachments/assets/40a47ffe-b1fb-4ae1-9ff3-1b45ded724d4)
 
+### VMWare Fusion running Windows 11 VMs
+- https://knowledge.broadcom.com/external/article?legacyId=95031
+
 
 # Kubernetes
 - https://github.com/ObrienlabsDev/blog/wiki/Kubernetes
