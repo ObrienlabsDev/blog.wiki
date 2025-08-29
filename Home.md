@@ -46,6 +46,7 @@
 - see: https://github.com/cloud-quickstart/wiki/tree/main
 - see: https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki
 - see: https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/wiki
+- https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/gh357-tef-v4-fork/z_2024_v020_pre_tef_v4/docs/google-cloud-security-controls.md
 - see GCP docs - https://github.com/ObrienlabsDev/blog/blob/main/google-cloud-onboarding.md#gcp-organization-deletion
 
 
