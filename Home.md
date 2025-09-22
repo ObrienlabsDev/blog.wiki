@@ -129,5 +129,29 @@ graph TD;
     B-->D;
     C-->D;
 ```
+
+https://github.com/ObrienlabsDev/biometric-android-app/issues/8
+```mermaid
+graph TD
+    subgraph iPhone Client
+        A[Sensor Manager  Core Motion] --> B[Data Batching - ProtoBuf] ;
+        B --> C[MQTT Client];
+        B --> D[HTTP/3 Client];
+    end
+
+    subgraph Backend Infrastructure
+        E[MQTT Broker  EMQX, VerneMQ] --> G[Message Bus];
+        F[HTTP/3 Gateway  ] --> G;
+        G --> H[Stream Processors];
+        H --> I[Time-Series Database];
+        H --> J[API & Dashboard];
+    end
+
+    C -- MQTT (High-frequency data) --> E;
+    D -- HTTP/3 (Commands, metadata) --> F;
+
+    style A fill:#cde4ff
+    style I fill:#d5e8d4
+```
 Quotes
 - "The mystery is in the questions" - Matt Galloway 20250129
