@@ -1300,5 +1300,7 @@ Ada Lovelace
 ### Consumer: Geforce 
 
 ### GCP NVIDIA Images
-- projects/mpi-nvidia-vgpu-public/global/images/nv-windows-server-2022-vws-581-42-v202510290321
-- 
+- https://console.cloud.google.com/marketplace/vm/config/nvidia/nvidia-rtx-virtual-workstation-windows-server-2022?project=cuda-old
+- projects/mpi-nvidia-vgpu-public/global/images/nv-windows-server-2022-vws-581-42-v202510290321 - WS 2022 usage fee
+- https://console.cloud.google.com/marketplace/vm/config/nvidia-ngc-public/nvidia-gpu-optimized-vmi?project=cuda-old
+- projects/mpi-nvidia-ngc-public/global/images/nvidia-gpu-cloud-vmi-base-2025-9-1-x86-64 - no VMI usage fee
