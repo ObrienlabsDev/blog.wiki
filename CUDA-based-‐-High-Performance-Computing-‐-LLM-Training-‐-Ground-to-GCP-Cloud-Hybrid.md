@@ -1298,3 +1298,7 @@ Tesla
 Ampere
 Ada Lovelace
 ### Consumer: Geforce 
+
+### GCP NVIDIA Images
+- projects/mpi-nvidia-vgpu-public/global/images/nv-windows-server-2022-vws-581-42-v202510290321
+- 
