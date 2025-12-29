@@ -1,7 +1,7 @@
 
 ## Michael O'Brien | Cloud Engineer : Ex-Google | Cloud Architect / Developer | Java | CUDA | Kubernetes | GCP | AWS
 ### 
-It is important to work in detail and deep dive technologies that are dangerous and potentially catastrophic to the Human Race.  Expanding on this - I think those of us who are empathetic (Most humans) must understand and maintain control of technologies that are generally feared and  powerful.  These technologies include Nanotechnology, Genetics, Machine Learning, Physics, Mathematics and Artificial Intelligence (both the statistical engine kind and the SSI/AGI kind).  As in there are no black boxes.
+It is important to work in detail and deep dive technologies that are dangerous and potentially catastrophic to the Human Race.  Expanding on this - I think those of us who are empathetic (Most humans) must understand and maintain control of technologies that are generally feared and  powerful.  These technologies include Nanotechnology, Genetics, Machine Learning, Physics, Mathematics and Artificial Intelligence (both the statistical engine kind and the SSI/AGI kind).  As in there are no black boxes. 20251229
 
 ### Certificates
 - GAIL - Google Certified Generative AI Leader 
