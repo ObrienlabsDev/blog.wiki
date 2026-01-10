@@ -22,6 +22,10 @@ Batch Size variations among GPUs (shorter time per iteration is better). Notice 
 # DevOps
 
 ## Example ML Systems
+
+### 2025 NVIDIA DGX Spark : GB10 : 128G
+- https://blogs.nvidia.com/blog/dgx-spark-and-station-open-source-frontier-models/
+-
 ### 2023 Lenovo P1 Gen 6 : i7-13800H 64G and NVidia RTX-A3500 Ada AD-104 5120 cores 12G 192bit VRam
 - Order the 64G laptop not the 96G version for now https://forums.lenovo.com/t5/ThinkPad-P-and-W-Series-Mobile-Workstations/P1-Gen6-Bricked-after-BSOD-second-laptop-with-the-same-problem/m-p/5254145?page=2#6148028
 ### 2019 Lenovo P17 Gen 1 : Xeon W-10855M 128G and NVidia Quadro RTX-5000 TU104 Turing 3072 cores 16G 256bit VRam
