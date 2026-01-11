@@ -15,6 +15,7 @@ Branch
 
 
 ## Links
+- Mandiant/Chronicle (Security Operations) - https://github.com/ObrienlabsDev/blog/issues/158
 - see diagrams in https://github.com/ssc-spc-ccoe-cei/gcp-documentation/tree/main/Architecture/img
 - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/737
 - slide 7 of https://docs.google.com/presentation/d/1Ztqn7G2rWFlssVwC7r5Xl-WFSFCbVo6MoHJffrXScmw/edit#slide=id.g18837ac3d5a_0_0
