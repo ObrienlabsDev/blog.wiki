@@ -1,6 +1,12 @@
 # NVIDIA or Apple Silicon - Local
 - https://obrienlabs.medium.com/running-reasoning-llms-like-the-deepseek-r1-70b-43g-locally-for-private-offline-air-gapped-259fa437da8f
 
+Tokens/sec for various M series and NVidia Ampere, Ada and Grace Blackwell GPUs
+
+20260120 - https://github.com/ObrienlabsDev/blog/issues/160
+
+<img width="843" height="516" alt="Image" src="https://github.com/user-attachments/assets/8d20f266-5cc0-4bf0-8145-e9a1e9e13da1" />
+
 # Google Cloud
 
 # Asus Z790 H for Intel 14900K running a dual RTX-A4500 NVLink bridge
