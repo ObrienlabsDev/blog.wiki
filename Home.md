@@ -3,6 +3,8 @@
 ### 
 It is important to work in detail and deep dive technologies that are dangerous and potentially catastrophic to the Human Race.  Expanding on this - I think those of us who are empathetic (Most humans) must understand and maintain control of technologies that are generally feared and  powerful.  These technologies include Nanotechnology, Genetics, Machine Learning, Physics, Mathematics and Artificial Intelligence (both the statistical engine kind and the SSI/AGI kind).  As in there are no black boxes. 20251229
 
+- https://www.linkedin.com/in/michaelobrien-developer/
+
 ### Certificates
 - PCA - Google Certified Professional Cloud Architect - https://www.credly.com/badges/65f83c1c-94ad-47c3-97b8-3899571b2893
 - ACE - Google Certified Associate Cloud Engineer - https://www.credly.com/badges/3e9dfcb6-cee3-455d-a0e0-ecddc2ae7380
