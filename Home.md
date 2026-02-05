@@ -6,6 +6,9 @@ It is important to work in detail and deep dive technologies that are dangerous 
 - https://www.linkedin.com/in/michaelobrien-developer/
 
 ### Certificates
+
+<img width="1156" height="594" alt="Screenshot 2026-02-05 at 15 06 42" src="https://github.com/user-attachments/assets/61026a66-365a-417f-96ef-2380c6769302" />
+
 - PCA - Google Certified Professional Cloud Architect - https://www.credly.com/badges/65f83c1c-94ad-47c3-97b8-3899571b2893
 - ACE - Google Certified Associate Cloud Engineer - https://www.credly.com/badges/3e9dfcb6-cee3-455d-a0e0-ecddc2ae7380
 - GAWA - Google Certified Associate Workspace Admin - https://www.credly.com/badges/eadd68c6-ae8b-4527-94ba-78b06d03308e
