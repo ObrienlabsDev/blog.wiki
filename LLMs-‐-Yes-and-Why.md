@@ -11,9 +11,9 @@ Or even - everyone has access to knowledge in books since the printing press rep
 ## Point 1: Purity - no more attitude-questions
 - We have all seen answers to a question we would like some expertise shared with us - but have received the following, like - "why are you doing this", "stop using x and use y"....
 ## Point 2: Access to an expert that assists, summarizes, reviews your questions and code
-
+- better
 ## Usage 1: Use as a partner
-## Usage 2: Limit use as a copy/paste developer
+## Usage 2: Limit use as a copy/paste developer - definitely not
 - You still need broad base knowledge that needs daily rework/practice/use to avoid the depleting capacitor effect
 
 
