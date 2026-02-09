@@ -1304,3 +1304,7 @@ Ada Lovelace
 - projects/mpi-nvidia-vgpu-public/global/images/nv-windows-server-2022-vws-581-42-v202510290321 - WS 2022 usage fee
 - https://console.cloud.google.com/marketplace/vm/config/nvidia-ngc-public/nvidia-gpu-optimized-vmi?project=cuda-old
 - projects/mpi-nvidia-ngc-public/global/images/nvidia-gpu-cloud-vmi-base-2025-9-1-x86-64 - no VMI usage fee
+
+
+# LLM Foundation Model Training
+- andrej.karpathy Nanochat on NVIDIA DGX Spark GB10 - https://github.com/ObrienlabsDev/foundation-transformer-llm/issues/7
