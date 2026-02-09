@@ -15,3 +15,6 @@ Tokens/sec for various M series and NVidia Ampere, Ada and Grace Blackwell GPUs
 ## Keep CPU Undervolt Protection off for 15% performance improvement under CPU AI Overclocking
 
 ![cpuz_330_to_280_with_undervolt_protection_off](https://github.com/ObrienlabsDev/blog/assets/24765473/c2cb693e-3a3b-498b-9e21-ff105053acf3)
+
+# LLM Foundation Model Training
+- andrej.karpathy Nanochat on NVIDIA DGX Spark GB10 - https://github.com/ObrienlabsDev/foundation-transformer-llm/issues/7
