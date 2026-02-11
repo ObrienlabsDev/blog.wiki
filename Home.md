@@ -8,6 +8,7 @@ It is important to work in detail and deep dive technologies that are dangerous 
 ### Certificates
 
 <img width="1156" height="594" alt="Screenshot 2026-02-05 at 15 06 42" src="https://github.com/user-attachments/assets/61026a66-365a-417f-96ef-2380c6769302" />
+
 - PSOE - Google Certified Professional Security Operations Engineer - https://www.credly.com/badges/616b314f-e17f-4bcb-aef5-4de9ac27dd4d
 - GDA - Google Data Associate - https://www.credly.com/badges/1a7f3b48-5d5f-4b6a-a316-39bd4d380211
 - GWA - Google Workspace Associate - https://www.credly.com/badges/eadd68c6-ae8b-4527-94ba-78b06d03308e
