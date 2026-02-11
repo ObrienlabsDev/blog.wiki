@@ -7,7 +7,6 @@ It is important to work in detail and deep dive technologies that are dangerous 
 
 ### Certificates
 
-<img width="1156" height="594" alt="Screenshot 2026-02-05 at 15 06 42" src="https://github.com/user-attachments/assets/61026a66-365a-417f-96ef-2380c6769302" />
 
 20260211 - all 14 Google Cloud Certificates
 
