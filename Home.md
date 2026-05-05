@@ -31,6 +31,7 @@ It is important to work in detail and deep dive technologies that are dangerous 
 - CNCF Kubernetes & Cloud Native Associate - https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/73169bc8-7b58-4eae-983c-25405d25f2a7-frank-michael-obrien-847a8f7e-d39b-4944-92e5-c1bd10b15dd8-certificate.pdf
 - CNCF Kubernetes & Cloud Native Security Associate - https://www.credly.com/badges/ab9e6146-2df5-47eb-ac77-da6f789b2665
 - Partner Certification https://rsvp.withgoogle.com/events/partner-learning/renew-your-google-cloud-certification
+- May 2026 partner readiness requirements - https://rsvp.withgoogle.com/events/partner-learning/certmetrics_update
 
 ## Articles
 - 2025: Performance - https://github.com/ObrienlabsDev/performance
