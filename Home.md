@@ -5,6 +5,9 @@ It is important to work in detail and deep dive technologies that are dangerous 
 
 - https://www.linkedin.com/in/michaelobrien-developer/
 
+### Focus
+- https://github.com/GoogleDistributedCloud/GDCBareMetal
+
 ### Certificates
 
 
