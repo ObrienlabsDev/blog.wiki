@@ -148,7 +148,11 @@ Rancher 1.6 to 2.0 was the goto bare metal or VM supported kubernetes distributi
 
 https://docs.rke2.io/
 
-see - https://github.com/ObrienlabsDev/biometric-backend/issues/11
+see 
+- https://github.com/ObrienlabsDev/biometric-backend/issues/11
+- https://github.com/GoogleDistributedCloud/GDCBareMetal/issues/6
+- https://github.com/ObrienlabsDev/blog/issues/181
+- https://github.com/ObrienlabsDev/kubernetes-cluster/issues/1
 
 ### RKE supported versions
 Limit installations to Ubuntu 22.04+ on IA64 (ARM64 is experimental).  As of 202408 the following kubernetes components are supported for v1.30.2
