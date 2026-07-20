@@ -40,6 +40,13 @@ network:
         addresses:
           - 192.168.0.1
           - 8.8.8.8
+esc-wq
+
+sudo netplan apply
+
+# check
+ifconfig | grep 192
+        inet 192.168.0.203  netmask 255.255.255.0  broadcast 192.168.0.255
 ```
 ## OSX
 ### Install Dev Software
