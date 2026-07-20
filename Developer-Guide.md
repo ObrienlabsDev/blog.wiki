@@ -1,6 +1,46 @@
 # Developer Environments
 - https://github.com/ObrienlabsDev/blog/wiki/Developer-Guide
 - https://github.com/ObrienlabsDev/blog/blob/main/developer.md
+## Linux
+
+### SSH-Agent
+```
+eval `ssh-agent`
+ssh-agent add key
+```
+### Static IP
+### Static IP Ubuntu
+
+```
+# currently dhcp
+ifconfig
+enp4s0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.0.69  netmask 255.255.255.0  broadcast 192.168.0.255
+
+sudo vi /etc/netplan/00-installer-config.yaml
+from
+network:
+  ethernets:
+    enp4s0:
+      dhcp4: true
+      dhcp6: true
+
+to
+network:
+  ethernets:
+    enp4s0:
+      dhcp4: false
+      dhcp6: false
+      addresses:
+        - 192.168.0.203/24
+      routes:
+        - to: default
+          via: 192.168.0.1
+      nameservers:
+        addresses:
+          - 192.168.0.1
+          - 8.8.8.8
+```
 ## OSX
 ### Install Dev Software
 #### Homebrew via XCode Developer Tools
