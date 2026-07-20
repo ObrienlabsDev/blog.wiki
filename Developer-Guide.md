@@ -1,4 +1,6 @@
 # Developer Environments
+- https://github.com/ObrienlabsDev/blog/wiki/Developer-Guide
+- https://github.com/ObrienlabsDev/blog/blob/main/developer.md
 ## OSX
 ### Install Dev Software
 #### Homebrew via XCode Developer Tools
