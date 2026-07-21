@@ -290,19 +290,18 @@ ubuntu@14900c:~$ exit
 logout
 Connection to 192.168... closed.
 # expect to fail
-michaelobrien@mbp7 14900c % scp ubuntu@192.168...:/etc/rancher/rke2/rke2.yaml ~/.kube/config
+scp ubuntu@192.168...:/etc/rancher/rke2/rke2.yaml ~/.kube/config
 ubuntu@192.168.0.203's password: 
 scp: remote open "/etc/rancher/rke2/rke2.yaml": Permission denied
 # copy from non-sudo dir
-michaelobrien@mbp7 14900c % scp ubuntu@192.168...:~/rke2.yaml ~/.kube/config
-ubuntu@192.168.0.203's password: 
+cp ubuntu@192.168...:~/rke2.yaml ~/.kube/config
+ubuntu@192.168....'s password: 
 rke2.yaml                                                                                                                                                        100% 2961   341.2KB/s   00:00    
 
 
 add back GKE for example to ~/.kube/config
-michaelobrien@mbp7 python % gcloud container clusters get-credentials gke-standard-man --location=northamerica-northeast2-a
-
-michaelobrien@mbp7 python % kubectl config get-contexts                                                                    
+gcloud container clusters get-credentials gke-standard-man --location=northamerica-northeast2-a
+kubectl config get-contexts                                                                    
 CURRENT   NAME                                                    CLUSTER                                                 AUTHINFO                                                NAMESPACE
           default                                                 default                                                 default                                                 
 *         gke_gke-ol_northamerica-northeast2-a_gke-standard-man   gke_gke-ol_northamerica-northeast2-a_gke-standard-man   gke_gke-ol_northamerica-northeast2-a_gke-standard-man  
