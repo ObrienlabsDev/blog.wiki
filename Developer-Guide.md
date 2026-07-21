@@ -277,8 +277,10 @@ As of 20240710 - Docker desktop will provision the patch version Kubernetes 1.29
 ![image](https://github.com/ObrienlabsDev/blog/assets/24765473/48d2f5c8-96ed-4fca-a7ca-dcf805338931)
 
 ## Kubernetes on prem - the hard way
-## Kubernetes on prem - Rancher RKE
+## Kubernetes on prem - Rancher RKE2
 - https://github.com/ObrienlabsDev/blog/issues/181
+### IP change breaks kubernetes - reset etcd
+https://github.com/ObrienlabsDev/blog/issues/181#issuecomment-5037280190
 ## Kubernetes on prem - Rancher K3S
 ## Kubernetes on prem - IBM / Redhat OCP
 ## Kubernetes on AWS
