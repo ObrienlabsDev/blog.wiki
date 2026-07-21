@@ -279,6 +279,60 @@ As of 20240710 - Docker desktop will provision the patch version Kubernetes 1.29
 ## Kubernetes on prem - the hard way
 ## Kubernetes on prem - Rancher RKE2
 - https://github.com/ObrienlabsDev/blog/issues/181
+### Remote kubectl to RKE2 cluster
+In the cluster admin node - move/copy the context file to a non-sudo directory.
+Note: copying into ~/.kube/config - will overwrite that file - add extra contexts back after this if required
+```
+ubuntu@14900c:~$ sudo cp /etc/rancher/rke2/rke2.yaml ~/ 
+# change downloadable permissions
+ubuntu@14900c:~$ sudo chmod 777 rke2.yaml 
+ubuntu@14900c:~$ exit
+logout
+Connection to 192.168... closed.
+# expect to fail
+michaelobrien@mbp7 14900c % scp ubuntu@192.168...:/etc/rancher/rke2/rke2.yaml ~/.kube/config
+ubuntu@192.168.0.203's password: 
+scp: remote open "/etc/rancher/rke2/rke2.yaml": Permission denied
+# copy from non-sudo dir
+michaelobrien@mbp7 14900c % scp ubuntu@192.168...:~/rke2.yaml ~/.kube/config
+ubuntu@192.168.0.203's password: 
+rke2.yaml                                                                                                                                                        100% 2961   341.2KB/s   00:00    
+
+
+add back GKE for example to ~/.kube/config
+michaelobrien@mbp7 python % gcloud container clusters get-credentials gke-standard-man --location=northamerica-northeast2-a
+
+michaelobrien@mbp7 python % kubectl config get-contexts                                                                    
+CURRENT   NAME                                                    CLUSTER                                                 AUTHINFO                                                NAMESPACE
+          default                                                 default                                                 default                                                 
+*         gke_gke-ol_northamerica-northeast2-a_gke-standard-man   gke_gke-ol_northamerica-northeast2-a_gke-standard-man   gke_gke-ol_northamerica-northeast2-a_gke-standard-man  
+
+before using the rke context - rename it from "default" and change 127.0.0.1 to the actual server ip as well as the user name in the yaml - as in its current for it is for local access only
+
+contexts:
+- context:
+    cluster: rke2-14900c
+    user: rke2-14900c
+  name: rke2-14900c
+
+# set context
+kubectl config set-context rke2-14900c
+Context "rke2-14900c" modified.
+# still old context as expected
+kubectl get nodes                     
+NAME                                              STATUS   ROLES    AGE   VERSION
+gke-gke-standard-man-default-pool-b6b92862-0k5c   Ready    <none>   97m   v1.35.6-gke.1049000
+gke-gke-standard-man-default-pool-b6b92862-k90d   Ready    <none>   97m   v1.35.6-gke.1049000
+gke-gke-standard-man-default-pool-b6b92862-rmjp   Ready    <none>   97m   v1.35.6-gke.1049000
+
+# switch
+kubectl config use-context rke2-14900c
+Switched to context "rke2-14900c".
+kubectl get nodes                     
+NAME     STATUS   ROLES                AGE   VERSION
+14900c   Ready    control-plane,etcd   8d    v1.35.6+rke2r1
+```
+
 ### IP change breaks kubernetes - reset etcd
 https://github.com/ObrienlabsDev/blog/issues/181#issuecomment-5037280190
 ## Kubernetes on prem - Rancher K3S
