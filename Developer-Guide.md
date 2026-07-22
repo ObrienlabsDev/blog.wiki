@@ -625,6 +625,9 @@ Running: /Applications/MySQLWorkbench.app/Contents/MacOS/mysql --defaults-file="
 ## VMWare
 - https://github.com/ObrienlabsDev/blog/wiki/Virtualization#vmware
 
+## Windows
+- Rufus for bootable ISO drive creation - https://rufus.ie/en/
+
 # Hardware
 #### PCI Express Lanes and GPU performance
 - https://www.pugetsystems.com/labs/articles/impact-of-gpu-pci-e-bandwidth-on-content-creation-performance/
