@@ -2,6 +2,17 @@
 - https://github.com/ObrienlabsDev/blog/wiki/Developer-Guide
 - https://github.com/ObrienlabsDev/blog/blob/main/developer.md
 ## Linux
+### Connect to console port on data center equipment
+https://mattray.github.io/2022/02/27/enabling-usb-serial-console.html
+
+```
+systemctl enable getty@ttyUSB0.service
+systemctl start getty@ttyUSB0.service
+
+```
+Follow
+https://oneuptime.com/blog/post/2026-03-02-how-to-configure-serial-console-access-on-ubuntu/view
+
 
 ### SSH-Agent
 ```
