@@ -2,6 +2,14 @@
 - https://github.com/ObrienlabsDev/blog/wiki/Developer-Guide
 - https://github.com/ObrienlabsDev/blog/blob/main/developer.md
 ## Linux
+### Ubuntu hwclock
+hwclock is not part of the default ubuntu install 
+use 
+```
+sudo apt install util-linux-extra
+sudo hwclock
+2026-
+```
 ### Connect to console port on data center equipment
 https://mattray.github.io/2022/02/27/enabling-usb-serial-console.html
 
