@@ -7,8 +7,14 @@ hwclock is not part of the default ubuntu install
 use 
 ```
 sudo apt install util-linux-extra
-sudo hwclock
-2026-
+
+# sync time to hardware clock
+ubuntu@sr250a:~$ sudo hwclock --show
+2026-07-29 15:41:55.393962+00:00
+ubuntu@sr250a:~$ sudo hwclock --systohc
+ubuntu@sr250a:~$ sudo hwclock --show
+2026-07-29 15:42:05.102520+00:00
+
 ```
 ### Connect to console port on data center equipment
 https://mattray.github.io/2022/02/27/enabling-usb-serial-console.html
