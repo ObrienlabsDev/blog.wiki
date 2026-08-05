@@ -96,9 +96,15 @@ esc-wq
 
 sudo netplan apply
 
-# check
+### check
 ifconfig | grep 192
         inet 192.168.0.203  netmask 255.255.255.0  broadcast 192.168.0.255
+```
+
+### hosts file
+```
+sudo vi /etc/hosts
+add ip and name rows
 ```
 ## OSX
 ### Install Dev Software
