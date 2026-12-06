@@ -13,7 +13,7 @@
 
 <img width="1193" height="1106" alt="20260211_gcp_all_14_certificates" src="https://github.com/user-attachments/assets/7afc8f1e-3ba2-49bc-902a-874493f9759f" />
 
-
+- 20261206 - NVIDIA-Certified Associate: AI Infrastructure and Operations (after GTC-26 Washington DC) - https://credential.nvidia.com/bb7e8a0e-40d4-4cc1-b646-710839e40fc1#acc.ptYwDFhJ
 - PSOE - Google Certified Professional Security Operations Engineer - https://www.credly.com/badges/616b314f-e17f-4bcb-aef5-4de9ac27dd4d
 - GDA - Google Data Associate - https://www.credly.com/badges/1a7f3b48-5d5f-4b6a-a316-39bd4d380211
 - GWA - Google Workspace Associate - https://www.credly.com/badges/eadd68c6-ae8b-4527-94ba-78b06d03308e
